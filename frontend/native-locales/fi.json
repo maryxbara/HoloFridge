@@ -1,0 +1,15 @@
+{
+  "ios": {
+    "CFBundleDisplayName": "Holo Fridge",
+    "NSCameraUsageDescription": "Holo Fridge käyttää kameraa ruokaostosten, viivakoodien ja kuittien skannaamiseen, jotta tuotteet päätyvät jääkaappiin ilman kirjoittamista.",
+    "NSMicrophoneUsageDescription": "Holo Fridge käyttää mikrofonia, jotta voit puhua Holon kanssa ja seurata reseptiä käsiä käyttämättä ruokaa laittaessasi.",
+    "NSHealthShareUsageDescription": "Holo lukee aktiivisen energian, askeleet ja treenit näyttääkseen päiväsi aloitusnäytöllä.",
+    "NSUserTrackingUsageDescription": "Käytämme tätä mitataksemme, mitkä mainokset tuovat ihmisiä HoloFridgeen. Se ei muuta sitä, mitä näet sovelluksessa.",
+    "NSPhotoLibraryUsageDescription": "Holo Fridge käyttää valitsemiasi kuvia ruokaostosten, kuittien ja aterioiden lisäämiseen tai profiilikuvasi asettamiseen.",
+    "NSPhotoLibraryAddUsageDescription": "Holo Fridge tallentaa kuvakirjastoosi kuvan, jonka valitsit jaettavaksi.",
+    "NSHealthUpdateUsageDescription": "Holo ei koskaan kirjoita Terveys-appiin. Tätä tekstiä edellyttää Terveys-kehys, johon appi on linkitetty."
+  },
+  "android": {
+    "app_name": "Holo Fridge"
+  }
+}

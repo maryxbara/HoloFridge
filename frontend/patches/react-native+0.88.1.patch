@@ -1,0 +1,13 @@
+diff --git a/node_modules/react-native/ReactCommon/react/renderer/textlayoutmanager/platform/ios/react/renderer/textlayoutmanager/RCTTextLayoutManager.mm b/node_modules/react-native/ReactCommon/react/renderer/textlayoutmanager/platform/ios/react/renderer/textlayoutmanager/RCTTextLayoutManager.mm
+index 5f9847a..6537a96 100644
+--- a/node_modules/react-native/ReactCommon/react/renderer/textlayoutmanager/platform/ios/react/renderer/textlayoutmanager/RCTTextLayoutManager.mm
++++ b/node_modules/react-native/ReactCommon/react/renderer/textlayoutmanager/platform/ios/react/renderer/textlayoutmanager/RCTTextLayoutManager.mm
+@@ -424,7 +424,7 @@ static NSLineBreakMode RCTNSLineBreakModeFromEllipsizeMode(EllipsizeMode ellipsi
+   textContainer.lineFragmentPadding = 0.0; // Note, the default value is 5.
+   textContainer.lineBreakMode = paragraphAttributes.maximumNumberOfLines > 0
+       ? RCTNSLineBreakModeFromEllipsizeMode(paragraphAttributes.ellipsizeMode)
+-      : NSLineBreakByClipping;
++      : NSLineBreakByWordWrapping;
+   textContainer.maximumNumberOfLines = paragraphAttributes.maximumNumberOfLines;
+ 
+   NSLayoutManager *layoutManager = [NSLayoutManager new];

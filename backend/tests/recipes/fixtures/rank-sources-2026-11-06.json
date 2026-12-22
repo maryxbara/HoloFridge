@@ -1,0 +1,237 @@
+{
+  "captured_at": "2026-11-06T20:38:44.547Z",
+  "note": "Per-100 values of every rank recipe source as read by seedStreakRecipes.ts --set ranks (USDA rows in public.products, the Engevita label from Open Food Facts).",
+  "sources": {
+    "off:5016084170558": {
+      "name": "Marigold Health Foods Engevita Nutritional Yeast Flakes",
+      "kcal_100g": 343,
+      "protein_100g": 51,
+      "carbs_100g": 36.9,
+      "fat_100g": 4
+    },
+    "usda:015661d9-fcbc-41e4-bbed-27c6c6dfa3fb": {
+      "name": "Beets, raw",
+      "kcal_100g": 43,
+      "protein_100g": 1.61,
+      "carbs_100g": 9.56,
+      "fat_100g": 0.17
+    },
+    "usda:0f16725b-bdd6-4239-8d5d-e31c48b6be78": {
+      "name": "Lemons, raw, without peel",
+      "kcal_100g": 29,
+      "protein_100g": 1.1,
+      "carbs_100g": 9.32,
+      "fat_100g": 0.3
+    },
+    "usda:235ca55c-a518-4bf4-82de-09c3d10f5668": {
+      "name": "Arugula, raw",
+      "kcal_100g": 25,
+      "protein_100g": 2.58,
+      "carbs_100g": 3.65,
+      "fat_100g": 0.66
+    },
+    "usda:3365176f-cfe9-4506-abd5-9022618f603b": {
+      "name": "Spearmint, fresh",
+      "kcal_100g": 44,
+      "protein_100g": 3.29,
+      "carbs_100g": 8.41,
+      "fat_100g": 0.73
+    },
+    "usda:3a9ee85a-4641-4acb-96fd-d8add969f243": {
+      "name": "Lettuce, green leaf, raw",
+      "kcal_100g": 15,
+      "protein_100g": 1.36,
+      "carbs_100g": 2.87,
+      "fat_100g": 0.15
+    },
+    "usda:3e9986ae-8d9e-425e-a131-a42129578858": {
+      "name": "Cheese, goat, soft type",
+      "kcal_100g": 264,
+      "protein_100g": 18.5,
+      "carbs_100g": 0,
+      "fat_100g": 21.1
+    },
+    "usda:43dd9e4c-e59c-42dc-8cd9-e22487ab8a36": {
+      "name": "Rice, white, short-grain, raw, unenriched",
+      "kcal_100g": 358,
+      "protein_100g": 6.5,
+      "carbs_100g": 79.2,
+      "fat_100g": 0.52
+    },
+    "usda:49a61931-dcb8-4738-ba64-7f3c6b3ac404": {
+      "name": "Oil, olive, salad or cooking",
+      "kcal_100g": 884,
+      "protein_100g": 0,
+      "carbs_100g": 0,
+      "fat_100g": 100
+    },
+    "usda:4f36fb7b-4f13-4d16-a5f7-ca410ff22d83": {
+      "name": "Cheese, parmesan, hard",
+      "kcal_100g": 392,
+      "protein_100g": 35.8,
+      "carbs_100g": 3.22,
+      "fat_100g": 25
+    },
+    "usda:51777011-c416-4fea-9596-e982aaa881e9": {
+      "name": "Butter, without salt",
+      "kcal_100g": 717,
+      "protein_100g": 0.85,
+      "carbs_100g": 0.06,
+      "fat_100g": 81.1
+    },
+    "usda:64555f91-7556-4a86-ad2c-742b5146bb79": {
+      "name": "Parsley, fresh",
+      "kcal_100g": 36,
+      "protein_100g": 2.97,
+      "carbs_100g": 6.33,
+      "fat_100g": 0.79
+    },
+    "usda:695d9cc3-4982-4cd6-9341-e9e51679a363": {
+      "name": "Seeds, pumpkin and squash seed kernels, dried",
+      "kcal_100g": 559,
+      "protein_100g": 30.2,
+      "carbs_100g": 10.7,
+      "fat_100g": 49
+    },
+    "usda:6fb78d06-ed30-40a3-b618-e100d1611680": {
+      "name": "Lentils, mature seeds, cooked, boiled, without salt",
+      "kcal_100g": 116,
+      "protein_100g": 9.02,
+      "carbs_100g": 20.1,
+      "fat_100g": 0.38
+    },
+    "usda:7a186afa-c38c-48f4-891a-e964e7c8860a": {
+      "name": "Fish, cod, Atlantic, raw",
+      "kcal_100g": 82,
+      "protein_100g": 17.8,
+      "carbs_100g": 0,
+      "fat_100g": 0.67
+    },
+    "usda:7d3a7eba-aee4-47df-b8a3-362129652d74": {
+      "name": "Nuts, walnuts, english",
+      "kcal_100g": 654,
+      "protein_100g": 15.2,
+      "carbs_100g": 13.7,
+      "fat_100g": 65.2
+    },
+    "usda:7f7b322b-5867-4479-bcc3-d6601a4080c5": {
+      "name": "Soup, vegetable broth, ready to serve",
+      "kcal_100g": 5,
+      "protein_100g": 0.24,
+      "carbs_100g": 0.93,
+      "fat_100g": 0.07
+    },
+    "usda:81799366-ab13-42b0-ad60-53dd17a08edc": {
+      "name": "Mushrooms, white, raw",
+      "kcal_100g": 22,
+      "protein_100g": 3.09,
+      "carbs_100g": 3.26,
+      "fat_100g": 0.34
+    },
+    "usda:85481af6-5150-4df1-b9da-63c0e81dcd67": {
+      "name": "Vinegar, red wine",
+      "kcal_100g": 19,
+      "protein_100g": 0.04,
+      "carbs_100g": 0.27,
+      "fat_100g": 0
+    },
+    "usda:a5a96c0e-09f7-457c-bb2d-ca13539cd0fb": {
+      "name": "Bread, crumbs, dry, grated, plain",
+      "kcal_100g": 395,
+      "protein_100g": 13.4,
+      "carbs_100g": 72,
+      "fat_100g": 5.3
+    },
+    "usda:a6c8f1d0-2d33-4b39-9dbe-9ee57e9017d1": {
+      "name": "Peas, green, frozen, unprepared (Includes foods for USDA's Food Distribution Program)",
+      "kcal_100g": 77,
+      "protein_100g": 5.22,
+      "carbs_100g": 13.6,
+      "fat_100g": 0.4
+    },
+    "usda:ac00c386-7f10-4aae-9fa6-4165532a2a5a": {
+      "name": "Chicken, broilers or fryers, thigh, meat and skin, raw",
+      "kcal_100g": 221,
+      "protein_100g": 16.5,
+      "carbs_100g": 0.25,
+      "fat_100g": 16.6
+    },
+    "usda:adbc4a52-1b7f-4933-939f-37f106f7d5ea": {
+      "name": "Spices, paprika",
+      "kcal_100g": 282,
+      "protein_100g": 14.1,
+      "carbs_100g": 54,
+      "fat_100g": 12.9
+    },
+    "usda:bbd52f32-5b2a-46a4-889f-0a26b2acc583": {
+      "name": "Alcoholic beverage, wine, table, white",
+      "kcal_100g": 82,
+      "protein_100g": 0.07,
+      "carbs_100g": 2.6,
+      "fat_100g": 0
+    },
+    "usda:cfb5cd77-0484-4321-a9a5-b068601ed3fb": {
+      "name": "Onions, raw",
+      "kcal_100g": 40,
+      "protein_100g": 1.1,
+      "carbs_100g": 9.34,
+      "fat_100g": 0.1
+    },
+    "usda:d868fa38-215f-4598-ac28-7449c5808e05": {
+      "name": "Rosemary, fresh",
+      "kcal_100g": 131,
+      "protein_100g": 3.31,
+      "carbs_100g": 20.7,
+      "fat_100g": 5.86
+    },
+    "usda:da9c5e5c-0890-45c0-87c8-df73b3a35b77": {
+      "name": "Oranges, raw, all commercial varieties",
+      "kcal_100g": 47,
+      "protein_100g": 0.94,
+      "carbs_100g": 11.8,
+      "fat_100g": 0.12
+    },
+    "usda:df7d76a1-f43c-4786-bc9d-e0fbcd0bbac8": {
+      "name": "Vinegar, balsamic",
+      "kcal_100g": 88,
+      "protein_100g": 0.49,
+      "carbs_100g": 17,
+      "fat_100g": 0
+    },
+    "usda:e1129da9-4242-4c9f-b5de-5cf34eca478b": {
+      "name": "Potatoes, flesh and skin, raw",
+      "kcal_100g": 77,
+      "protein_100g": 2.05,
+      "carbs_100g": 17.5,
+      "fat_100g": 0.09
+    },
+    "usda:e26d35f8-d10e-4cd1-828e-b81849288cef": {
+      "name": "Garlic, raw",
+      "kcal_100g": 149,
+      "protein_100g": 6.36,
+      "carbs_100g": 33.1,
+      "fat_100g": 0.5
+    },
+    "usda:e6b38b5e-1069-4128-b82a-ebe04d24e34f": {
+      "name": "Honey",
+      "kcal_100g": 304,
+      "protein_100g": 0.3,
+      "carbs_100g": 82.4,
+      "fat_100g": 0
+    },
+    "usda:eb828ec8-3f0d-4858-b7d8-4d432e65fc43": {
+      "name": "Cauliflower, raw",
+      "kcal_100g": 25,
+      "protein_100g": 1.92,
+      "carbs_100g": 4.97,
+      "fat_100g": 0.28
+    },
+    "usda:f164397b-2997-4c1e-9775-579ee2d4bfe0": {
+      "name": "Eggplant, raw",
+      "kcal_100g": 25,
+      "protein_100g": 0.98,
+      "carbs_100g": 5.88,
+      "fat_100g": 0.18
+    }
+  }
+}

@@ -1,0 +1,67 @@
+[
+  { "product_key": "avocado", "categoryKey": "academy.atlas.cat.fruit", "sourceKey": "academy.source.kitchen_guide", "stages": [
+    { "id": "hard", "titleKey": "academy.ripe.hard", "hintKey": "academy.ripe.avocado.hard" },
+    { "id": "ripe", "titleKey": "academy.ripe.ripe", "hintKey": "academy.ripe.avocado.ripe" },
+    { "id": "soft", "titleKey": "academy.ripe.soft", "hintKey": "academy.ripe.avocado.soft" }
+  ]},
+  { "product_key": "banana", "categoryKey": "academy.atlas.cat.fruit", "sourceKey": "academy.source.kitchen_guide", "stages": [
+    { "id": "hard", "titleKey": "academy.ripe.hard", "hintKey": "academy.ripe.banana.hard" },
+    { "id": "ripe", "titleKey": "academy.ripe.ripe", "hintKey": "academy.ripe.banana.ripe" },
+    { "id": "soft", "titleKey": "academy.ripe.soft", "hintKey": "academy.ripe.banana.soft" }
+  ]},
+  { "product_key": "tomato", "categoryKey": "academy.atlas.cat.veg", "sourceKey": "academy.source.kitchen_guide", "stages": [
+    { "id": "hard", "titleKey": "academy.ripe.hard", "hintKey": "academy.ripe.tomato.hard" },
+    { "id": "ripe", "titleKey": "academy.ripe.ripe", "hintKey": "academy.ripe.tomato.ripe" },
+    { "id": "soft", "titleKey": "academy.ripe.soft", "hintKey": "academy.ripe.tomato.soft" }
+  ]},
+  { "product_key": "pears", "categoryKey": "academy.atlas.cat.fruit", "sourceKey": "academy.source.kitchen_guide", "stages": [
+    { "id": "hard", "titleKey": "academy.ripe.hard", "hintKey": "academy.ripe.pear.hard" },
+    { "id": "ripe", "titleKey": "academy.ripe.ripe", "hintKey": "academy.ripe.pear.ripe" },
+    { "id": "soft", "titleKey": "academy.ripe.soft", "hintKey": "academy.ripe.pear.soft" }
+  ]},
+  { "product_key": "mango", "categoryKey": "academy.atlas.cat.fruit", "sourceKey": "academy.source.kitchen_guide", "stages": [
+    { "id": "hard", "titleKey": "academy.ripe.hard", "hintKey": "academy.ripe.mango.hard" },
+    { "id": "ripe", "titleKey": "academy.ripe.ripe", "hintKey": "academy.ripe.mango.ripe" },
+    { "id": "soft", "titleKey": "academy.ripe.soft", "hintKey": "academy.ripe.mango.soft" }
+  ]},
+  { "product_key": "kiwi", "categoryKey": "academy.atlas.cat.fruit", "sourceKey": "academy.source.kitchen_guide", "stages": [
+    { "id": "hard", "titleKey": "academy.ripe.hard", "hintKey": "academy.ripe.kiwi.hard" },
+    { "id": "ripe", "titleKey": "academy.ripe.ripe", "hintKey": "academy.ripe.kiwi.ripe" },
+    { "id": "soft", "titleKey": "academy.ripe.soft", "hintKey": "academy.ripe.kiwi.soft" }
+  ]},
+  { "product_key": "peach", "categoryKey": "academy.atlas.cat.fruit", "sourceKey": "academy.source.kitchen_guide", "stages": [
+    { "id": "hard", "titleKey": "academy.ripe.hard", "hintKey": "academy.ripe.peach.hard" },
+    { "id": "ripe", "titleKey": "academy.ripe.ripe", "hintKey": "academy.ripe.peach.ripe" },
+    { "id": "soft", "titleKey": "academy.ripe.soft", "hintKey": "academy.ripe.peach.soft" }
+  ]},
+  { "product_key": "melon", "categoryKey": "academy.atlas.cat.fruit", "sourceKey": "academy.source.kitchen_guide", "stages": [
+    { "id": "hard", "titleKey": "academy.ripe.hard", "hintKey": "academy.ripe.melon.hard" },
+    { "id": "ripe", "titleKey": "academy.ripe.ripe", "hintKey": "academy.ripe.melon.ripe" },
+    { "id": "soft", "titleKey": "academy.ripe.soft", "hintKey": "academy.ripe.melon.soft" }
+  ]},
+  { "product_key": "plums", "categoryKey": "academy.atlas.cat.fruit", "sourceKey": "academy.source.kitchen_guide", "stages": [
+    { "id": "hard", "titleKey": "academy.ripe.hard", "hintKey": "academy.ripe.plum.hard" },
+    { "id": "ripe", "titleKey": "academy.ripe.ripe", "hintKey": "academy.ripe.plum.ripe" },
+    { "id": "soft", "titleKey": "academy.ripe.soft", "hintKey": "academy.ripe.plum.soft" }
+  ]},
+  { "product_key": "apricots", "categoryKey": "academy.atlas.cat.fruit", "sourceKey": "academy.source.kitchen_guide", "stages": [
+    { "id": "hard", "titleKey": "academy.ripe.hard", "hintKey": "academy.ripe.apricot.hard" },
+    { "id": "ripe", "titleKey": "academy.ripe.ripe", "hintKey": "academy.ripe.apricot.ripe" },
+    { "id": "soft", "titleKey": "academy.ripe.soft", "hintKey": "academy.ripe.apricot.soft" }
+  ]},
+  { "product_key": "nectarines", "categoryKey": "academy.atlas.cat.fruit", "sourceKey": "academy.source.kitchen_guide", "stages": [
+    { "id": "hard", "titleKey": "academy.ripe.hard", "hintKey": "academy.ripe.nectarine.hard" },
+    { "id": "ripe", "titleKey": "academy.ripe.ripe", "hintKey": "academy.ripe.nectarine.ripe" },
+    { "id": "soft", "titleKey": "academy.ripe.soft", "hintKey": "academy.ripe.nectarine.soft" }
+  ]},
+  { "product_key": "papaya", "categoryKey": "academy.atlas.cat.fruit", "sourceKey": "academy.source.kitchen_guide", "stages": [
+    { "id": "hard", "titleKey": "academy.ripe.hard", "hintKey": "academy.ripe.papaya.hard" },
+    { "id": "ripe", "titleKey": "academy.ripe.ripe", "hintKey": "academy.ripe.papaya.ripe" },
+    { "id": "soft", "titleKey": "academy.ripe.soft", "hintKey": "academy.ripe.papaya.soft" }
+  ]},
+  { "product_key": "cat_plantains", "categoryKey": "academy.atlas.cat.fruit", "sourceKey": "academy.source.kitchen_guide", "stages": [
+    { "id": "hard", "titleKey": "academy.ripe.hard", "hintKey": "academy.ripe.plantain.hard" },
+    { "id": "ripe", "titleKey": "academy.ripe.ripe", "hintKey": "academy.ripe.plantain.ripe" },
+    { "id": "soft", "titleKey": "academy.ripe.soft", "hintKey": "academy.ripe.plantain.soft" }
+  ]}
+]

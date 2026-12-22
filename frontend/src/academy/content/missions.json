@@ -1,0 +1,83 @@
+[
+  { "id": "perfect_egg", "titleKey": "academy.node.d7", "holoKey": "academy.holo.cook_egg", "minutes": 15, "servings": 1,
+    "contains": ["eggs"],
+    "ingredients": [
+      { "product_key": "eggs", "key": "academy.mission.perfect_egg.i1" }
+    ],
+    "steps": [
+      { "key": "academy.mission.perfect_egg.s1" },
+      { "key": "academy.mission.perfect_egg.s2" },
+      { "key": "academy.mission.perfect_egg.s3", "timer_s": 600, "source_ref": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/shell-eggs-farm-table" },
+      { "key": "academy.mission.perfect_egg.s4" },
+      { "key": "academy.mission.perfect_egg.s5", "source_ref": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/shell-eggs-farm-table" }
+    ]
+  },
+  { "id": "dice_onion", "titleKey": "academy.node.d9", "holoKey": "academy.holo.cook_onion", "minutes": 10, "servings": 2,
+    "contains": ["alliums"],
+    "ingredients": [
+      { "product_key": "onion", "key": "academy.mission.dice_onion.i1" },
+      { "product_key": "oil", "key": "academy.mission.dice_onion.i2" },
+      { "product_key": "salt", "key": "academy.mission.dice_onion.i3" }
+    ],
+    "steps": [
+      { "key": "academy.mission.dice_onion.s1" },
+      { "key": "academy.mission.dice_onion.s2" },
+      { "key": "academy.mission.dice_onion.s3" },
+      { "key": "academy.mission.dice_onion.s4", "timer_s": 480 },
+      { "key": "academy.mission.dice_onion.s5", "source_ref": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/cutting-boards" }
+    ]
+  },
+  { "id": "sauce", "titleKey": "academy.node.d12", "holoKey": "academy.holo.cook_stir", "minutes": 25, "servings": 2,
+    "contains": ["alliums", "tomatoes"],
+    "ingredients": [
+      { "product_key": "onion", "key": "academy.mission.sauce.i1" },
+      { "product_key": "garlic", "key": "academy.mission.sauce.i2" },
+      { "product_key": "cannedtomatoes", "key": "academy.mission.sauce.i3" },
+      { "product_key": "oliveoil", "key": "academy.mission.sauce.i4" },
+      { "product_key": "salt", "key": "academy.mission.sauce.i5" }
+    ],
+    "steps": [
+      { "key": "academy.mission.sauce.s1" },
+      { "key": "academy.mission.sauce.s2", "timer_s": 300 },
+      { "key": "academy.mission.sauce.s3" },
+      { "key": "academy.mission.sauce.s4", "timer_s": 900 },
+      { "key": "academy.mission.sauce.s5" },
+      { "key": "academy.mission.sauce.s6", "source_ref": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety" }
+    ]
+  },
+  { "id": "dough", "titleKey": "academy.node.d18", "holoKey": "academy.holo.cook_dough", "minutes": 35, "servings": 4,
+    "contains": ["gluten", "wheat"],
+    "ingredients": [
+      { "product_key": "flour", "key": "academy.mission.dough.i1" },
+      { "product_key": "water", "key": "academy.mission.dough.i2" },
+      { "product_key": "oil", "key": "academy.mission.dough.i3" },
+      { "product_key": "salt", "key": "academy.mission.dough.i4" }
+    ],
+    "steps": [
+      { "key": "academy.mission.dough.s1", "source_ref": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/refrigeration" },
+      { "key": "academy.mission.dough.s2" },
+      { "key": "academy.mission.dough.s3", "timer_s": 300 },
+      { "key": "academy.mission.dough.s4", "timer_s": 900 },
+      { "key": "academy.mission.dough.s5" }
+    ]
+  },
+  { "id": "prep_two_days", "titleKey": "academy.node.d20", "holoKey": "academy.holo.cook_next", "minutes": 45, "servings": 4,
+    "contains": ["rice", "nightshades", "alliums"],
+    "ingredients": [
+      { "product_key": "rice", "key": "academy.mission.prep_two_days.i1" },
+      { "product_key": "zucchini", "key": "academy.mission.prep_two_days.i2" },
+      { "product_key": "peppers", "key": "academy.mission.prep_two_days.i3" },
+      { "product_key": "onion", "key": "academy.mission.prep_two_days.i4" },
+      { "product_key": "oil", "key": "academy.mission.prep_two_days.i5" },
+      { "product_key": "salt", "key": "academy.mission.prep_two_days.i6" }
+    ],
+    "steps": [
+      { "key": "academy.mission.prep_two_days.s1", "timer_s": 900 },
+      { "key": "academy.mission.prep_two_days.s2" },
+      { "key": "academy.mission.prep_two_days.s3", "timer_s": 1500 },
+      { "key": "academy.mission.prep_two_days.s4", "source_ref": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/refrigeration" },
+      { "key": "academy.mission.prep_two_days.s5", "source_ref": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety" },
+      { "key": "academy.mission.prep_two_days.s6", "source_ref": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety" }
+    ]
+  }
+]

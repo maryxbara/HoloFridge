@@ -1,0 +1,2676 @@
+{
+  "version": 1,
+  "collection": {
+    "title": {
+      "en": "The Chef’s Table.",
+      "ua": "Шефський стіл."
+    },
+    "line": {
+      "en": "Each plate built like a restaurant’s: a base, a sauce, a garnish, then the plating.",
+      "ua": "Кожна тарілка зібрана, як у ресторані: основа, соус, гарнір, потім подача."
+    }
+  },
+  "dishes": [
+    {
+      "id": "duck-cherry",
+      "category": "meat",
+      "level": "advanced",
+      "photo": "duck-cherry",
+      "title": {
+        "en": "Duck breast, cherry jus",
+        "ua": "Качина грудка, вишневий жу"
+      },
+      "line": {
+        "en": "Crisp skin, a glossy jus, celeriac purée.",
+        "ua": "Хрустка шкірка, глянцевий жу, пюре з селери."
+      },
+      "safety": {
+        "text": {
+          "en": "Cook the duck to 74 °C inside, the safe minimum for all poultry.",
+          "ua": "Готуйте качку до 74 °C всередині: це безпечний мінімум для всієї птиці."
+        },
+        "source": {
+          "title": "FoodSafety.gov, Safe Minimum Internal Temperatures",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+        }
+      },
+      "ingredients": [
+        {
+          "key": "duck",
+          "grams": 400,
+          "name": {
+            "en": "2 duck breasts, skin on",
+            "ua": "2 качині грудки зі шкіркою"
+          },
+          "usda": "Duck, domesticated, meat and skin, raw",
+          "price_key": "duck"
+        },
+        {
+          "key": "celeriac",
+          "grams": 300,
+          "name": {
+            "en": "Celeriac",
+            "ua": "Корінь селери"
+          },
+          "usda": "Celeriac, raw",
+          "price_key": null
+        },
+        {
+          "key": "milk",
+          "grams": 150,
+          "name": {
+            "en": "Whole milk",
+            "ua": "Незбиране молоко"
+          },
+          "usda": "Milk, whole, 3.25% milkfat, with added vitamin D",
+          "price_key": "milk"
+        },
+        {
+          "key": "butter",
+          "grams": 40,
+          "name": {
+            "en": "Cold butter, in cubes",
+            "ua": "Холодне вершкове масло кубиками"
+          },
+          "usda": "Butter, without salt",
+          "price_key": "butter"
+        },
+        {
+          "key": "shallot",
+          "grams": 30,
+          "name": {
+            "en": "1 shallot",
+            "ua": "1 цибуля-шалот"
+          },
+          "usda": "Shallots, raw",
+          "price_key": null
+        },
+        {
+          "key": "red_wine",
+          "grams": 100,
+          "name": {
+            "en": "Red wine",
+            "ua": "Червоне вино"
+          },
+          "usda": "Alcoholic beverage, wine, table, red",
+          "price_key": "wine"
+        },
+        {
+          "key": "chicken_stock",
+          "grams": 200,
+          "name": {
+            "en": "Chicken stock",
+            "ua": "Курячий бульйон"
+          },
+          "usda": "Soup, chicken broth, ready-to-serve",
+          "price_key": null
+        },
+        {
+          "key": "cherries",
+          "grams": 120,
+          "name": {
+            "en": "Cherries, pitted",
+            "ua": "Вишні без кісточок"
+          },
+          "usda": "Cherries, sweet, raw",
+          "price_key": "cherries"
+        },
+        {
+          "key": "thyme",
+          "grams": 2,
+          "name": {
+            "en": "Thyme",
+            "ua": "Чебрець"
+          },
+          "usda": "Thyme, fresh",
+          "price_key": "thyme"
+        }
+      ],
+      "parts": [
+        {
+          "id": "base",
+          "minutes": 35,
+          "title": {
+            "en": "The duck",
+            "ua": "Качка"
+          },
+          "steps": [
+            {
+              "en": "Score the skin in a fine crosshatch without cutting the meat, then salt both sides.",
+              "ua": "Наріжте шкірку дрібною сіткою, не зачіпаючи м’ясо, і посоліть з обох боків."
+            },
+            {
+              "en": "Lay the breasts skin down in a cold pan, then set it over medium-low heat.",
+              "ua": "Покладіть грудки шкіркою донизу на холодну пательню й поставте на середньо-слабкий вогонь."
+            },
+            {
+              "en": "Render the fat for 12 to 15 minutes, pouring it off as it gathers, until the skin is deep gold.",
+              "ua": "Витоплюйте жир 12–15 хвилин, зливаючи його, доки шкірка стане насичено-золотою."
+            },
+            {
+              "en": "Turn the breasts and finish in a 180 °C oven until they reach 74 °C inside.",
+              "ua": "Переверніть грудки й доведіть у духовці при 180 °C до 74 °C всередині."
+            },
+            {
+              "en": "Rest the duck for 5 minutes, then slice it across the grain.",
+              "ua": "Дайте качці відпочити 5 хвилин і наріжте впоперек волокон."
+            }
+          ],
+          "technique": {
+            "name": {
+              "en": "Rendering",
+              "ua": "Витоплювання"
+            },
+            "text": {
+              "en": "A cold start melts the fat slowly, so the skin crisps before the meat overcooks.",
+              "ua": "Холодний старт повільно розтоплює жир, тож шкірка хрусткне раніше, ніж м’ясо пересохне."
+            }
+          }
+        },
+        {
+          "id": "garnish",
+          "minutes": 25,
+          "title": {
+            "en": "Celeriac purée",
+            "ua": "Пюре з селери"
+          },
+          "steps": [
+            {
+              "en": "Peel the celeriac, cut it into even cubes and simmer it in the milk for 20 minutes.",
+              "ua": "Очистьте селеру, наріжте рівними кубиками й томіть у молоці 20 хвилин."
+            },
+            {
+              "en": "Blend it with 20 g of butter and a little of the milk until silky, then season.",
+              "ua": "Збийте блендером з 20 г масла й трохи молока до шовковистості та приправте."
+            }
+          ]
+        },
+        {
+          "id": "sauce",
+          "minutes": 20,
+          "title": {
+            "en": "Cherry jus",
+            "ua": "Вишневий жу"
+          },
+          "steps": [
+            {
+              "en": "Soften the chopped shallot in a spoon of the duck fat.",
+              "ua": "Розм’якшіть подрібнений шалот на ложці качиного жиру."
+            },
+            {
+              "en": "Pour in the red wine and reduce it by half.",
+              "ua": "Влийте червоне вино й уваріть наполовину."
+            },
+            {
+              "en": "Add the stock, most of the cherries and the thyme, then simmer until it coats a spoon.",
+              "ua": "Додайте бульйон, більшу частину вишень і чебрець та томіть, доки соус обволікатиме ложку."
+            },
+            {
+              "en": "Off the heat, whisk in 20 g of cold butter, one cube at a time.",
+              "ua": "Зніміть з вогню й вмішайте 20 г холодного масла, по кубику."
+            }
+          ],
+          "technique": {
+            "name": {
+              "en": "Monter au beurre",
+              "ua": "Монте о бер"
+            },
+            "text": {
+              "en": "Cold butter whisked in off the heat makes the sauce glossy and keeps it smooth.",
+              "ua": "Холодне масло, вмішане поза вогнем, робить соус глянцевим і гладким."
+            }
+          }
+        }
+      ],
+      "plating": [
+        {
+          "en": "A swoosh of celeriac purée, left of centre.",
+          "ua": "Мазок пюре з селери ліворуч від центру."
+        },
+        {
+          "en": "Five slices of duck, fanned over the purée.",
+          "ua": "П’ять скибочок качки віялом на пюре."
+        },
+        {
+          "en": "Three cherries, at the ends of the fan.",
+          "ua": "Три вишні на кінцях віяла."
+        },
+        {
+          "en": "The jus, a spoonful beside the duck, never over it.",
+          "ua": "Жу, ложка поруч із качкою, ніколи зверху."
+        },
+        {
+          "en": "A few thyme leaves, last.",
+          "ua": "Кілька листочків чебрецю наостанок."
+        }
+      ],
+      "n": 1,
+      "serves": 2,
+      "minutes": {
+        "prep": 30,
+        "cook": 60,
+        "total": 90
+      },
+      "nutrition": {
+        "kcal": 1158,
+        "protein_g": 29.5,
+        "fat_g": 98.1,
+        "carbs_g": 31.5,
+        "source": "USDA FoodData Central, SR Legacy (Holo products table)",
+        "counted": 9,
+        "of": 9,
+        "basis": {
+          "en": "Raw weights, everything in the pan counted: fat you pour off and alcohol that cooks away are still in the figure, so the plate carries a little less.",
+          "ua": "Сирі ваги, враховано все в пательні: злитий жир і випарений алкоголь теж у цифрі, тож на тарілці трохи менше."
+        }
+      }
+    },
+    {
+      "id": "beef-bordelaise",
+      "category": "meat",
+      "level": "advanced",
+      "photo": "beef-bordelaise",
+      "title": {
+        "en": "Beef fillet, red wine reduction",
+        "ua": "Яловича вирізка, редукція червоного вина"
+      },
+      "line": {
+        "en": "A seared fillet, a deep reduction, the smoothest potato purée.",
+        "ua": "Обсмажена вирізка, глибока редукція, найніжніше картопляне пюре."
+      },
+      "safety": {
+        "text": {
+          "en": "Cook to 63 °C inside, then rest 3 minutes, the safe minimum for beef, lamb and pork.",
+          "ua": "Готуйте до 63 °C всередині й дайте відпочити 3 хвилини: це безпечний мінімум для яловичини, баранини й свинини."
+        },
+        "source": {
+          "title": "FoodSafety.gov, Safe Minimum Internal Temperatures",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+        }
+      },
+      "ingredients": [
+        {
+          "key": "beef",
+          "grams": 320,
+          "name": {
+            "en": "2 beef fillet steaks, 4 cm thick",
+            "ua": "2 стейки з вирізки завтовшки 4 см"
+          },
+          "usda": "Beef, tenderloin, steak, separable lean only, trimmed to 1/8\" fat, all grades, raw",
+          "price_key": "beef"
+        },
+        {
+          "key": "potatoes",
+          "grams": 400,
+          "name": {
+            "en": "Floury potatoes",
+            "ua": "Розсипчаста картопля"
+          },
+          "usda": "Potatoes, flesh and skin, raw",
+          "price_key": "potatoes"
+        },
+        {
+          "key": "butter",
+          "grams": 60,
+          "name": {
+            "en": "Butter",
+            "ua": "Вершкове масло"
+          },
+          "usda": "Butter, without salt",
+          "price_key": "butter"
+        },
+        {
+          "key": "milk",
+          "grams": 100,
+          "name": {
+            "en": "Whole milk, warm",
+            "ua": "Тепле незбиране молоко"
+          },
+          "usda": "Milk, whole, 3.25% milkfat, with added vitamin D",
+          "price_key": "milk"
+        },
+        {
+          "key": "shallot",
+          "grams": 30,
+          "name": {
+            "en": "1 shallot",
+            "ua": "1 цибуля-шалот"
+          },
+          "usda": "Shallots, raw",
+          "price_key": null
+        },
+        {
+          "key": "red_wine",
+          "grams": 200,
+          "name": {
+            "en": "Red wine",
+            "ua": "Червоне вино"
+          },
+          "usda": "Alcoholic beverage, wine, table, red",
+          "price_key": "wine"
+        },
+        {
+          "key": "chicken_stock",
+          "grams": 200,
+          "name": {
+            "en": "Stock",
+            "ua": "Бульйон"
+          },
+          "usda": "Soup, chicken broth, ready-to-serve",
+          "price_key": null
+        },
+        {
+          "key": "thyme",
+          "grams": 2,
+          "name": {
+            "en": "Thyme",
+            "ua": "Чебрець"
+          },
+          "usda": "Thyme, fresh",
+          "price_key": "thyme"
+        },
+        {
+          "key": "garlic",
+          "grams": 6,
+          "name": {
+            "en": "2 garlic cloves, crushed",
+            "ua": "2 зубчики часнику, роздавлені"
+          },
+          "usda": "Garlic, raw",
+          "price_key": "garlic"
+        },
+        {
+          "key": "olive_oil",
+          "grams": 10,
+          "name": {
+            "en": "Oil, for searing",
+            "ua": "Олія для обсмажування"
+          },
+          "usda": "Oil, olive, salad or cooking",
+          "price_key": "olive oil"
+        }
+      ],
+      "parts": [
+        {
+          "id": "base",
+          "minutes": 20,
+          "title": {
+            "en": "The fillet",
+            "ua": "Вирізка"
+          },
+          "steps": [
+            {
+              "en": "Bring the steaks to room temperature for 30 minutes, then salt them well.",
+              "ua": "Залиште стейки на 30 хвилин при кімнатній температурі й добре посоліть."
+            },
+            {
+              "en": "Sear them in a very hot pan for 2 to 3 minutes a side, until a dark crust forms.",
+              "ua": "Обсмажте на дуже гарячій пательні по 2–3 хвилини з кожного боку до темної скоринки."
+            },
+            {
+              "en": "Add 20 g of butter, the garlic and thyme, and baste for one minute.",
+              "ua": "Додайте 20 г масла, часник і чебрець та поливайте м’ясо маслом хвилину."
+            },
+            {
+              "en": "Finish in a 180 °C oven until 63 °C inside, then rest for 3 minutes.",
+              "ua": "Доведіть у духовці при 180 °C до 63 °C всередині й дайте відпочити 3 хвилини."
+            }
+          ],
+          "technique": {
+            "name": {
+              "en": "Arroser",
+              "ua": "Арозе"
+            },
+            "text": {
+              "en": "Spooning foaming butter over the meat browns the top while the pan browns the base.",
+              "ua": "Пінисте масло, яким поливають м’ясо, рум’янить верх, поки пательня рум’янить низ."
+            }
+          }
+        },
+        {
+          "id": "garnish",
+          "minutes": 30,
+          "title": {
+            "en": "Pommes purée",
+            "ua": "Пом пюре"
+          },
+          "steps": [
+            {
+              "en": "Simmer the peeled potatoes in salted water until a knife slides in without resistance.",
+              "ua": "Варіть очищену картоплю в підсоленій воді, доки ніж входитиме без опору."
+            },
+            {
+              "en": "Pass them through a ricer while hot.",
+              "ua": "Протріть гарячою через прес для картоплі."
+            },
+            {
+              "en": "Beat in 20 g of cold butter, then the warm milk, a little at a time.",
+              "ua": "Вбийте 20 г холодного масла, потім поступово тепле молоко."
+            }
+          ],
+          "technique": {
+            "name": {
+              "en": "Ricer, not blender",
+              "ua": "Прес, не блендер"
+            },
+            "text": {
+              "en": "A blender overworks the starch and turns potatoes gluey, a ricer keeps them light.",
+              "ua": "Блендер перетирає крохмаль і робить картоплю клейкою, а прес лишає її легкою."
+            }
+          }
+        },
+        {
+          "id": "sauce",
+          "minutes": 25,
+          "title": {
+            "en": "Red wine reduction",
+            "ua": "Редукція червоного вина"
+          },
+          "steps": [
+            {
+              "en": "Soften the shallot in the steak pan.",
+              "ua": "Розм’якшіть шалот на пательні після стейків."
+            },
+            {
+              "en": "Add the wine and reduce it until only a third remains.",
+              "ua": "Влийте вино й уваріть, доки лишиться третина."
+            },
+            {
+              "en": "Add the stock and reduce again until it coats a spoon.",
+              "ua": "Додайте бульйон і знову уваріть, доки соус обволікатиме ложку."
+            },
+            {
+              "en": "Off the heat, whisk in the last 20 g of cold butter.",
+              "ua": "Поза вогнем вмішайте останні 20 г холодного масла."
+            }
+          ],
+          "technique": {
+            "name": {
+              "en": "Nappe",
+              "ua": "Нап"
+            },
+            "text": {
+              "en": "The sauce is ready when it coats a spoon and a finger drawn through it leaves a clean line.",
+              "ua": "Соус готовий, коли обволікає ложку, а слід пальця лишає чисту лінію."
+            }
+          }
+        }
+      ],
+      "plating": [
+        {
+          "en": "A spoon of purée, swept into a crescent.",
+          "ua": "Ложка пюре півмісяцем."
+        },
+        {
+          "en": "The fillet, whole or halved to show the centre, beside it.",
+          "ua": "Вирізка поруч, ціла або розрізана навпіл, щоб показати серцевину."
+        },
+        {
+          "en": "The reduction, poured around, not over the crust.",
+          "ua": "Редукція навколо, не на скоринку."
+        },
+        {
+          "en": "A sprig of thyme, last.",
+          "ua": "Гілочка чебрецю наостанок."
+        }
+      ],
+      "n": 2,
+      "serves": 2,
+      "minutes": {
+        "prep": 25,
+        "cook": 50,
+        "total": 75
+      },
+      "nutrition": {
+        "kcal": 796,
+        "protein_g": 42.6,
+        "fat_g": 41.8,
+        "carbs_g": 44.2,
+        "source": "USDA FoodData Central, SR Legacy (Holo products table)",
+        "counted": 10,
+        "of": 10,
+        "basis": {
+          "en": "Raw weights, everything in the pan counted: fat you pour off and alcohol that cooks away are still in the figure, so the plate carries a little less.",
+          "ua": "Сирі ваги, враховано все в пательні: злитий жир і випарений алкоголь теж у цифрі, тож на тарілці трохи менше."
+        }
+      }
+    },
+    {
+      "id": "lamb-herb-crust",
+      "category": "meat",
+      "level": "advanced",
+      "photo": "lamb-herb-crust",
+      "title": {
+        "en": "Rack of lamb, herb crust",
+        "ua": "Каре ягняти в трав’яній скоринці"
+      },
+      "line": {
+        "en": "A green herb crust and a slow-cooked spiral of vegetables.",
+        "ua": "Зелена трав’яна скоринка й спіраль повільно томлених овочів."
+      },
+      "safety": {
+        "text": {
+          "en": "Cook to 63 °C inside, then rest 3 minutes, the safe minimum for beef, lamb and pork.",
+          "ua": "Готуйте до 63 °C всередині й дайте відпочити 3 хвилини: це безпечний мінімум для яловичини, баранини й свинини."
+        },
+        "source": {
+          "title": "FoodSafety.gov, Safe Minimum Internal Temperatures",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+        }
+      },
+      "ingredients": [
+        {
+          "key": "lamb",
+          "grams": 360,
+          "name": {
+            "en": "1 rack of lamb, about 600 g with bone",
+            "ua": "1 каре ягняти, близько 600 г з кісткою"
+          },
+          "usda": "Lamb, Australian, imported, fresh, rib chop/rack roast, frenched, bone-in, separable lean and fat, trimmed to 1/8\" fat, raw",
+          "price_key": "lamb"
+        },
+        {
+          "key": "breadcrumbs",
+          "grams": 30,
+          "name": {
+            "en": "Fine breadcrumbs",
+            "ua": "Дрібні сухарі"
+          },
+          "usda": "Bread, crumbs, dry, grated, plain",
+          "price_key": null
+        },
+        {
+          "key": "parsley",
+          "grams": 10,
+          "name": {
+            "en": "Parsley",
+            "ua": "Петрушка"
+          },
+          "usda": "Parsley, fresh",
+          "price_key": "parsley"
+        },
+        {
+          "key": "mustard",
+          "grams": 10,
+          "name": {
+            "en": "Mustard",
+            "ua": "Гірчиця"
+          },
+          "usda": "Mustard, prepared, yellow",
+          "price_key": "mustard"
+        },
+        {
+          "key": "garlic",
+          "grams": 6,
+          "name": {
+            "en": "2 garlic cloves",
+            "ua": "2 зубчики часнику"
+          },
+          "usda": "Garlic, raw",
+          "price_key": "garlic"
+        },
+        {
+          "key": "olive_oil",
+          "grams": 25,
+          "name": {
+            "en": "Olive oil",
+            "ua": "Оливкова олія"
+          },
+          "usda": "Oil, olive, salad or cooking",
+          "price_key": "olive oil"
+        },
+        {
+          "key": "zucchini",
+          "grams": 150,
+          "name": {
+            "en": "Zucchini",
+            "ua": "Цукіні"
+          },
+          "usda": "Squash, summer, zucchini, includes skin, raw",
+          "price_key": "zucchini"
+        },
+        {
+          "key": "eggplant",
+          "grams": 150,
+          "name": {
+            "en": "Slim eggplant",
+            "ua": "Тонкий баклажан"
+          },
+          "usda": "Eggplant, raw",
+          "price_key": "eggplant"
+        },
+        {
+          "key": "tomatoes",
+          "grams": 150,
+          "name": {
+            "en": "Plum tomatoes",
+            "ua": "Помідори «сливка»"
+          },
+          "usda": "Tomatoes, red, ripe, raw, year round average",
+          "price_key": "tomatoes"
+        },
+        {
+          "key": "red_pepper",
+          "grams": 100,
+          "name": {
+            "en": "Red pepper",
+            "ua": "Червоний перець"
+          },
+          "usda": "Peppers, sweet, red, raw",
+          "price_key": "peppers"
+        },
+        {
+          "key": "onion",
+          "grams": 80,
+          "name": {
+            "en": "Onion",
+            "ua": "Цибуля"
+          },
+          "usda": "Onions, raw",
+          "price_key": "onions"
+        },
+        {
+          "key": "thyme",
+          "grams": 2,
+          "name": {
+            "en": "Thyme",
+            "ua": "Чебрець"
+          },
+          "usda": "Thyme, fresh",
+          "price_key": "thyme"
+        }
+      ],
+      "parts": [
+        {
+          "id": "base",
+          "minutes": 40,
+          "title": {
+            "en": "The rack",
+            "ua": "Каре"
+          },
+          "steps": [
+            {
+              "en": "Season the rack and sear the fat side until golden, then let it cool for 5 minutes.",
+              "ua": "Приправте каре й обсмажте жирним боком до золотистого, потім охолодіть 5 хвилин."
+            },
+            {
+              "en": "Blitz the breadcrumbs, parsley, garlic and a spoon of oil into a bright green crumb.",
+              "ua": "Подрібніть сухарі, петрушку, часник і ложку олії в яскраво-зелену крихту."
+            },
+            {
+              "en": "Brush the fat side with mustard and press the crumb on firmly.",
+              "ua": "Змастіть жирний бік гірчицею й щільно притисніть крихту."
+            },
+            {
+              "en": "Roast at 200 °C until 63 °C inside, then rest for 3 minutes before carving.",
+              "ua": "Запікайте при 200 °C до 63 °C всередині й дайте відпочити 3 хвилини перед нарізанням."
+            }
+          ],
+          "technique": {
+            "name": {
+              "en": "Persillade crust",
+              "ua": "Скоринка персіяд"
+            },
+            "text": {
+              "en": "Mustard is the glue: it holds the herb crumb on and seasons the meat beneath it.",
+              "ua": "Гірчиця тут як клей: тримає трав’яну крихту й приправляє м’ясо під нею."
+            }
+          }
+        },
+        {
+          "id": "garnish",
+          "minutes": 60,
+          "title": {
+            "en": "Confit vegetables",
+            "ua": "Конфі з овочів"
+          },
+          "steps": [
+            {
+              "en": "Soften the onion and pepper in oil, then spread them in a small dish.",
+              "ua": "Розм’якшіть цибулю й перець в олії та викладіть у невелику форму."
+            },
+            {
+              "en": "Slice the zucchini, eggplant and tomatoes 3 mm thin.",
+              "ua": "Наріжте цукіні, баклажан і помідори скибками по 3 мм."
+            },
+            {
+              "en": "Overlap them in a tight spiral, alternating colours, on top.",
+              "ua": "Викладіть зверху щільною спіраллю, чергуючи кольори."
+            },
+            {
+              "en": "Brush with oil, add thyme, cover with paper and bake at 150 °C for 50 minutes.",
+              "ua": "Змастіть олією, додайте чебрець, накрийте папером і запікайте при 150 °C 50 хвилин."
+            }
+          ],
+          "technique": {
+            "name": {
+              "en": "Confit byaldi",
+              "ua": "Конфі біяльді"
+            },
+            "text": {
+              "en": "Thin slices under paper cook slowly in their own juice and keep their shape.",
+              "ua": "Тонкі скибки під папером повільно готуються у власному соку й тримають форму."
+            }
+          }
+        }
+      ],
+      "plating": [
+        {
+          "en": "A ring of confit vegetables, lifted with a spatula, slightly off centre.",
+          "ua": "Кільце конфі, перенесене лопаткою, трохи вбік від центру."
+        },
+        {
+          "en": "Two double cutlets, bones crossed, leaning on the vegetables.",
+          "ua": "Дві подвійні котлетки, кістки навхрест, на овочах."
+        },
+        {
+          "en": "The pan juices, a few drops around.",
+          "ua": "Кілька крапель соку з пательні навколо."
+        }
+      ],
+      "n": 3,
+      "serves": 2,
+      "minutes": {
+        "prep": 40,
+        "cook": 60,
+        "total": 100
+      },
+      "nutrition": {
+        "kcal": 681,
+        "protein_g": 44.2,
+        "fat_g": 44.7,
+        "carbs_g": 29.1,
+        "source": "USDA FoodData Central, SR Legacy (Holo products table)",
+        "counted": 12,
+        "of": 12,
+        "basis": {
+          "en": "Raw weights, everything in the pan counted: fat you pour off and alcohol that cooks away are still in the figure, so the plate carries a little less.",
+          "ua": "Сирі ваги, враховано все в пательні: злитий жир і випарений алкоголь теж у цифрі, тож на тарілці трохи менше."
+        }
+      }
+    },
+    {
+      "id": "pork-apple-sage",
+      "category": "meat",
+      "level": "intermediate",
+      "photo": "pork-apple-sage",
+      "title": {
+        "en": "Pork tenderloin, apple and sage",
+        "ua": "Свиняча вирізка, яблуко й шавлія"
+      },
+      "line": {
+        "en": "Golden fondant potatoes, caramelised apple, a sage cream sauce.",
+        "ua": "Золотий картопляний фондан, карамелізоване яблуко, вершковий соус із шавлією."
+      },
+      "safety": {
+        "text": {
+          "en": "Cook to 63 °C inside, then rest 3 minutes, the safe minimum for beef, lamb and pork.",
+          "ua": "Готуйте до 63 °C всередині й дайте відпочити 3 хвилини: це безпечний мінімум для яловичини, баранини й свинини."
+        },
+        "source": {
+          "title": "FoodSafety.gov, Safe Minimum Internal Temperatures",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+        }
+      },
+      "ingredients": [
+        {
+          "key": "pork",
+          "grams": 350,
+          "name": {
+            "en": "1 pork tenderloin",
+            "ua": "1 свиняча вирізка"
+          },
+          "usda": "Pork, fresh, loin, tenderloin, separable lean only, raw",
+          "price_key": "pork"
+        },
+        {
+          "key": "apples",
+          "grams": 200,
+          "name": {
+            "en": "2 firm apples",
+            "ua": "2 тверді яблука"
+          },
+          "usda": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",
+          "price_key": "apples"
+        },
+        {
+          "key": "sage",
+          "grams": 4,
+          "name": {
+            "en": "Sage leaves",
+            "ua": "Листя шавлії"
+          },
+          "usda": "Spices, sage, ground",
+          "price_key": "sage"
+        },
+        {
+          "key": "butter",
+          "grams": 50,
+          "name": {
+            "en": "Butter",
+            "ua": "Вершкове масло"
+          },
+          "usda": "Butter, without salt",
+          "price_key": "butter"
+        },
+        {
+          "key": "shallot",
+          "grams": 30,
+          "name": {
+            "en": "1 shallot",
+            "ua": "1 цибуля-шалот"
+          },
+          "usda": "Shallots, raw",
+          "price_key": null
+        },
+        {
+          "key": "apple_juice",
+          "grams": 150,
+          "name": {
+            "en": "Apple juice, unsweetened",
+            "ua": "Яблучний сік без цукру"
+          },
+          "usda": "Apple juice, canned or bottled, unsweetened, without added ascorbic acid",
+          "price_key": "juice"
+        },
+        {
+          "key": "cream",
+          "grams": 60,
+          "name": {
+            "en": "Heavy cream",
+            "ua": "Жирні вершки"
+          },
+          "usda": "Cream, fluid, heavy whipping",
+          "price_key": "cream"
+        },
+        {
+          "key": "potatoes",
+          "grams": 300,
+          "name": {
+            "en": "2 large potatoes",
+            "ua": "2 великі картоплини"
+          },
+          "usda": "Potatoes, flesh and skin, raw",
+          "price_key": "potatoes"
+        },
+        {
+          "key": "chicken_stock",
+          "grams": 150,
+          "name": {
+            "en": "Stock",
+            "ua": "Бульйон"
+          },
+          "usda": "Soup, chicken broth, ready-to-serve",
+          "price_key": null
+        },
+        {
+          "key": "olive_oil",
+          "grams": 10,
+          "name": {
+            "en": "Oil",
+            "ua": "Олія"
+          },
+          "usda": "Oil, olive, salad or cooking",
+          "price_key": "olive oil"
+        }
+      ],
+      "parts": [
+        {
+          "id": "garnish",
+          "minutes": 40,
+          "title": {
+            "en": "Fondant potatoes",
+            "ua": "Картопля фондан"
+          },
+          "steps": [
+            {
+              "en": "Cut the potatoes into tall cylinders and trim the edges smooth.",
+              "ua": "Виріжте з картоплі високі циліндри й згладьте краї."
+            },
+            {
+              "en": "Brown the flat ends deeply in oil and 20 g of butter.",
+              "ua": "Глибоко обсмажте пласкі торці на олії з 20 г масла."
+            },
+            {
+              "en": "Pour in the stock to half their height and bake at 200 °C for 30 minutes.",
+              "ua": "Влийте бульйон до половини висоти й запікайте при 200 °C 30 хвилин."
+            }
+          ],
+          "technique": {
+            "name": {
+              "en": "Fondant",
+              "ua": "Фондан"
+            },
+            "text": {
+              "en": "The potatoes drink the buttery stock, so the inside turns creamy under a crisp top.",
+              "ua": "Картопля вбирає масляний бульйон, тож усередині стає кремовою під хрусткою кришечкою."
+            }
+          }
+        },
+        {
+          "id": "base",
+          "minutes": 25,
+          "title": {
+            "en": "The tenderloin",
+            "ua": "Вирізка"
+          },
+          "steps": [
+            {
+              "en": "Season the tenderloin and brown it on all sides.",
+              "ua": "Приправте вирізку й обсмажте з усіх боків."
+            },
+            {
+              "en": "Roast at 200 °C until 63 °C inside, then rest for 3 minutes.",
+              "ua": "Запікайте при 200 °C до 63 °C всередині й дайте відпочити 3 хвилини."
+            },
+            {
+              "en": "Meanwhile, cut the apples into wedges and caramelise them in 15 g of butter.",
+              "ua": "Тим часом наріжте яблука часточками й карамелізуйте на 15 г масла."
+            }
+          ]
+        },
+        {
+          "id": "sauce",
+          "minutes": 15,
+          "title": {
+            "en": "Sage cream sauce",
+            "ua": "Вершковий соус із шавлією"
+          },
+          "steps": [
+            {
+              "en": "Fry the sage leaves in 15 g of butter until crisp, then lift them out.",
+              "ua": "Обсмажте листя шавлії на 15 г масла до хрусткості й вийміть."
+            },
+            {
+              "en": "Soften the shallot in the same butter, add the apple juice and reduce by two thirds.",
+              "ua": "Розм’якшіть шалот у тому ж маслі, влийте сік і уваріть на дві третини."
+            },
+            {
+              "en": "Stir in the cream and simmer until it coats a spoon.",
+              "ua": "Вмішайте вершки й томіть, доки соус обволікатиме ложку."
+            }
+          ],
+          "technique": {
+            "name": {
+              "en": "Crisp sage",
+              "ua": "Хрустка шавлія"
+            },
+            "text": {
+              "en": "Frying the leaves flavours the butter and gives a glassy garnish.",
+              "ua": "Обсмажене листя ароматизує масло й дає скляну прикрасу."
+            }
+          }
+        }
+      ],
+      "plating": [
+        {
+          "en": "One fondant potato, standing tall.",
+          "ua": "Одна картоплина фондан, стоячи."
+        },
+        {
+          "en": "Three medallions of pork, leaning against it.",
+          "ua": "Три медальйони свинини, сперті на неї."
+        },
+        {
+          "en": "The apple wedges, fanned beside them.",
+          "ua": "Яблучні часточки віялом поруч."
+        },
+        {
+          "en": "The sauce, a pool at the base, the crisp sage on top.",
+          "ua": "Соус калюжкою біля основи, хрустка шавлія зверху."
+        }
+      ],
+      "n": 4,
+      "serves": 2,
+      "minutes": {
+        "prep": 20,
+        "cook": 45,
+        "total": 65
+      },
+      "nutrition": {
+        "kcal": 740,
+        "protein_g": 42.3,
+        "fat_g": 40.7,
+        "carbs_g": 53.5,
+        "source": "USDA FoodData Central, SR Legacy (Holo products table)",
+        "counted": 10,
+        "of": 10,
+        "basis": {
+          "en": "Raw weights, everything in the pan counted: fat you pour off and alcohol that cooks away are still in the figure, so the plate carries a little less.",
+          "ua": "Сирі ваги, враховано все в пательні: злитий жир і випарений алкоголь теж у цифрі, тож на тарілці трохи менше."
+        }
+      }
+    },
+    {
+      "id": "cod-beurre-blanc",
+      "category": "fish",
+      "level": "intermediate",
+      "photo": "cod-beurre-blanc",
+      "title": {
+        "en": "Cod, beurre blanc, melted leeks",
+        "ua": "Тріска, бер блан, томлений порей"
+      },
+      "line": {
+        "en": "Pearly cod, the classic butter sauce, leeks soft as silk.",
+        "ua": "Перламутрова тріска, класичний масляний соус, порей ніжний, як шовк."
+      },
+      "safety": {
+        "text": {
+          "en": "Cook to 63 °C inside, or until the flesh is opaque and flakes with a fork.",
+          "ua": "Готуйте до 63 °C всередині або доки м’якоть стане непрозорою й розшаровуватиметься виделкою."
+        },
+        "source": {
+          "title": "FoodSafety.gov, Safe Minimum Internal Temperatures",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+        }
+      },
+      "ingredients": [
+        {
+          "key": "cod",
+          "grams": 340,
+          "name": {
+            "en": "2 thick cod fillets",
+            "ua": "2 товсті філе тріски"
+          },
+          "usda": "Fish, cod, Atlantic, raw",
+          "price_key": "cod"
+        },
+        {
+          "key": "leek",
+          "grams": 250,
+          "name": {
+            "en": "2 leeks, white part",
+            "ua": "2 порея, біла частина"
+          },
+          "usda": "Leeks, (bulb and lower leaf-portion), raw",
+          "price_key": "leek"
+        },
+        {
+          "key": "butter",
+          "grams": 100,
+          "name": {
+            "en": "Cold butter, in cubes",
+            "ua": "Холодне масло кубиками"
+          },
+          "usda": "Butter, without salt",
+          "price_key": "butter"
+        },
+        {
+          "key": "shallot",
+          "grams": 20,
+          "name": {
+            "en": "1 small shallot",
+            "ua": "1 невеликий шалот"
+          },
+          "usda": "Shallots, raw",
+          "price_key": null
+        },
+        {
+          "key": "white_wine",
+          "grams": 60,
+          "name": {
+            "en": "Dry white wine",
+            "ua": "Сухе біле вино"
+          },
+          "usda": "Alcoholic beverage, wine, table, white",
+          "price_key": "wine"
+        },
+        {
+          "key": "cider_vinegar",
+          "grams": 30,
+          "name": {
+            "en": "White wine or cider vinegar",
+            "ua": "Винний або яблучний оцет"
+          },
+          "usda": "Vinegar, cider",
+          "price_key": "vinegar"
+        },
+        {
+          "key": "cream",
+          "grams": 15,
+          "name": {
+            "en": "Heavy cream",
+            "ua": "Жирні вершки"
+          },
+          "usda": "Cream, fluid, heavy whipping",
+          "price_key": "cream"
+        },
+        {
+          "key": "olive_oil",
+          "grams": 10,
+          "name": {
+            "en": "Oil",
+            "ua": "Олія"
+          },
+          "usda": "Oil, olive, salad or cooking",
+          "price_key": "olive oil"
+        },
+        {
+          "key": "chives",
+          "grams": 3,
+          "name": {
+            "en": "Chives",
+            "ua": "Цибуля-різанець"
+          },
+          "usda": "Chives, raw",
+          "price_key": null
+        }
+      ],
+      "parts": [
+        {
+          "id": "garnish",
+          "minutes": 20,
+          "title": {
+            "en": "Melted leeks",
+            "ua": "Томлений порей"
+          },
+          "steps": [
+            {
+              "en": "Slice the leeks finely and wash away any grit.",
+              "ua": "Тонко наріжте порей і змийте пісок."
+            },
+            {
+              "en": "Stew them gently in 20 g of butter with a pinch of salt for 15 minutes, without colour.",
+              "ua": "Повільно тушкуйте на 20 г масла з дрібкою солі 15 хвилин, не підрум’янюючи."
+            }
+          ]
+        },
+        {
+          "id": "base",
+          "minutes": 10,
+          "title": {
+            "en": "The cod",
+            "ua": "Тріска"
+          },
+          "steps": [
+            {
+              "en": "Pat the fillets dry and salt them 10 minutes ahead.",
+              "ua": "Обсушіть філе й посоліть за 10 хвилин."
+            },
+            {
+              "en": "Sear presentation side down in oil for 3 to 4 minutes, until golden.",
+              "ua": "Обсмажте лицьовим боком донизу на олії 3–4 хвилини до золотистого."
+            },
+            {
+              "en": "Turn and cook for 1 to 2 minutes more, until 63 °C and the flakes just separate.",
+              "ua": "Переверніть і готуйте ще 1–2 хвилини до 63 °C, доки м’якоть почне розшаровуватися."
+            }
+          ]
+        },
+        {
+          "id": "sauce",
+          "minutes": 15,
+          "title": {
+            "en": "Beurre blanc",
+            "ua": "Бер блан"
+          },
+          "steps": [
+            {
+              "en": "Simmer the shallot with the wine and vinegar until only two spoonfuls remain.",
+              "ua": "Уварюйте шалот із вином і оцтом, доки лишаться дві ложки."
+            },
+            {
+              "en": "Add the cream, then lower the heat to the minimum.",
+              "ua": "Додайте вершки й зменште вогонь до мінімуму."
+            },
+            {
+              "en": "Whisk in 80 g of cold butter, one cube at a time, never letting it boil.",
+              "ua": "Вмішуйте 80 г холодного масла по кубику, не даючи закипіти."
+            },
+            {
+              "en": "Strain, season and keep it warm, not hot.",
+              "ua": "Процідіть, приправте й тримайте теплим, не гарячим."
+            }
+          ],
+          "technique": {
+            "name": {
+              "en": "Emulsion",
+              "ua": "Емульсія"
+            },
+            "text": {
+              "en": "Butter stays emulsified only while warm: too hot and it splits, too cold and it sets.",
+              "ua": "Масло тримає емульсію лише теплим: перегріте розшаровується, холодне застигає."
+            }
+          }
+        }
+      ],
+      "plating": [
+        {
+          "en": "A bed of melted leeks, in a neat oval.",
+          "ua": "Подушка з порею акуратним овалом."
+        },
+        {
+          "en": "The cod on top, golden side up.",
+          "ua": "Тріска зверху, золотим боком догори."
+        },
+        {
+          "en": "Beurre blanc, spooned around the leeks.",
+          "ua": "Бер блан навколо порею."
+        },
+        {
+          "en": "Finely cut chives over the sauce, last.",
+          "ua": "Дрібно нарізаний різанець на соус наостанок."
+        }
+      ],
+      "n": 5,
+      "serves": 2,
+      "minutes": {
+        "prep": 20,
+        "cook": 30,
+        "total": 50
+      },
+      "nutrition": {
+        "kcal": 679,
+        "protein_g": 33.1,
+        "fat_g": 49.8,
+        "carbs_g": 20.7,
+        "source": "USDA FoodData Central, SR Legacy (Holo products table)",
+        "counted": 9,
+        "of": 9,
+        "basis": {
+          "en": "Raw weights, everything in the pan counted: fat you pour off and alcohol that cooks away are still in the figure, so the plate carries a little less.",
+          "ua": "Сирі ваги, враховано все в пательні: злитий жир і випарений алкоголь теж у цифрі, тож на тарілці трохи менше."
+        }
+      }
+    },
+    {
+      "id": "salmon-fennel-citrus",
+      "category": "fish",
+      "level": "intermediate",
+      "photo": "salmon-fennel-citrus",
+      "title": {
+        "en": "Salmon, fennel and citrus",
+        "ua": "Лосось, фенхель і цитрус"
+      },
+      "line": {
+        "en": "Crisp-skinned salmon, shaved fennel, orange and brown butter.",
+        "ua": "Лосось із хрусткою шкіркою, тонкий фенхель, апельсин і горіхове масло."
+      },
+      "safety": {
+        "text": {
+          "en": "Cook to 63 °C inside, or until the flesh is opaque and flakes with a fork.",
+          "ua": "Готуйте до 63 °C всередині або доки м’якоть стане непрозорою й розшаровуватиметься виделкою."
+        },
+        "source": {
+          "title": "FoodSafety.gov, Safe Minimum Internal Temperatures",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+        }
+      },
+      "ingredients": [
+        {
+          "key": "salmon",
+          "grams": 320,
+          "name": {
+            "en": "2 salmon fillets, skin on",
+            "ua": "2 філе лосося зі шкіркою"
+          },
+          "usda": "Fish, salmon, Atlantic, farmed, raw",
+          "price_key": "salmon"
+        },
+        {
+          "key": "fennel",
+          "grams": 250,
+          "name": {
+            "en": "1 fennel bulb",
+            "ua": "1 головка фенхелю"
+          },
+          "usda": "Fennel, bulb, raw",
+          "price_key": "fennel"
+        },
+        {
+          "key": "orange",
+          "grams": 150,
+          "name": {
+            "en": "1 orange",
+            "ua": "1 апельсин"
+          },
+          "usda": "Oranges, raw, all commercial varieties",
+          "price_key": "oranges"
+        },
+        {
+          "key": "lemon_juice",
+          "grams": 30,
+          "name": {
+            "en": "Lemon juice",
+            "ua": "Лимонний сік"
+          },
+          "usda": "Lemon juice, raw",
+          "price_key": "lemon"
+        },
+        {
+          "key": "butter",
+          "grams": 40,
+          "name": {
+            "en": "Butter",
+            "ua": "Вершкове масло"
+          },
+          "usda": "Butter, without salt",
+          "price_key": "butter"
+        },
+        {
+          "key": "dill",
+          "grams": 5,
+          "name": {
+            "en": "Dill",
+            "ua": "Кріп"
+          },
+          "usda": "Dill weed, fresh",
+          "price_key": "dill"
+        },
+        {
+          "key": "olive_oil",
+          "grams": 15,
+          "name": {
+            "en": "Olive oil",
+            "ua": "Оливкова олія"
+          },
+          "usda": "Oil, olive, salad or cooking",
+          "price_key": "olive oil"
+        }
+      ],
+      "parts": [
+        {
+          "id": "garnish",
+          "minutes": 10,
+          "title": {
+            "en": "Fennel and orange",
+            "ua": "Фенхель і апельсин"
+          },
+          "steps": [
+            {
+              "en": "Shave the fennel paper-thin and drop it into iced water to curl.",
+              "ua": "Наріжте фенхель тонко, як папір, і занурте в крижану воду, щоб закрутився."
+            },
+            {
+              "en": "Cut the orange into segments, catching the juice.",
+              "ua": "Розберіть апельсин на філе, зберігаючи сік."
+            },
+            {
+              "en": "Dress the drained fennel with olive oil, lemon and a pinch of salt.",
+              "ua": "Заправте обсушений фенхель олією, лимоном і дрібкою солі."
+            }
+          ],
+          "technique": {
+            "name": {
+              "en": "Suprêmes",
+              "ua": "Сюпрем"
+            },
+            "text": {
+              "en": "Cutting each segment free of its skin gives clean, jewel-like pieces.",
+              "ua": "Вирізане без плівок філе дає чисті шматочки, наче коштовності."
+            }
+          }
+        },
+        {
+          "id": "base",
+          "minutes": 10,
+          "title": {
+            "en": "The salmon",
+            "ua": "Лосось"
+          },
+          "steps": [
+            {
+              "en": "Dry the skin very well, then salt it.",
+              "ua": "Добре обсушіть шкірку й посоліть."
+            },
+            {
+              "en": "Press skin down in a hot oiled pan for the first 10 seconds so it stays flat.",
+              "ua": "Притисніть шкіркою донизу на гарячій пательні з олією перші 10 секунд, щоб лишилася рівною."
+            },
+            {
+              "en": "Cook for 5 minutes until the skin is crisp, then turn for one minute, to 63 °C.",
+              "ua": "Готуйте 5 хвилин до хрусткої шкірки й переверніть на хвилину, до 63 °C."
+            }
+          ]
+        },
+        {
+          "id": "sauce",
+          "minutes": 5,
+          "title": {
+            "en": "Brown butter",
+            "ua": "Горіхове масло"
+          },
+          "steps": [
+            {
+              "en": "Melt the butter and let it foam until it smells of hazelnut and turns amber.",
+              "ua": "Розтопіть масло й дайте спінитися, доки запахне лісовим горіхом і стане бурштиновим."
+            },
+            {
+              "en": "Add the orange juice off the heat, then the chopped dill.",
+              "ua": "Поза вогнем додайте апельсиновий сік, потім подрібнений кріп."
+            }
+          ],
+          "technique": {
+            "name": {
+              "en": "Beurre noisette",
+              "ua": "Бер нуазет"
+            },
+            "text": {
+              "en": "The milk solids toast in the butter, which is where the nutty taste comes from.",
+              "ua": "Молочні білки підсмажуються в маслі, звідси горіховий смак."
+            }
+          }
+        }
+      ],
+      "plating": [
+        {
+          "en": "A loose tangle of fennel, slightly off centre.",
+          "ua": "Легкий клубок фенхелю трохи вбік від центру."
+        },
+        {
+          "en": "The salmon on top, skin up and crisp.",
+          "ua": "Лосось зверху, хрусткою шкіркою догори."
+        },
+        {
+          "en": "Orange segments, three around the fish.",
+          "ua": "Три апельсинові філе навколо риби."
+        },
+        {
+          "en": "The brown butter, spooned around, never on the skin.",
+          "ua": "Горіхове масло навколо, ніколи на шкірку."
+        }
+      ],
+      "n": 6,
+      "serves": 2,
+      "minutes": {
+        "prep": 20,
+        "cook": 20,
+        "total": 40
+      },
+      "nutrition": {
+        "kcal": 621,
+        "protein_g": 35.2,
+        "fat_g": 45.6,
+        "carbs_g": 19.2,
+        "source": "USDA FoodData Central, SR Legacy (Holo products table)",
+        "counted": 7,
+        "of": 7,
+        "basis": {
+          "en": "Raw weights, everything in the pan counted: fat you pour off and alcohol that cooks away are still in the figure, so the plate carries a little less.",
+          "ua": "Сирі ваги, враховано все в пательні: злитий жир і випарений алкоголь теж у цифрі, тож на тарілці трохи менше."
+        }
+      }
+    },
+    {
+      "id": "prawns-bisque",
+      "category": "fish",
+      "level": "advanced",
+      "photo": "prawns-bisque",
+      "title": {
+        "en": "Prawns, shellfish bisque",
+        "ua": "Креветки, біск із панцирів"
+      },
+      "line": {
+        "en": "Seared prawns over crushed potatoes, a bisque made from their own shells.",
+        "ua": "Обсмажені креветки на товченій картоплі, біск із їхніх власних панцирів."
+      },
+      "safety": {
+        "text": {
+          "en": "Cook the prawns until the flesh is pearly and opaque.",
+          "ua": "Готуйте креветки, доки м’якоть стане перламутровою й непрозорою."
+        },
+        "source": {
+          "title": "FoodSafety.gov, Safe Minimum Internal Temperatures",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+        }
+      },
+      "ingredients": [
+        {
+          "key": "shrimp",
+          "grams": 250,
+          "name": {
+            "en": "10 large prawns, shell on (shells kept)",
+            "ua": "10 великих креветок у панцирі (панцирі залишити)"
+          },
+          "usda": "Crustaceans, shrimp, raw",
+          "price_key": "shrimp"
+        },
+        {
+          "key": "potatoes",
+          "grams": 250,
+          "name": {
+            "en": "Small new potatoes",
+            "ua": "Дрібна молода картопля"
+          },
+          "usda": "Potatoes, flesh and skin, raw",
+          "price_key": "potatoes"
+        },
+        {
+          "key": "butter",
+          "grams": 30,
+          "name": {
+            "en": "Butter",
+            "ua": "Вершкове масло"
+          },
+          "usda": "Butter, without salt",
+          "price_key": "butter"
+        },
+        {
+          "key": "onion",
+          "grams": 50,
+          "name": {
+            "en": "Onion",
+            "ua": "Цибуля"
+          },
+          "usda": "Onions, raw",
+          "price_key": "onions"
+        },
+        {
+          "key": "carrot",
+          "grams": 50,
+          "name": {
+            "en": "Carrot",
+            "ua": "Морква"
+          },
+          "usda": "Carrots, raw",
+          "price_key": "carrots"
+        },
+        {
+          "key": "tomato_paste",
+          "grams": 15,
+          "name": {
+            "en": "Tomato paste",
+            "ua": "Томатна паста"
+          },
+          "usda": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+          "price_key": "tomato paste"
+        },
+        {
+          "key": "white_wine",
+          "grams": 60,
+          "name": {
+            "en": "Dry white wine",
+            "ua": "Сухе біле вино"
+          },
+          "usda": "Alcoholic beverage, wine, table, white",
+          "price_key": "wine"
+        },
+        {
+          "key": "cream",
+          "grams": 60,
+          "name": {
+            "en": "Heavy cream",
+            "ua": "Жирні вершки"
+          },
+          "usda": "Cream, fluid, heavy whipping",
+          "price_key": "cream"
+        },
+        {
+          "key": "olive_oil",
+          "grams": 15,
+          "name": {
+            "en": "Olive oil",
+            "ua": "Оливкова олія"
+          },
+          "usda": "Oil, olive, salad or cooking",
+          "price_key": "olive oil"
+        },
+        {
+          "key": "chives",
+          "grams": 3,
+          "name": {
+            "en": "Chives",
+            "ua": "Цибуля-різанець"
+          },
+          "usda": "Chives, raw",
+          "price_key": null
+        }
+      ],
+      "parts": [
+        {
+          "id": "sauce",
+          "minutes": 40,
+          "title": {
+            "en": "Bisque",
+            "ua": "Біск"
+          },
+          "steps": [
+            {
+              "en": "Peel the prawns, keeping the shells and heads.",
+              "ua": "Очистьте креветки, зберігши панцирі й голови."
+            },
+            {
+              "en": "Roast the shells in hot oil until deep red and fragrant.",
+              "ua": "Обсмажте панцирі в гарячій олії до насичено-червоного кольору й аромату."
+            },
+            {
+              "en": "Add the onion, carrot and tomato paste, and cook for 3 minutes.",
+              "ua": "Додайте цибулю, моркву й томатну пасту та готуйте 3 хвилини."
+            },
+            {
+              "en": "Pour in the wine and 400 ml of water, then simmer for 25 minutes.",
+              "ua": "Влийте вино й 400 мл води та томіть 25 хвилин."
+            },
+            {
+              "en": "Strain hard, pressing the shells, then reduce with the cream until it coats a spoon.",
+              "ua": "Процідіть, міцно віджимаючи панцирі, і уваріть із вершками, доки соус обволікатиме ложку."
+            }
+          ],
+          "technique": {
+            "name": {
+              "en": "Shell stock",
+              "ua": "Бульйон із панцирів"
+            },
+            "text": {
+              "en": "Most of the prawn flavour sits in the shells, so the sauce costs nothing extra.",
+              "ua": "Найбільше смаку креветок у панцирях, тож соус нічого не коштує додатково."
+            }
+          }
+        },
+        {
+          "id": "garnish",
+          "minutes": 20,
+          "title": {
+            "en": "Crushed potatoes",
+            "ua": "Товчена картопля"
+          },
+          "steps": [
+            {
+              "en": "Boil the potatoes until tender, then crush each lightly with a fork.",
+              "ua": "Відваріть картоплю до м’якості й злегка розімніть кожну виделкою."
+            },
+            {
+              "en": "Fold in 20 g of butter and the chopped chives.",
+              "ua": "Вмішайте 20 г масла й подрібнений різанець."
+            }
+          ]
+        },
+        {
+          "id": "base",
+          "minutes": 5,
+          "title": {
+            "en": "The prawns",
+            "ua": "Креветки"
+          },
+          "steps": [
+            {
+              "en": "Sear the prawns in very hot oil for one minute a side.",
+              "ua": "Обсмажте креветки в дуже гарячій олії по хвилині з кожного боку."
+            },
+            {
+              "en": "Finish with the last 10 g of butter, until pearly and opaque.",
+              "ua": "Додайте останні 10 г масла й доведіть до перламутрової непрозорості."
+            }
+          ]
+        }
+      ],
+      "plating": [
+        {
+          "en": "A small mound of crushed potatoes, centre of a shallow bowl.",
+          "ua": "Невелика гірка товченої картоплі в центрі глибокої тарілки."
+        },
+        {
+          "en": "Five prawns, curled around it.",
+          "ua": "П’ять креветок колом навколо."
+        },
+        {
+          "en": "The bisque, poured at the table into the bowl.",
+          "ua": "Біск, влитий у тарілку за столом."
+        },
+        {
+          "en": "A few chive tips, last.",
+          "ua": "Кілька кінчиків різанцю наостанок."
+        }
+      ],
+      "n": 7,
+      "serves": 2,
+      "minutes": {
+        "prep": 30,
+        "cook": 45,
+        "total": 75
+      },
+      "nutrition": {
+        "kcal": 530,
+        "protein_g": 29.6,
+        "fat_g": 31.4,
+        "carbs_g": 29.7,
+        "source": "USDA FoodData Central, SR Legacy (Holo products table)",
+        "counted": 10,
+        "of": 10,
+        "basis": {
+          "en": "Raw weights, everything in the pan counted: fat you pour off and alcohol that cooks away are still in the figure, so the plate carries a little less.",
+          "ua": "Сирі ваги, враховано все в пательні: злитий жир і випарений алкоголь теж у цифрі, тож на тарілці трохи менше."
+        }
+      }
+    },
+    {
+      "id": "risotto-milanese",
+      "category": "vegetarian",
+      "level": "intermediate",
+      "photo": "risotto-milanese",
+      "title": {
+        "en": "Risotto alla milanese",
+        "ua": "Різото по-міланськи"
+      },
+      "line": {
+        "en": "Saffron gold, a wave on the plate, finished with butter and cheese.",
+        "ua": "Шафранове золото, хвиля на тарілці, завершене маслом і сиром."
+      },
+      "note": {
+        "en": "Parmigiano is made with animal rennet, so use a vegetarian hard cheese for a vegetarian plate.",
+        "ua": "Пармезан роблять на тваринному сичужному ферменті, тож для вегетаріанської страви беріть вегетаріанський твердий сир."
+      },
+      "ingredients": [
+        {
+          "key": "rice",
+          "grams": 160,
+          "name": {
+            "en": "Carnaroli or arborio rice",
+            "ua": "Рис карнаролі або арборіо"
+          },
+          "usda": "Rice, white, medium-grain, raw, unenriched",
+          "price_key": "rice"
+        },
+        {
+          "key": "saffron",
+          "grams": 0.2,
+          "name": {
+            "en": "A pinch of saffron threads",
+            "ua": "Дрібка шафрану"
+          },
+          "usda": "Spices, saffron",
+          "price_key": "saffron"
+        },
+        {
+          "key": "onion",
+          "grams": 60,
+          "name": {
+            "en": "1 small onion, very finely chopped",
+            "ua": "1 невелика цибуля, дуже дрібно"
+          },
+          "usda": "Onions, raw",
+          "price_key": "onions"
+        },
+        {
+          "key": "white_wine",
+          "grams": 60,
+          "name": {
+            "en": "Dry white wine",
+            "ua": "Сухе біле вино"
+          },
+          "usda": "Alcoholic beverage, wine, table, white",
+          "price_key": "wine"
+        },
+        {
+          "key": "veg_stock",
+          "grams": 900,
+          "name": {
+            "en": "Hot vegetable stock",
+            "ua": "Гарячий овочевий бульйон"
+          },
+          "usda": "Soup, vegetable broth, ready to serve",
+          "price_key": null
+        },
+        {
+          "key": "butter",
+          "grams": 40,
+          "name": {
+            "en": "Cold butter",
+            "ua": "Холодне масло"
+          },
+          "usda": "Butter, without salt",
+          "price_key": "butter"
+        },
+        {
+          "key": "parmesan",
+          "grams": 50,
+          "name": {
+            "en": "Finely grated hard cheese",
+            "ua": "Дрібно натертий твердий сир"
+          },
+          "usda": "Cheese, parmesan, hard",
+          "price_key": "parmesan"
+        }
+      ],
+      "parts": [
+        {
+          "id": "base",
+          "minutes": 25,
+          "title": {
+            "en": "The risotto",
+            "ua": "Різото"
+          },
+          "steps": [
+            {
+              "en": "Soak the saffron in a ladle of hot stock.",
+              "ua": "Замочіть шафран у черпаку гарячого бульйону."
+            },
+            {
+              "en": "Soften the onion in 10 g of butter, then toast the rice for 2 minutes until it turns glassy.",
+              "ua": "Розм’якшіть цибулю на 10 г масла й підсмажте рис 2 хвилини, доки стане склоподібним."
+            },
+            {
+              "en": "Add the wine and let it evaporate.",
+              "ua": "Влийте вино й дайте випаруватися."
+            },
+            {
+              "en": "Add the stock a ladle at a time, stirring, for 16 to 18 minutes.",
+              "ua": "Додавайте бульйон по черпаку, помішуючи, 16–18 хвилин."
+            },
+            {
+              "en": "Stir in the saffron halfway, so the colour spreads evenly.",
+              "ua": "Посередині додайте шафран, щоб колір розійшовся рівно."
+            }
+          ]
+        },
+        {
+          "id": "sauce",
+          "minutes": 3,
+          "title": {
+            "en": "Mantecatura",
+            "ua": "Мантекатура"
+          },
+          "steps": [
+            {
+              "en": "Take the pan off the heat while the rice still has a slight bite.",
+              "ua": "Зніміть з вогню, доки рис ще трохи пружний."
+            },
+            {
+              "en": "Beat in 30 g of cold butter and the cheese, then rest for one minute, covered.",
+              "ua": "Енергійно вмішайте 30 г холодного масла й сир та дайте постояти хвилину під кришкою."
+            }
+          ],
+          "technique": {
+            "name": {
+              "en": "All’onda",
+              "ua": "Алл’онда"
+            },
+            "text": {
+              "en": "The risotto should flow like a slow wave when you tilt the plate.",
+              "ua": "Різото має текти повільною хвилею, коли нахиляєш тарілку."
+            }
+          }
+        }
+      ],
+      "plating": [
+        {
+          "en": "Spoon the risotto into the centre of a warm, flat plate.",
+          "ua": "Викладіть різото в центр теплої пласкої тарілки."
+        },
+        {
+          "en": "Tap the plate from below so it spreads into a wave.",
+          "ua": "Постукайте по тарілці знизу, щоб розійшлося хвилею."
+        },
+        {
+          "en": "Two or three saffron threads on top, nothing else.",
+          "ua": "Дві-три нитки шафрану зверху, більше нічого."
+        }
+      ],
+      "n": 8,
+      "serves": 2,
+      "minutes": {
+        "prep": 10,
+        "cook": 30,
+        "total": 40
+      },
+      "nutrition": {
+        "kcal": 589,
+        "protein_g": 15.9,
+        "fat_g": 23.3,
+        "carbs_g": 72.1,
+        "source": "USDA FoodData Central, SR Legacy (Holo products table)",
+        "counted": 7,
+        "of": 7,
+        "basis": {
+          "en": "Raw weights, everything in the pan counted: fat you pour off and alcohol that cooks away are still in the figure, so the plate carries a little less.",
+          "ua": "Сирі ваги, враховано все в пательні: злитий жир і випарений алкоголь теж у цифрі, тож на тарілці трохи менше."
+        }
+      }
+    },
+    {
+      "id": "beet-whipped-feta",
+      "category": "vegetarian",
+      "level": "intermediate",
+      "photo": "beet-whipped-feta",
+      "title": {
+        "en": "Roasted beetroot, whipped feta",
+        "ua": "Печений буряк, збита фета"
+      },
+      "line": {
+        "en": "Salt-roasted beets, a cloud of feta, walnuts and honey.",
+        "ua": "Буряк, печений у солі, хмарка фети, волоські горіхи й мед."
+      },
+      "ingredients": [
+        {
+          "key": "beet",
+          "grams": 400,
+          "name": {
+            "en": "4 small beets, mixed colours",
+            "ua": "4 невеликі буряки різних кольорів"
+          },
+          "usda": "Beets, raw",
+          "price_key": "beet"
+        },
+        {
+          "key": "feta",
+          "grams": 100,
+          "name": {
+            "en": "Feta",
+            "ua": "Фета"
+          },
+          "usda": "Cheese, feta",
+          "price_key": "feta"
+        },
+        {
+          "key": "greek_yogurt",
+          "grams": 60,
+          "name": {
+            "en": "Greek yogurt",
+            "ua": "Грецький йогурт"
+          },
+          "usda": "Yogurt, Greek, plain, whole milk",
+          "price_key": "yogurt"
+        },
+        {
+          "key": "walnuts",
+          "grams": 30,
+          "name": {
+            "en": "Walnuts",
+            "ua": "Волоські горіхи"
+          },
+          "usda": "Nuts, walnuts, english",
+          "price_key": "walnuts"
+        },
+        {
+          "key": "honey",
+          "grams": 15,
+          "name": {
+            "en": "Honey",
+            "ua": "Мед"
+          },
+          "usda": "Honey",
+          "price_key": "honey"
+        },
+        {
+          "key": "olive_oil",
+          "grams": 15,
+          "name": {
+            "en": "Olive oil",
+            "ua": "Оливкова олія"
+          },
+          "usda": "Oil, olive, salad or cooking",
+          "price_key": "olive oil"
+        },
+        {
+          "key": "cider_vinegar",
+          "grams": 10,
+          "name": {
+            "en": "Cider vinegar",
+            "ua": "Яблучний оцет"
+          },
+          "usda": "Vinegar, cider",
+          "price_key": "vinegar"
+        },
+        {
+          "key": "thyme",
+          "grams": 2,
+          "name": {
+            "en": "Thyme",
+            "ua": "Чебрець"
+          },
+          "usda": "Thyme, fresh",
+          "price_key": "thyme"
+        },
+        {
+          "key": "mint",
+          "grams": 3,
+          "name": {
+            "en": "Mint",
+            "ua": "М’ята"
+          },
+          "usda": "Spearmint, fresh",
+          "price_key": "mint"
+        }
+      ],
+      "parts": [
+        {
+          "id": "base",
+          "minutes": 60,
+          "title": {
+            "en": "The beets",
+            "ua": "Буряк"
+          },
+          "steps": [
+            {
+              "en": "Wrap each beet in foil with thyme and a pinch of salt.",
+              "ua": "Загорніть кожен буряк у фольгу з чебрецем і дрібкою солі."
+            },
+            {
+              "en": "Roast at 200 °C for 50 to 60 minutes, until a knife slides in easily.",
+              "ua": "Запікайте при 200 °C 50–60 хвилин, доки ніж легко входитиме."
+            },
+            {
+              "en": "Peel while warm and cut into wedges, then dress with oil and vinegar.",
+              "ua": "Очистьте теплим, наріжте часточками й заправте олією та оцтом."
+            }
+          ]
+        },
+        {
+          "id": "sauce",
+          "minutes": 5,
+          "title": {
+            "en": "Whipped feta",
+            "ua": "Збита фета"
+          },
+          "steps": [
+            {
+              "en": "Blend the feta with the yogurt until completely smooth and light.",
+              "ua": "Збийте фету з йогуртом до повної гладкості й легкості."
+            }
+          ],
+          "technique": {
+            "name": {
+              "en": "Whipping",
+              "ua": "Збивання"
+            },
+            "text": {
+              "en": "Yogurt loosens the feta and the blender folds in air, so it holds a soft peak.",
+              "ua": "Йогурт робить фету м’якшою, а блендер додає повітря, тож вона тримає м’який пік."
+            }
+          }
+        },
+        {
+          "id": "garnish",
+          "minutes": 5,
+          "title": {
+            "en": "Walnuts and honey",
+            "ua": "Горіхи й мед"
+          },
+          "steps": [
+            {
+              "en": "Toast the walnuts in a dry pan until fragrant, then break them roughly.",
+              "ua": "Підсмажте горіхи на сухій пательні до аромату й грубо поламайте."
+            }
+          ]
+        }
+      ],
+      "plating": [
+        {
+          "en": "A wide swoosh of whipped feta across the plate.",
+          "ua": "Широкий мазок збитої фети через тарілку."
+        },
+        {
+          "en": "The beet wedges, standing in the feta, colours mixed.",
+          "ua": "Часточки буряка стоять у фети, кольори впереміш."
+        },
+        {
+          "en": "Walnuts scattered over, then a thin thread of honey.",
+          "ua": "Горіхи зверху, потім тонка нитка меду."
+        },
+        {
+          "en": "A few small mint leaves, last.",
+          "ua": "Кілька дрібних листочків м’яти наостанок."
+        }
+      ],
+      "n": 9,
+      "serves": 2,
+      "minutes": {
+        "prep": 20,
+        "cook": 60,
+        "total": 80
+      },
+      "nutrition": {
+        "kcal": 438,
+        "protein_g": 15.4,
+        "fat_g": 29.9,
+        "carbs_g": 30.9,
+        "source": "USDA FoodData Central, SR Legacy (Holo products table)",
+        "counted": 9,
+        "of": 9,
+        "basis": {
+          "en": "Raw weights, everything in the pan counted: fat you pour off and alcohol that cooks away are still in the figure, so the plate carries a little less.",
+          "ua": "Сирі ваги, враховано все в пательні: злитий жир і випарений алкоголь теж у цифрі, тож на тарілці трохи менше."
+        }
+      }
+    },
+    {
+      "id": "gnocchi-brown-butter",
+      "category": "vegetarian",
+      "level": "advanced",
+      "photo": "gnocchi-brown-butter",
+      "title": {
+        "en": "Potato gnocchi, brown butter and sage",
+        "ua": "Картопляні ньоки, горіхове масло й шавлія"
+      },
+      "line": {
+        "en": "Pillows of potato, seared golden, brown butter, aged cheese.",
+        "ua": "Картопляні подушечки, обсмажені до золота, горіхове масло, витриманий сир."
+      },
+      "note": {
+        "en": "Parmigiano is made with animal rennet, so use a vegetarian hard cheese for a vegetarian plate.",
+        "ua": "Пармезан роблять на тваринному сичужному ферменті, тож для вегетаріанської страви беріть вегетаріанський твердий сир."
+      },
+      "ingredients": [
+        {
+          "key": "potatoes",
+          "grams": 500,
+          "name": {
+            "en": "Floury potatoes, baked in their skins",
+            "ua": "Розсипчаста картопля, печена в шкірці"
+          },
+          "usda": "Potatoes, flesh and skin, raw",
+          "price_key": "potatoes"
+        },
+        {
+          "key": "flour",
+          "grams": 120,
+          "name": {
+            "en": "Plain flour",
+            "ua": "Борошно"
+          },
+          "usda": "Wheat flour, white, all-purpose, enriched, unbleached",
+          "price_key": "flour"
+        },
+        {
+          "key": "egg_yolk",
+          "grams": 17,
+          "name": {
+            "en": "1 egg yolk",
+            "ua": "1 жовток"
+          },
+          "pieces": 1,
+          "usda": "Egg, yolk, raw, fresh",
+          "price_key": "eggs"
+        },
+        {
+          "key": "parmesan",
+          "grams": 30,
+          "name": {
+            "en": "Finely grated hard cheese",
+            "ua": "Дрібно натертий твердий сир"
+          },
+          "usda": "Cheese, parmesan, hard",
+          "price_key": "parmesan"
+        },
+        {
+          "key": "butter",
+          "grams": 50,
+          "name": {
+            "en": "Butter",
+            "ua": "Вершкове масло"
+          },
+          "usda": "Butter, without salt",
+          "price_key": "butter"
+        },
+        {
+          "key": "sage",
+          "grams": 4,
+          "name": {
+            "en": "Sage leaves",
+            "ua": "Листя шавлії"
+          },
+          "usda": "Spices, sage, ground",
+          "price_key": "sage"
+        },
+        {
+          "key": "nutmeg",
+          "grams": 0.5,
+          "name": {
+            "en": "A grating of nutmeg",
+            "ua": "Трохи мускатного горіха"
+          },
+          "usda": "Spices, nutmeg, ground",
+          "price_key": "nutmeg"
+        }
+      ],
+      "parts": [
+        {
+          "id": "base",
+          "minutes": 40,
+          "title": {
+            "en": "The gnocchi",
+            "ua": "Ньоки"
+          },
+          "steps": [
+            {
+              "en": "Bake the potatoes at 200 °C for an hour, so they stay dry inside.",
+              "ua": "Запечіть картоплю при 200 °C годину, щоб усередині лишилася сухою."
+            },
+            {
+              "en": "Scoop and rice the flesh while hot, then let the steam escape for 5 minutes.",
+              "ua": "Виберіть м’якоть і протріть гарячою, дайте пару вийти 5 хвилин."
+            },
+            {
+              "en": "Add the yolk, nutmeg and most of the flour, and bring it together with light hands.",
+              "ua": "Додайте жовток, мускат і більшу частину борошна та легкими рухами зберіть тісто."
+            },
+            {
+              "en": "Roll into ropes, cut into 2 cm pieces and mark them on a fork.",
+              "ua": "Розкачайте джгутики, наріжте шматочками по 2 см і прокотіть по виделці."
+            },
+            {
+              "en": "Boil until they float, then lift them out after 30 seconds more.",
+              "ua": "Варіть, доки спливуть, і вийміть ще за 30 секунд."
+            }
+          ],
+          "technique": {
+            "name": {
+              "en": "Light hands",
+              "ua": "Легкі руки"
+            },
+            "text": {
+              "en": "The less you knead, the less gluten forms, and the softer the gnocchi.",
+              "ua": "Що менше місите, то менше клейковини, і то ніжніші ньоки."
+            }
+          }
+        },
+        {
+          "id": "sauce",
+          "minutes": 5,
+          "title": {
+            "en": "Brown butter and sage",
+            "ua": "Горіхове масло й шавлія"
+          },
+          "steps": [
+            {
+              "en": "Brown the butter with the sage until it smells of hazelnut.",
+              "ua": "Доведіть масло з шавлією до аромату лісового горіха."
+            },
+            {
+              "en": "Toss in the gnocchi and sear them until golden on one side.",
+              "ua": "Вкиньте ньоки й обсмажте до золотистого з одного боку."
+            }
+          ]
+        }
+      ],
+      "plating": [
+        {
+          "en": "Gnocchi in a shallow bowl, golden side up.",
+          "ua": "Ньоки в глибокій тарілці, золотим боком догори."
+        },
+        {
+          "en": "The brown butter and crisp sage spooned over.",
+          "ua": "Горіхове масло й хрустка шавлія зверху."
+        },
+        {
+          "en": "A fine snow of cheese, last.",
+          "ua": "Тонкий сніг сиру наостанок."
+        }
+      ],
+      "n": 10,
+      "serves": 2,
+      "minutes": {
+        "prep": 40,
+        "cook": 20,
+        "total": 60
+      },
+      "nutrition": {
+        "kcal": 684,
+        "protein_g": 18.5,
+        "fat_g": 27.4,
+        "carbs_g": 91.7,
+        "source": "USDA FoodData Central, SR Legacy (Holo products table)",
+        "counted": 7,
+        "of": 7,
+        "basis": {
+          "en": "Raw weights, everything in the pan counted: fat you pour off and alcohol that cooks away are still in the figure, so the plate carries a little less.",
+          "ua": "Сирі ваги, враховано все в пательні: злитий жир і випарений алкоголь теж у цифрі, тож на тарілці трохи менше."
+        }
+      }
+    },
+    {
+      "id": "chocolate-fondant",
+      "category": "dessert",
+      "level": "advanced",
+      "photo": "chocolate-fondant",
+      "title": {
+        "en": "Chocolate fondant",
+        "ua": "Шоколадний фондан"
+      },
+      "line": {
+        "en": "A crisp shell, a molten heart, fresh raspberries.",
+        "ua": "Хрустка оболонка, рідке серце, свіжа малина."
+      },
+      "safety": {
+        "text": {
+          "en": "The centre stays soft, so the eggs are not fully set: use pasteurised eggs for children, pregnant women and older guests.",
+          "ua": "Серцевина лишається м’якою, тож яйця не пропікаються повністю: для дітей, вагітних і літніх гостей беріть пастеризовані яйця."
+        },
+        "source": {
+          "title": "FoodSafety.gov, Safe Minimum Internal Temperatures",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+        }
+      },
+      "ingredients": [
+        {
+          "key": "chocolate",
+          "grams": 60,
+          "name": {
+            "en": "Dark chocolate, 70%",
+            "ua": "Чорний шоколад 70%"
+          },
+          "usda": "Chocolate, dark, 70-85% cacao solids",
+          "price_key": "chocolate"
+        },
+        {
+          "key": "butter",
+          "grams": 65,
+          "name": {
+            "en": "Butter, plus some for the moulds",
+            "ua": "Масло, і трохи для форм"
+          },
+          "usda": "Butter, without salt",
+          "price_key": "butter"
+        },
+        {
+          "key": "egg",
+          "grams": 50,
+          "name": {
+            "en": "1 egg",
+            "ua": "1 яйце"
+          },
+          "pieces": 1,
+          "usda": "Egg, whole, raw, fresh",
+          "price_key": "eggs"
+        },
+        {
+          "key": "egg_yolk",
+          "grams": 17,
+          "name": {
+            "en": "1 egg yolk",
+            "ua": "1 жовток"
+          },
+          "pieces": 1,
+          "usda": "Egg, yolk, raw, fresh",
+          "price_key": "eggs"
+        },
+        {
+          "key": "sugar",
+          "grams": 30,
+          "name": {
+            "en": "Sugar",
+            "ua": "Цукор"
+          },
+          "usda": "Sugars, granulated",
+          "price_key": "sugar"
+        },
+        {
+          "key": "flour",
+          "grams": 15,
+          "name": {
+            "en": "Plain flour",
+            "ua": "Борошно"
+          },
+          "usda": "Wheat flour, white, all-purpose, enriched, unbleached",
+          "price_key": "flour"
+        },
+        {
+          "key": "cocoa",
+          "grams": 5,
+          "name": {
+            "en": "Cocoa, for the moulds",
+            "ua": "Какао для форм"
+          },
+          "usda": "Cocoa, dry powder, unsweetened",
+          "price_key": "cocoa powder"
+        },
+        {
+          "key": "raspberries",
+          "grams": 60,
+          "name": {
+            "en": "Raspberries",
+            "ua": "Малина"
+          },
+          "usda": "Raspberries, raw",
+          "price_key": "raspberries"
+        }
+      ],
+      "parts": [
+        {
+          "id": "base",
+          "minutes": 30,
+          "title": {
+            "en": "The fondant",
+            "ua": "Фондан"
+          },
+          "steps": [
+            {
+              "en": "Butter two moulds in upward strokes, then dust them with cocoa.",
+              "ua": "Змастіть дві форми маслом рухами знизу вгору й обсипте какао."
+            },
+            {
+              "en": "Melt the chocolate with 60 g of butter over barely simmering water.",
+              "ua": "Розтопіть шоколад із 60 г масла на ледь киплячій водяній бані."
+            },
+            {
+              "en": "Whisk the egg, yolk and sugar until pale and thick.",
+              "ua": "Збийте яйце, жовток і цукор до світлої густої маси."
+            },
+            {
+              "en": "Fold in the chocolate, then the flour, without losing the air.",
+              "ua": "Вмішайте шоколад, потім борошно, не втрачаючи повітря."
+            },
+            {
+              "en": "Bake at 200 °C for 10 to 12 minutes, until the sides set and the centre trembles.",
+              "ua": "Випікайте при 200 °C 10–12 хвилин, доки краї схопляться, а центр тремтітиме."
+            },
+            {
+              "en": "Rest for one minute, then turn out.",
+              "ua": "Дайте постояти хвилину й переверніть на тарілку."
+            }
+          ],
+          "technique": {
+            "name": {
+              "en": "The tremble",
+              "ua": "Тремтіння"
+            },
+            "text": {
+              "en": "A minute too long and the heart sets, so bake one test fondant first.",
+              "ua": "Зайва хвилина, і серце застигне, тож спершу спечіть один пробний фондан."
+            }
+          }
+        }
+      ],
+      "plating": [
+        {
+          "en": "The fondant, turned out just off centre.",
+          "ua": "Фондан, перевернутий трохи вбік від центру."
+        },
+        {
+          "en": "Five raspberries in a loose curve beside it.",
+          "ua": "П’ять малинок вільною дугою поруч."
+        },
+        {
+          "en": "A light dust of cocoa over the rim only.",
+          "ua": "Легкий пил какао лише по краю тарілки."
+        }
+      ],
+      "n": 11,
+      "serves": 2,
+      "minutes": {
+        "prep": 20,
+        "cook": 12,
+        "total": 32
+      },
+      "nutrition": {
+        "kcal": 582,
+        "protein_g": 8.7,
+        "fat_g": 44.4,
+        "carbs_g": 40.0,
+        "source": "USDA FoodData Central, SR Legacy (Holo products table)",
+        "counted": 8,
+        "of": 8,
+        "basis": {
+          "en": "Raw weights, everything in the pan counted: fat you pour off and alcohol that cooks away are still in the figure, so the plate carries a little less.",
+          "ua": "Сирі ваги, враховано все в пательні: злитий жир і випарений алкоголь теж у цифрі, тож на тарілці трохи менше."
+        }
+      }
+    },
+    {
+      "id": "vanilla-panna-cotta",
+      "category": "dessert",
+      "level": "intermediate",
+      "photo": "vanilla-panna-cotta",
+      "title": {
+        "en": "Vanilla panna cotta, raspberry coulis",
+        "ua": "Ванільна панакота, малиновий куліс"
+      },
+      "line": {
+        "en": "A slow wobble, real vanilla, a sharp red coulis.",
+        "ua": "Повільне тремтіння, справжня ваніль, яскравий червоний куліс."
+      },
+      "note": {
+        "en": "Gelatin comes from animals, so use agar for a vegetarian panna cotta.",
+        "ua": "Желатин тваринного походження, тож для вегетаріанської панакоти беріть агар."
+      },
+      "ingredients": [
+        {
+          "key": "cream",
+          "grams": 250,
+          "name": {
+            "en": "Heavy cream",
+            "ua": "Жирні вершки"
+          },
+          "usda": "Cream, fluid, heavy whipping",
+          "price_key": "cream"
+        },
+        {
+          "key": "milk",
+          "grams": 100,
+          "name": {
+            "en": "Whole milk",
+            "ua": "Незбиране молоко"
+          },
+          "usda": "Milk, whole, 3.25% milkfat, with added vitamin D",
+          "price_key": "milk"
+        },
+        {
+          "key": "sugar",
+          "grams": 60,
+          "name": {
+            "en": "Sugar",
+            "ua": "Цукор"
+          },
+          "usda": "Sugars, granulated",
+          "price_key": "sugar"
+        },
+        {
+          "key": "gelatin",
+          "grams": 4,
+          "name": {
+            "en": "2 gelatin leaves",
+            "ua": "2 листи желатину"
+          },
+          "usda": "Gelatins, dry powder, unsweetened",
+          "price_key": "gelatin"
+        },
+        {
+          "key": "vanilla",
+          "grams": 2,
+          "name": {
+            "en": "1 vanilla pod",
+            "ua": "1 стручок ванілі"
+          },
+          "usda": "Vanilla extract",
+          "price_key": "vanilla"
+        },
+        {
+          "key": "raspberries",
+          "grams": 150,
+          "name": {
+            "en": "Raspberries",
+            "ua": "Малина"
+          },
+          "usda": "Raspberries, raw",
+          "price_key": "raspberries"
+        },
+        {
+          "key": "lemon_juice",
+          "grams": 10,
+          "name": {
+            "en": "Lemon juice",
+            "ua": "Лимонний сік"
+          },
+          "usda": "Lemon juice, raw",
+          "price_key": "lemon"
+        }
+      ],
+      "parts": [
+        {
+          "id": "base",
+          "minutes": 15,
+          "title": {
+            "en": "The panna cotta",
+            "ua": "Панакота"
+          },
+          "steps": [
+            {
+              "en": "Soak the gelatin leaves in cold water for 5 minutes.",
+              "ua": "Замочіть листи желатину в холодній воді на 5 хвилин."
+            },
+            {
+              "en": "Warm the cream, milk, 40 g of sugar and the split vanilla pod until steaming, never boiling.",
+              "ua": "Прогрійте вершки, молоко, 40 г цукру й розрізаний стручок ванілі до пари, не кип’ятячи."
+            },
+            {
+              "en": "Squeeze the gelatin and stir it in until dissolved, then strain.",
+              "ua": "Віджміть желатин і розчиніть у суміші, потім процідіть."
+            },
+            {
+              "en": "Pour into glasses and chill for at least 4 hours.",
+              "ua": "Розлийте по склянках і охолоджуйте щонайменше 4 години."
+            }
+          ],
+          "technique": {
+            "name": {
+              "en": "The wobble",
+              "ua": "Тремтіння"
+            },
+            "text": {
+              "en": "Just enough gelatin to hold: it should tremble when the glass moves.",
+              "ua": "Желатину рівно стільки, щоб тримати форму: вона має тремтіти, коли рухаєш склянку."
+            }
+          }
+        },
+        {
+          "id": "sauce",
+          "minutes": 10,
+          "title": {
+            "en": "Raspberry coulis",
+            "ua": "Малиновий куліс"
+          },
+          "steps": [
+            {
+              "en": "Simmer 120 g of raspberries with 20 g of sugar and the lemon juice for 3 minutes.",
+              "ua": "Протоміть 120 г малини з 20 г цукру й лимонним соком 3 хвилини."
+            },
+            {
+              "en": "Push through a fine sieve and chill.",
+              "ua": "Протріть крізь дрібне сито й охолодіть."
+            }
+          ]
+        }
+      ],
+      "plating": [
+        {
+          "en": "A thin layer of coulis over the set cream.",
+          "ua": "Тонкий шар кулісу на застиглі вершки."
+        },
+        {
+          "en": "Three raspberries and a sliver of vanilla pod on top.",
+          "ua": "Три малини й смужка стручка ванілі зверху."
+        }
+      ],
+      "n": 12,
+      "serves": 2,
+      "minutes": {
+        "prep": 20,
+        "cook": 10,
+        "total": 30
+      },
+      "nutrition": {
+        "kcal": 621,
+        "protein_g": 7.8,
+        "fat_g": 47.3,
+        "carbs_g": 45.3,
+        "source": "USDA FoodData Central, SR Legacy (Holo products table)",
+        "counted": 7,
+        "of": 7,
+        "basis": {
+          "en": "Raw weights, everything in the pan counted: fat you pour off and alcohol that cooks away are still in the figure, so the plate carries a little less.",
+          "ua": "Сирі ваги, враховано все в пательні: злитий жир і випарений алкоголь теж у цифрі, тож на тарілці трохи менше."
+        }
+      }
+    }
+  ]
+}

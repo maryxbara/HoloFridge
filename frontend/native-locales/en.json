@@ -1,0 +1,15 @@
+{
+  "ios": {
+    "CFBundleDisplayName": "Holo Fridge",
+    "NSCameraUsageDescription": "Holo Fridge uses the camera to scan your groceries, barcodes and receipts, so items are added to your fridge without typing them in.",
+    "NSMicrophoneUsageDescription": "Holo Fridge uses the microphone so you can speak to Holo and follow a recipe hands-free while you cook.",
+    "NSHealthShareUsageDescription": "Holo reads active energy, steps and workouts to show your day on Home.",
+    "NSUserTrackingUsageDescription": "We use this to measure which ads bring people to HoloFridge. It does not change what you see in the app.",
+    "NSPhotoLibraryUsageDescription": "Holo Fridge uses the photos you pick to add groceries, receipts and meals, or to set your profile picture.",
+    "NSPhotoLibraryAddUsageDescription": "Holo Fridge saves the picture you chose to share to your photo library.",
+    "NSHealthUpdateUsageDescription": "Holo never writes to Health. This text is required by the Health framework the app links against."
+  },
+  "android": {
+    "app_name": "Holo Fridge"
+  }
+}

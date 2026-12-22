@@ -1,0 +1,1782 @@
+{
+ "_about": "Exercises for single sessions in the chat (25 Nov 2026): equipment, pattern, main muscles and English name, copied from frontend/src/trainings/exerciseEquipment.json + exerciseNames.json (Legram library). Generated; do not edit by hand.",
+ "exercises": {
+  "ex_001": {
+   "equipment": "barbell",
+   "pattern": "squat",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "name": "Back squat"
+  },
+  "ex_002": {
+   "equipment": "barbell",
+   "pattern": "squat",
+   "primary": [
+    "quads"
+   ],
+   "name": "Front squat"
+  },
+  "ex_003": {
+   "equipment": "kettlebell",
+   "pattern": "squat",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "name": "Goblet squat"
+  },
+  "ex_004": {
+   "equipment": "box",
+   "pattern": "squat",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "name": "Box squat to parallel"
+  },
+  "ex_005": {
+   "equipment": "dumbbell",
+   "pattern": "squat",
+   "primary": [
+    "quads"
+   ],
+   "name": "Heel-elevated squat"
+  },
+  "ex_007": {
+   "equipment": "barbell",
+   "pattern": "hinge",
+   "primary": [
+    "hamstrings",
+    "glutes",
+    "back"
+   ],
+   "name": "Conventional deadlift"
+  },
+  "ex_009": {
+   "equipment": "barbell",
+   "pattern": "hinge",
+   "primary": [
+    "hamstrings",
+    "glutes"
+   ],
+   "name": "Romanian deadlift"
+  },
+  "ex_010": {
+   "equipment": "barbell",
+   "pattern": "hinge",
+   "primary": [
+    "glutes"
+   ],
+   "name": "Hip thrust"
+  },
+  "ex_011": {
+   "equipment": "none",
+   "pattern": "hinge",
+   "primary": [
+    "glutes"
+   ],
+   "name": "Glute bridge"
+  },
+  "ex_012": {
+   "equipment": "kettlebell",
+   "pattern": "hinge",
+   "primary": [
+    "glutes",
+    "hamstrings"
+   ],
+   "name": "Kettlebell swing"
+  },
+  "ex_014": {
+   "equipment": "dumbbell",
+   "pattern": "lunge",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "name": "Reverse lunge"
+  },
+  "ex_015": {
+   "equipment": "dumbbell",
+   "pattern": "lunge",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "name": "Walking lunge"
+  },
+  "ex_016": {
+   "equipment": "bench",
+   "pattern": "lunge",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "name": "Bulgarian split squat"
+  },
+  "ex_017": {
+   "equipment": "box",
+   "pattern": "lunge",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "name": "Step-up"
+  },
+  "ex_018": {
+   "equipment": "barbell",
+   "pattern": "push_horizontal",
+   "primary": [
+    "chest",
+    "triceps"
+   ],
+   "name": "Bench press"
+  },
+  "ex_019": {
+   "equipment": "dumbbell",
+   "pattern": "push_horizontal",
+   "primary": [
+    "chest",
+    "triceps"
+   ],
+   "name": "Dumbbell bench press"
+  },
+  "ex_020": {
+   "equipment": "dumbbell",
+   "pattern": "push_horizontal",
+   "primary": [
+    "chest",
+    "triceps"
+   ],
+   "name": "Floor press"
+  },
+  "ex_023": {
+   "equipment": "dip_bars",
+   "pattern": "push_horizontal",
+   "primary": [
+    "chest",
+    "triceps"
+   ],
+   "name": "Dips"
+  },
+  "ex_024": {
+   "equipment": "barbell",
+   "pattern": "push_vertical",
+   "primary": [
+    "shoulders",
+    "triceps"
+   ],
+   "name": "Overhead press"
+  },
+  "ex_025": {
+   "equipment": "dumbbell",
+   "pattern": "push_vertical",
+   "primary": [
+    "shoulders"
+   ],
+   "name": "Dumbbell shoulder press"
+  },
+  "ex_026": {
+   "equipment": "barbell",
+   "pattern": "push_vertical",
+   "primary": [
+    "shoulders",
+    "chest"
+   ],
+   "name": "Landmine press"
+  },
+  "ex_028": {
+   "equipment": "barbell",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "back",
+    "biceps"
+   ],
+   "name": "Barbell row"
+  },
+  "ex_029": {
+   "equipment": "dumbbell",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "back"
+   ],
+   "name": "Chest-supported row"
+  },
+  "ex_030": {
+   "equipment": "cable",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "back",
+    "biceps"
+   ],
+   "name": "Neutral-grip cable row"
+  },
+  "ex_033": {
+   "equipment": "pullup_bar",
+   "pattern": "pull_vertical",
+   "primary": [
+    "back",
+    "biceps"
+   ],
+   "name": "Pull-up"
+  },
+  "ex_034": {
+   "equipment": "machine",
+   "pattern": "pull_vertical",
+   "primary": [
+    "back"
+   ],
+   "name": "Lat pulldown"
+  },
+  "ex_035": {
+   "equipment": "machine",
+   "pattern": "pull_vertical",
+   "primary": [
+    "back"
+   ],
+   "name": "Behind-neck pulldown"
+  },
+  "ex_036": {
+   "equipment": "none",
+   "pattern": "core",
+   "primary": [
+    "core"
+   ],
+   "name": "Dead bug"
+  },
+  "ex_037": {
+   "equipment": "none",
+   "pattern": "core",
+   "primary": [
+    "core",
+    "back"
+   ],
+   "name": "Bird dog"
+  },
+  "ex_038": {
+   "equipment": "none",
+   "pattern": "core",
+   "primary": [
+    "core"
+   ],
+   "name": "Plank"
+  },
+  "ex_040": {
+   "equipment": "cable",
+   "pattern": "core",
+   "primary": [
+    "core"
+   ],
+   "name": "Pallof press"
+  },
+  "ex_041": {
+   "equipment": "dumbbell",
+   "pattern": "carry",
+   "primary": [
+    "grip",
+    "core"
+   ],
+   "name": "Farmer carry"
+  },
+  "ex_042": {
+   "equipment": "kettlebell",
+   "pattern": "carry",
+   "primary": [
+    "core",
+    "grip"
+   ],
+   "name": "Suitcase carry"
+  },
+  "ex_043": {
+   "equipment": "box",
+   "pattern": "cardio",
+   "primary": [
+    "legs"
+   ],
+   "name": "Box jump"
+  },
+  "ex_044": {
+   "equipment": "machine",
+   "pattern": "cardio",
+   "primary": [
+    "legs"
+   ],
+   "name": "Bike (zone 2)"
+  },
+  "ex_045": {
+   "equipment": "machine",
+   "pattern": "cardio",
+   "primary": [
+    "back",
+    "legs"
+   ],
+   "name": "Rower"
+  },
+  "ex_046": {
+   "equipment": "none",
+   "pattern": "cardio",
+   "primary": [
+    "legs"
+   ],
+   "name": "Running intervals"
+  },
+  "ex_047": {
+   "equipment": "band",
+   "pattern": "mobility",
+   "primary": [
+    "rotators"
+   ],
+   "name": "External rotation warm-up"
+  },
+  "ex_048": {
+   "equipment": "none",
+   "pattern": "mobility",
+   "primary": [
+    "hips"
+   ],
+   "name": "Hip 90/90"
+  },
+  "ex_101": {
+   "equipment": "none",
+   "pattern": "squat",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "name": "Bodyweight squat"
+  },
+  "ex_102": {
+   "equipment": "barbell",
+   "pattern": "squat",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "name": "Pause squat"
+  },
+  "ex_103": {
+   "equipment": "barbell",
+   "pattern": "squat",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "name": "Zercher squat"
+  },
+  "ex_107": {
+   "equipment": "dumbbell",
+   "pattern": "lunge",
+   "primary": [
+    "adductors",
+    "glutes"
+   ],
+   "name": "Lateral lunge"
+  },
+  "ex_108": {
+   "equipment": "dumbbell",
+   "pattern": "lunge",
+   "primary": [
+    "glutes",
+    "quads"
+   ],
+   "name": "Curtsy lunge"
+  },
+  "ex_109": {
+   "equipment": "none",
+   "pattern": "squat",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "name": "Pistol squat"
+  },
+  "ex_112": {
+   "equipment": "barbell",
+   "pattern": "hinge",
+   "primary": [
+    "glutes",
+    "quads",
+    "adductors"
+   ],
+   "name": "Sumo deadlift"
+  },
+  "ex_113": {
+   "equipment": "dumbbell",
+   "pattern": "hinge",
+   "primary": [
+    "hamstrings",
+    "glutes"
+   ],
+   "name": "Single-leg Romanian deadlift"
+  },
+  "ex_114": {
+   "equipment": "none",
+   "pattern": "hinge",
+   "primary": [
+    "glutes"
+   ],
+   "name": "Single-leg glute bridge"
+  },
+  "ex_118": {
+   "equipment": "bench",
+   "pattern": "hinge",
+   "primary": [
+    "hamstrings"
+   ],
+   "name": "Nordic hamstring curl"
+  },
+  "ex_120": {
+   "equipment": "machine",
+   "pattern": "hinge",
+   "primary": [
+    "hamstrings"
+   ],
+   "name": "Lying leg curl"
+  },
+  "ex_124": {
+   "equipment": "cable",
+   "pattern": "hinge",
+   "primary": [
+    "hips",
+    "glutes"
+   ],
+   "name": "Cable hip abduction"
+  },
+  "ex_125": {
+   "equipment": "cable",
+   "pattern": "hinge",
+   "primary": [
+    "glutes"
+   ],
+   "name": "Cable glute kickback"
+  },
+  "ex_127": {
+   "equipment": "band",
+   "pattern": "hinge",
+   "primary": [
+    "hips",
+    "glutes"
+   ],
+   "name": "Clamshell"
+  },
+  "ex_129": {
+   "equipment": "band",
+   "pattern": "hinge",
+   "primary": [
+    "glutes"
+   ],
+   "name": "Donkey kick"
+  },
+  "ex_131": {
+   "equipment": "dumbbell",
+   "pattern": "squat",
+   "primary": [
+    "calves"
+   ],
+   "name": "Standing calf raise"
+  },
+  "ex_132": {
+   "equipment": "machine",
+   "pattern": "squat",
+   "primary": [
+    "calves"
+   ],
+   "name": "Seated calf raise"
+  },
+  "ex_133": {
+   "equipment": "dumbbell",
+   "pattern": "squat",
+   "primary": [
+    "calves"
+   ],
+   "name": "Single-leg calf raise"
+  },
+  "ex_134": {
+   "equipment": "machine",
+   "pattern": "squat",
+   "primary": [
+    "calves"
+   ],
+   "name": "Leg press calf raise"
+  },
+  "ex_136": {
+   "equipment": "dumbbell",
+   "pattern": "squat",
+   "primary": [
+    "adductors",
+    "glutes",
+    "quads"
+   ],
+   "name": "Dumbbell sumo squat"
+  },
+  "ex_137": {
+   "equipment": "dumbbell",
+   "pattern": "squat",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "name": "Dumbbell squat"
+  },
+  "ex_139": {
+   "equipment": "kettlebell",
+   "pattern": "squat",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "name": "Double kettlebell front squat"
+  },
+  "ex_140": {
+   "equipment": "machine",
+   "pattern": "squat",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "name": "Belt squat"
+  },
+  "ex_141": {
+   "equipment": "dumbbell",
+   "pattern": "hinge",
+   "primary": [
+    "hamstrings",
+    "glutes"
+   ],
+   "name": "Dumbbell Romanian deadlift"
+  },
+  "ex_142": {
+   "equipment": "barbell",
+   "pattern": "hinge",
+   "primary": [
+    "hamstrings",
+    "glutes"
+   ],
+   "name": "B-stance Romanian deadlift"
+  },
+  "ex_143": {
+   "equipment": "kettlebell",
+   "pattern": "hinge",
+   "primary": [
+    "glutes",
+    "hamstrings"
+   ],
+   "name": "Kettlebell deadlift"
+  },
+  "ex_145": {
+   "equipment": "machine",
+   "pattern": "hinge",
+   "primary": [
+    "hamstrings",
+    "glutes"
+   ],
+   "name": "Glute-ham raise"
+  },
+  "ex_146": {
+   "equipment": "cable",
+   "pattern": "hinge",
+   "primary": [
+    "hamstrings",
+    "glutes"
+   ],
+   "name": "Cable Romanian deadlift"
+  },
+  "ex_147": {
+   "equipment": "band",
+   "pattern": "squat",
+   "primary": [
+    "quads"
+   ],
+   "name": "Spanish squat"
+  },
+  "ex_148": {
+   "equipment": "band",
+   "pattern": "squat",
+   "primary": [
+    "quads"
+   ],
+   "name": "Terminal knee extension"
+  },
+  "ex_149": {
+   "equipment": "pullup_bar",
+   "pattern": "pull_vertical",
+   "primary": [
+    "back"
+   ],
+   "name": "Neutral-grip pull-up"
+  },
+  "ex_150": {
+   "equipment": "machine",
+   "pattern": "pull_vertical",
+   "primary": [
+    "back"
+   ],
+   "name": "Assisted pull-up (machine or band)"
+  },
+  "ex_151": {
+   "equipment": "pullup_bar",
+   "pattern": "pull_vertical",
+   "primary": [
+    "back"
+   ],
+   "name": "Negative pull-up"
+  },
+  "ex_152": {
+   "equipment": "cable",
+   "pattern": "pull_vertical",
+   "primary": [
+    "back"
+   ],
+   "name": "Close-grip pulldown"
+  },
+  "ex_155": {
+   "equipment": "barbell",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "back"
+   ],
+   "name": "T-bar row"
+  },
+  "ex_156": {
+   "equipment": "machine",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "back"
+   ],
+   "name": "Machine row"
+  },
+  "ex_157": {
+   "equipment": "machine",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "back"
+   ],
+   "name": "Inverted row"
+  },
+  "ex_158": {
+   "equipment": "suspension",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "back"
+   ],
+   "name": "TRX row"
+  },
+  "ex_159": {
+   "equipment": "barbell",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "back"
+   ],
+   "name": "Meadows row"
+  },
+  "ex_160": {
+   "equipment": "barbell",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "back"
+   ],
+   "name": "Seal row"
+  },
+  "ex_161": {
+   "equipment": "dumbbell",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "back",
+    "abs"
+   ],
+   "name": "Renegade row"
+  },
+  "ex_162": {
+   "equipment": "barbell",
+   "pattern": "pull_vertical",
+   "primary": [
+    "traps"
+   ],
+   "name": "Barbell shrug"
+  },
+  "ex_163": {
+   "equipment": "dumbbell",
+   "pattern": "pull_vertical",
+   "primary": [
+    "traps"
+   ],
+   "name": "Dumbbell shrug"
+  },
+  "ex_165": {
+   "equipment": "dumbbell",
+   "pattern": "pull_horizontal",
+   "primary": [],
+   "name": "Dumbbell reverse fly"
+  },
+  "ex_167": {
+   "equipment": "cable",
+   "pattern": "pull_horizontal",
+   "primary": [],
+   "name": "Cable rear delt fly"
+  },
+  "ex_168": {
+   "equipment": "band",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "back"
+   ],
+   "name": "Band pull-apart"
+  },
+  "ex_169": {
+   "equipment": "pullup_bar",
+   "pattern": "pull_vertical",
+   "primary": [
+    "back",
+    "traps"
+   ],
+   "name": "Scapular pull-up"
+  },
+  "ex_173": {
+   "equipment": "dumbbell",
+   "pattern": "carry",
+   "primary": [
+    "shoulders",
+    "abs"
+   ],
+   "name": "Overhead carry"
+  },
+  "ex_176": {
+   "equipment": "dumbbell",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "back"
+   ],
+   "name": "Kroc row"
+  },
+  "ex_177": {
+   "equipment": "band",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "back"
+   ],
+   "name": "Band row"
+  },
+  "ex_178": {
+   "equipment": "pullup_bar",
+   "pattern": "pull_vertical",
+   "primary": [
+    "back",
+    "chest",
+    "triceps"
+   ],
+   "name": "Bar muscle-up"
+  },
+  "ex_179": {
+   "equipment": "suspension",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "back"
+   ],
+   "name": "Ring row"
+  },
+  "ex_180": {
+   "equipment": "barbell",
+   "pattern": "push_horizontal",
+   "primary": [
+    "chest",
+    "shoulders"
+   ],
+   "name": "Incline barbell bench press"
+  },
+  "ex_181": {
+   "equipment": "barbell",
+   "pattern": "push_horizontal",
+   "primary": [
+    "chest"
+   ],
+   "name": "Decline bench press"
+  },
+  "ex_182": {
+   "equipment": "barbell",
+   "pattern": "push_horizontal",
+   "primary": [
+    "triceps",
+    "chest"
+   ],
+   "name": "Close-grip bench press"
+  },
+  "ex_183": {
+   "equipment": "dumbbell",
+   "pattern": "push_horizontal",
+   "primary": [
+    "chest",
+    "shoulders"
+   ],
+   "name": "Incline dumbbell press"
+  },
+  "ex_186": {
+   "equipment": "box",
+   "pattern": "push_horizontal",
+   "primary": [
+    "chest"
+   ],
+   "name": "Incline push-up"
+  },
+  "ex_187": {
+   "equipment": "box",
+   "pattern": "push_horizontal",
+   "primary": [
+    "chest",
+    "shoulders"
+   ],
+   "name": "Decline push-up"
+  },
+  "ex_188": {
+   "equipment": "none",
+   "pattern": "push_horizontal",
+   "primary": [
+    "chest"
+   ],
+   "name": "Knee push-up"
+  },
+  "ex_189": {
+   "equipment": "none",
+   "pattern": "push_horizontal",
+   "primary": [
+    "triceps",
+    "chest"
+   ],
+   "name": "Diamond push-up"
+  },
+  "ex_190": {
+   "equipment": "none",
+   "pattern": "push_horizontal",
+   "primary": [
+    "chest"
+   ],
+   "name": "Archer push-up"
+  },
+  "ex_191": {
+   "equipment": "none",
+   "pattern": "cardio",
+   "primary": [
+    "chest"
+   ],
+   "name": "Plyometric push-up"
+  },
+  "ex_192": {
+   "equipment": "dumbbell",
+   "pattern": "push_horizontal",
+   "primary": [
+    "chest"
+   ],
+   "name": "Dumbbell fly"
+  },
+  "ex_193": {
+   "equipment": "dumbbell",
+   "pattern": "push_horizontal",
+   "primary": [
+    "chest"
+   ],
+   "name": "Incline dumbbell fly"
+  },
+  "ex_194": {
+   "equipment": "cable",
+   "pattern": "push_horizontal",
+   "primary": [
+    "chest"
+   ],
+   "name": "Cable fly (mid)"
+  },
+  "ex_196": {
+   "equipment": "cable",
+   "pattern": "push_horizontal",
+   "primary": [
+    "chest"
+   ],
+   "name": "High-to-low cable fly"
+  },
+  "ex_200": {
+   "equipment": "dumbbell",
+   "pattern": "push_horizontal",
+   "primary": [
+    "chest",
+    "triceps"
+   ],
+   "name": "Dumbbell squeeze press"
+  },
+  "ex_201": {
+   "equipment": "suspension",
+   "pattern": "push_horizontal",
+   "primary": [
+    "chest"
+   ],
+   "name": "Ring push-up"
+  },
+  "ex_202": {
+   "equipment": "dumbbell",
+   "pattern": "push_vertical",
+   "primary": [
+    "shoulders"
+   ],
+   "name": "Arnold press"
+  },
+  "ex_203": {
+   "equipment": "barbell",
+   "pattern": "push_vertical",
+   "primary": [
+    "shoulders"
+   ],
+   "name": "Push press"
+  },
+  "ex_204": {
+   "equipment": "machine",
+   "pattern": "push_vertical",
+   "primary": [
+    "shoulders"
+   ],
+   "name": "Machine shoulder press"
+  },
+  "ex_205": {
+   "equipment": "none",
+   "pattern": "push_vertical",
+   "primary": [
+    "shoulders"
+   ],
+   "name": "Pike push-up"
+  },
+  "ex_206": {
+   "equipment": "none",
+   "pattern": "push_vertical",
+   "primary": [
+    "shoulders"
+   ],
+   "name": "Handstand push-up"
+  },
+  "ex_207": {
+   "equipment": "dumbbell",
+   "pattern": "push_vertical",
+   "primary": [
+    "shoulders"
+   ],
+   "name": "Dumbbell lateral raise"
+  },
+  "ex_208": {
+   "equipment": "cable",
+   "pattern": "push_vertical",
+   "primary": [
+    "shoulders"
+   ],
+   "name": "Cable lateral raise"
+  },
+  "ex_210": {
+   "equipment": "dumbbell",
+   "pattern": "push_vertical",
+   "primary": [
+    "shoulders"
+   ],
+   "name": "Dumbbell front raise"
+  },
+  "ex_212": {
+   "equipment": "dumbbell",
+   "pattern": "push_vertical",
+   "primary": [
+    "rotators",
+    "shoulders"
+   ],
+   "name": "Cuban press"
+  },
+  "ex_213": {
+   "equipment": "dumbbell",
+   "pattern": "pull_horizontal",
+   "primary": [],
+   "name": "Rear delt row"
+  },
+  "ex_218": {
+   "equipment": "dumbbell",
+   "pattern": "push_vertical",
+   "primary": [
+    "shoulders"
+   ],
+   "name": "Standing dumbbell shoulder press"
+  },
+  "ex_219": {
+   "equipment": "barbell",
+   "pattern": "push_vertical",
+   "primary": [
+    "shoulders"
+   ],
+   "name": "Z press"
+  },
+  "ex_221": {
+   "equipment": "none",
+   "pattern": "push_horizontal",
+   "primary": [
+    "triceps",
+    "chest"
+   ],
+   "name": "Close-grip push-up"
+  },
+  "ex_222": {
+   "equipment": "barbell",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "biceps"
+   ],
+   "name": "Barbell curl"
+  },
+  "ex_224": {
+   "equipment": "dumbbell",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "biceps"
+   ],
+   "name": "Dumbbell curl"
+  },
+  "ex_225": {
+   "equipment": "dumbbell",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "biceps",
+    "grip"
+   ],
+   "name": "Hammer curl"
+  },
+  "ex_226": {
+   "equipment": "dumbbell",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "biceps"
+   ],
+   "name": "Incline dumbbell curl"
+  },
+  "ex_228": {
+   "equipment": "dumbbell",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "biceps"
+   ],
+   "name": "Concentration curl"
+  },
+  "ex_229": {
+   "equipment": "cable",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "biceps"
+   ],
+   "name": "Cable curl"
+  },
+  "ex_230": {
+   "equipment": "cable",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "biceps"
+   ],
+   "name": "Bayesian cable curl"
+  },
+  "ex_231": {
+   "equipment": "barbell",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "biceps"
+   ],
+   "name": "Spider curl"
+  },
+  "ex_232": {
+   "equipment": "dumbbell",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "biceps",
+    "grip"
+   ],
+   "name": "Zottman curl"
+  },
+  "ex_234": {
+   "equipment": "cable",
+   "pattern": "push_vertical",
+   "primary": [
+    "triceps"
+   ],
+   "name": "Cable triceps pushdown"
+  },
+  "ex_236": {
+   "equipment": "dumbbell",
+   "pattern": "push_vertical",
+   "primary": [
+    "triceps"
+   ],
+   "name": "Overhead dumbbell triceps extension"
+  },
+  "ex_237": {
+   "equipment": "cable",
+   "pattern": "push_vertical",
+   "primary": [
+    "triceps"
+   ],
+   "name": "Cable overhead triceps extension"
+  },
+  "ex_238": {
+   "equipment": "barbell",
+   "pattern": "push_vertical",
+   "primary": [
+    "triceps"
+   ],
+   "name": "Skull crusher"
+  },
+  "ex_239": {
+   "equipment": "dumbbell",
+   "pattern": "push_vertical",
+   "primary": [
+    "triceps"
+   ],
+   "name": "Dumbbell triceps kickback"
+  },
+  "ex_240": {
+   "equipment": "dip_bars",
+   "pattern": "push_vertical",
+   "primary": [
+    "triceps"
+   ],
+   "name": "Triceps dip (parallel bars)"
+  },
+  "ex_241": {
+   "equipment": "bench",
+   "pattern": "push_vertical",
+   "primary": [
+    "triceps"
+   ],
+   "name": "Bench dip"
+  },
+  "ex_242": {
+   "equipment": "barbell",
+   "pattern": "push_horizontal",
+   "primary": [
+    "triceps"
+   ],
+   "name": "JM press"
+  },
+  "ex_248": {
+   "equipment": "cable",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "biceps",
+    "grip"
+   ],
+   "name": "Cable rope hammer curl"
+  },
+  "ex_249": {
+   "equipment": "barbell",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "biceps"
+   ],
+   "name": "Drag curl"
+  },
+  "ex_252": {
+   "equipment": "none",
+   "pattern": "core",
+   "primary": [
+    "abs"
+   ],
+   "name": "Plank with reach"
+  },
+  "ex_253": {
+   "equipment": "none",
+   "pattern": "core",
+   "primary": [
+    "abs"
+   ],
+   "name": "RKC plank"
+  },
+  "ex_254": {
+   "equipment": "none",
+   "pattern": "core",
+   "primary": [
+    "abs"
+   ],
+   "name": "Hollow body hold"
+  },
+  "ex_255": {
+   "equipment": "none",
+   "pattern": "core",
+   "primary": [
+    "abs"
+   ],
+   "name": "Crunch"
+  },
+  "ex_256": {
+   "equipment": "cable",
+   "pattern": "core",
+   "primary": [
+    "abs"
+   ],
+   "name": "Cable crunch"
+  },
+  "ex_258": {
+   "equipment": "none",
+   "pattern": "core",
+   "primary": [
+    "abs",
+    "core"
+   ],
+   "name": "Bicycle crunch"
+  },
+  "ex_259": {
+   "equipment": "none",
+   "pattern": "core",
+   "primary": [
+    "abs",
+    "hips"
+   ],
+   "name": "Lying leg raise"
+  },
+  "ex_260": {
+   "equipment": "pullup_bar",
+   "pattern": "core",
+   "primary": [
+    "abs",
+    "hips"
+   ],
+   "name": "Hanging leg raise"
+  },
+  "ex_261": {
+   "equipment": "pullup_bar",
+   "pattern": "core",
+   "primary": [
+    "abs",
+    "hips"
+   ],
+   "name": "Hanging knee raise"
+  },
+  "ex_262": {
+   "equipment": "pullup_bar",
+   "pattern": "core",
+   "primary": [
+    "abs",
+    "hips"
+   ],
+   "name": "Toes-to-bar"
+  },
+  "ex_263": {
+   "equipment": "machine",
+   "pattern": "core",
+   "primary": [
+    "abs",
+    "hips"
+   ],
+   "name": "Captain's chair leg raise"
+  },
+  "ex_264": {
+   "equipment": "none",
+   "pattern": "core",
+   "primary": [
+    "abs",
+    "hips"
+   ],
+   "name": "V-up"
+  },
+  "ex_265": {
+   "equipment": "none",
+   "pattern": "core",
+   "primary": [
+    "abs"
+   ],
+   "name": "Ab wheel rollout"
+  },
+  "ex_267": {
+   "equipment": "none",
+   "pattern": "core",
+   "primary": [
+    "abs"
+   ],
+   "name": "Stir the pot"
+  },
+  "ex_268": {
+   "equipment": "cable",
+   "pattern": "core",
+   "primary": [
+    "core"
+   ],
+   "name": "Cable woodchop"
+  },
+  "ex_270": {
+   "equipment": "medicine_ball",
+   "pattern": "core",
+   "primary": [
+    "abs",
+    "back"
+   ],
+   "name": "Medicine ball slam"
+  },
+  "ex_271": {
+   "equipment": "medicine_ball",
+   "pattern": "cardio",
+   "primary": [
+    "core"
+   ],
+   "name": "Rotational medicine ball throw"
+  },
+  "ex_273": {
+   "equipment": "none",
+   "pattern": "core",
+   "primary": [
+    "abs",
+    "hips"
+   ],
+   "name": "Flutter kick"
+  },
+  "ex_275": {
+   "equipment": "none",
+   "pattern": "core",
+   "primary": [
+    "abs",
+    "hips"
+   ],
+   "name": "L-sit"
+  },
+  "ex_276": {
+   "equipment": "bench",
+   "pattern": "core",
+   "primary": [
+    "abs"
+   ],
+   "name": "Dragon flag"
+  },
+  "ex_278": {
+   "equipment": "bench",
+   "pattern": "core",
+   "primary": [
+    "adductors",
+    "core"
+   ],
+   "name": "Copenhagen plank"
+  },
+  "ex_279": {
+   "equipment": "none",
+   "pattern": "cardio",
+   "primary": [
+    "abs",
+    "shoulders"
+   ],
+   "name": "Bear crawl"
+  },
+  "ex_281": {
+   "equipment": "pullup_bar",
+   "pattern": "core",
+   "primary": [
+    "core",
+    "abs"
+   ],
+   "name": "Hanging windshield wiper"
+  },
+  "ex_283": {
+   "equipment": "cable",
+   "pattern": "core",
+   "primary": [
+    "core",
+    "abs"
+   ],
+   "name": "Half-kneeling cable chop"
+  },
+  "ex_284": {
+   "equipment": "dumbbell",
+   "pattern": "hinge",
+   "primary": [
+    "core",
+    "glutes"
+   ],
+   "name": "Suitcase deadlift"
+  },
+  "ex_285": {
+   "equipment": "dumbbell",
+   "pattern": "core",
+   "primary": [
+    "abs"
+   ],
+   "name": "Weighted plank"
+  },
+  "ex_286": {
+   "equipment": "none",
+   "pattern": "cardio",
+   "primary": [
+    "legs"
+   ],
+   "name": "Burpee"
+  },
+  "ex_287": {
+   "equipment": "none",
+   "pattern": "cardio",
+   "primary": [
+    "legs"
+   ],
+   "name": "Half burpee (no push-up)"
+  },
+  "ex_289": {
+   "equipment": "none",
+   "pattern": "cardio",
+   "primary": [
+    "hips",
+    "quads"
+   ],
+   "name": "High knees"
+  },
+  "ex_290": {
+   "equipment": "none",
+   "pattern": "cardio",
+   "primary": [
+    "hamstrings"
+   ],
+   "name": "Butt kicks"
+  },
+  "ex_292": {
+   "equipment": "none",
+   "pattern": "cardio",
+   "primary": [
+    "glutes",
+    "quads"
+   ],
+   "name": "Broad jump"
+  },
+  "ex_293": {
+   "equipment": "none",
+   "pattern": "cardio",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "name": "Squat jump"
+  },
+  "ex_294": {
+   "equipment": "none",
+   "pattern": "cardio",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "name": "Jump lunge"
+  },
+  "ex_295": {
+   "equipment": "none",
+   "pattern": "cardio",
+   "primary": [
+    "glutes",
+    "quads"
+   ],
+   "name": "Skater jump"
+  },
+  "ex_296": {
+   "equipment": "none",
+   "pattern": "cardio",
+   "primary": [
+    "quads",
+    "hips"
+   ],
+   "name": "Tuck jump"
+  },
+  "ex_299": {
+   "equipment": "none",
+   "pattern": "cardio",
+   "primary": [
+    "glutes",
+    "hamstrings"
+   ],
+   "name": "Hill sprint"
+  },
+  "ex_302": {
+   "equipment": "machine",
+   "pattern": "cardio",
+   "primary": [
+    "legs"
+   ],
+   "name": "Air bike"
+  },
+  "ex_306": {
+   "equipment": "pool",
+   "pattern": "cardio",
+   "primary": [
+    "back",
+    "legs"
+   ],
+   "name": "Swimming (freestyle)"
+  },
+  "ex_307": {
+   "equipment": "machine",
+   "pattern": "cardio",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "name": "Sled push"
+  },
+  "ex_309": {
+   "equipment": "battle_rope",
+   "pattern": "cardio",
+   "primary": [
+    "shoulders",
+    "abs"
+   ],
+   "name": "Battle rope waves"
+  },
+  "ex_312": {
+   "equipment": "barbell",
+   "pattern": "squat",
+   "primary": [
+    "quads",
+    "glutes",
+    "shoulders"
+   ],
+   "name": "Thruster"
+  },
+  "ex_315": {
+   "equipment": "dumbbell",
+   "pattern": "cardio",
+   "primary": [
+    "legs"
+   ],
+   "name": "Devil press"
+  },
+  "ex_317": {
+   "equipment": "none",
+   "pattern": "cardio",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "name": "Shuttle run"
+  },
+  "ex_318": {
+   "equipment": "machine",
+   "pattern": "cardio",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "name": "Bike sprint interval"
+  },
+  "ex_319": {
+   "equipment": "box",
+   "pattern": "cardio",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "name": "Fast step-ups"
+  },
+  "ex_322": {
+   "equipment": "machine",
+   "pattern": "cardio",
+   "primary": [
+    "legs"
+   ],
+   "name": "Brisk walk"
+  },
+  "ex_323": {
+   "equipment": "machine",
+   "pattern": "cardio",
+   "primary": [
+    "legs"
+   ],
+   "name": "Easy run (zone 2)"
+  },
+  "ex_331": {
+   "equipment": "barbell",
+   "pattern": "squat",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "name": "Overhead squat"
+  },
+  "ex_334": {
+   "equipment": "none",
+   "pattern": "mobility",
+   "primary": [
+    "back",
+    "abs"
+   ],
+   "name": "Cat-cow"
+  },
+  "ex_336": {
+   "equipment": "none",
+   "pattern": "mobility",
+   "primary": [
+    "hips"
+   ],
+   "name": "Kneeling hip flexor stretch"
+  },
+  "ex_337": {
+   "equipment": "none",
+   "pattern": "mobility",
+   "primary": [
+    "quads",
+    "hips"
+   ],
+   "name": "Couch stretch"
+  },
+  "ex_339": {
+   "equipment": "none",
+   "pattern": "mobility",
+   "primary": [
+    "adductors",
+    "glutes"
+   ],
+   "name": "Deep squat hold"
+  },
+  "ex_343": {
+   "equipment": "none",
+   "pattern": "mobility",
+   "primary": [
+    "glutes",
+    "hips"
+   ],
+   "name": "Figure-four stretch"
+  },
+  "ex_344": {
+   "equipment": "none",
+   "pattern": "mobility",
+   "primary": [
+    "adductors"
+   ],
+   "name": "Butterfly stretch"
+  },
+  "ex_345": {
+   "equipment": "none",
+   "pattern": "mobility",
+   "primary": [
+    "adductors"
+   ],
+   "name": "Frog stretch"
+  },
+  "ex_349": {
+   "equipment": "foam_roller",
+   "pattern": "mobility",
+   "primary": [
+    "back"
+   ],
+   "name": "Foam roll thoracic spine"
+  },
+  "ex_350": {
+   "equipment": "foam_roller",
+   "pattern": "mobility",
+   "primary": [
+    "quads"
+   ],
+   "name": "Foam roll quads"
+  },
+  "ex_351": {
+   "equipment": "foam_roller",
+   "pattern": "mobility",
+   "primary": [
+    "glutes"
+   ],
+   "name": "Foam roll glutes"
+  },
+  "ex_352": {
+   "equipment": "foam_roller",
+   "pattern": "mobility",
+   "primary": [
+    "back"
+   ],
+   "name": "Foam roll lats"
+  },
+  "ex_353": {
+   "equipment": "none",
+   "pattern": "mobility",
+   "primary": [
+    "chest",
+    "shoulders"
+   ],
+   "name": "Doorway chest stretch"
+  },
+  "ex_355": {
+   "equipment": "pullup_bar",
+   "pattern": "mobility",
+   "primary": [
+    "back"
+   ],
+   "name": "Lat stretch on a bar"
+  },
+  "ex_356": {
+   "equipment": "none",
+   "pattern": "mobility",
+   "primary": [
+    "back"
+   ],
+   "name": "Child's pose"
+  },
+  "ex_357": {
+   "equipment": "none",
+   "pattern": "mobility",
+   "primary": [
+    "hamstrings",
+    "calves"
+   ],
+   "name": "Downward dog"
+  },
+  "ex_358": {
+   "equipment": "none",
+   "pattern": "mobility",
+   "primary": [
+    "traps"
+   ],
+   "name": "Lateral neck stretch"
+  },
+  "ex_359": {
+   "equipment": "none",
+   "pattern": "mobility",
+   "primary": [
+    "calves"
+   ],
+   "name": "Ankle dorsiflexion wall drill"
+  },
+  "ex_362": {
+   "equipment": "none",
+   "pattern": "mobility",
+   "primary": [
+    "shoulders"
+   ],
+   "name": "Arm circles"
+  },
+  "ex_363": {
+   "equipment": "none",
+   "pattern": "mobility",
+   "primary": [
+    "hamstrings",
+    "abs"
+   ],
+   "name": "Inchworm"
+  },
+  "ex_364": {
+   "equipment": "none",
+   "pattern": "mobility",
+   "primary": [
+    "hips",
+    "chest"
+   ],
+   "name": "Scorpion stretch"
+  },
+  "ex_365": {
+   "equipment": "none",
+   "pattern": "mobility",
+   "primary": [
+    "glutes",
+    "hips"
+   ],
+   "name": "Hip airplane"
+  },
+  "ex_366": {
+   "equipment": "dumbbell",
+   "pattern": "mobility",
+   "primary": [
+    "hamstrings",
+    "back"
+   ],
+   "name": "Jefferson curl"
+  },
+  "ex_367": {
+   "equipment": "none",
+   "pattern": "mobility",
+   "primary": [
+    "adductors",
+    "hamstrings"
+   ],
+   "name": "Pancake stretch"
+  }
+ }
+}

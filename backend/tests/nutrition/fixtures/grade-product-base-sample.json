@@ -1,0 +1,10792 @@
+{
+ "_source": "Holo product base food.off_products (Open Food Facts data, ODbL 1.0, https://opendatacommons.org/licenses/odbl/1-0/), read-only sample taken 2026-10-20: tablesample system(2) repeatable(42), up to 25 rows per category x estimated flag and 6 rows per category where OFF's grade disagrees. 'kit_v2' is the stored holo-grade-2023-v2 result (graded on 32-bit float inputs); 'expected' is nutriscore.py on the stored decimal values, which is what v3 stores. Beverage has_sweetener is the value under which the kit's stored score is reproduced (the base does not store the flag).",
+ "rows": [
+  {
+   "code": "0011110126740",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 58.33,
+    "energy_kj": 244.1,
+    "fat": 0.0,
+    "sat_fat": null,
+    "carbs": 13.75,
+    "sugars": 10.0,
+    "fibre": null,
+    "salt": 0.005,
+    "sodium": 0.0021,
+    "protein": 0.833,
+    "fvl_pct": 100.0,
+    "has_sweetener": false
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "D",
+    "score": 7,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 7,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "0072310729124",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 29.0,
+    "energy_kj": 121.3,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 6.67,
+    "sugars": 6.67,
+    "fibre": 0.0,
+    "salt": 0.005,
+    "sodium": 0.002,
+    "protein": 0.83,
+    "fvl_pct": 3.3,
+    "has_sweetener": false
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 7,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 7,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "0072928093501",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 177.22,
+    "energy_kj": 741.5,
+    "fat": 17.72,
+    "sat_fat": 15.19,
+    "carbs": 2.53,
+    "sugars": 1.27,
+    "fibre": 0.0,
+    "salt": 0.064,
+    "sodium": 0.0257,
+    "protein": 1.27,
+    "fvl_pct": 66.7,
+    "has_sweetener": false
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 16,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 16,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "0076737250100",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 50.0,
+    "energy_kj": 209.2,
+    "fat": 0.0,
+    "sat_fat": null,
+    "carbs": 12.92,
+    "sugars": 12.92,
+    "fibre": null,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": 19.7,
+    "has_sweetener": false
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 13,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 13,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "0078000085464",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 0.0,
+    "energy_kj": 0.0,
+    "fat": 0.0,
+    "sat_fat": null,
+    "carbs": 0.0,
+    "sugars": null,
+    "fibre": null,
+    "salt": 0.038,
+    "sodium": 0.015,
+    "protein": 0.0,
+    "fvl_pct": 0.0,
+    "has_sweetener": true
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 4,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 4,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "0099482437053",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 45.83,
+    "energy_kj": 198.33,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 10.833,
+    "sugars": 9.583,
+    "fibre": 0.0,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.833,
+    "fvl_pct": 66.7,
+    "has_sweetener": false
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 7,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 7,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "0688267540394",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 10.57,
+    "energy_kj": 44.2,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 2.326,
+    "sugars": 1.48,
+    "fibre": null,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": 0.0,
+    "has_sweetener": false
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": 2,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": 2,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "0725439940238",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 50.0,
+    "energy_kj": 209.2,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 12.5,
+    "sugars": 12.5,
+    "fibre": null,
+    "salt": 0.03,
+    "sodium": 0.012,
+    "protein": 0.0,
+    "fvl_pct": 25.0,
+    "has_sweetener": false
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 13,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 13,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "0729943200529",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 0.0,
+    "energy_kj": 0.0,
+    "fat": 0.0,
+    "sat_fat": null,
+    "carbs": 0.0,
+    "sugars": null,
+    "fibre": null,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": 0.0,
+    "has_sweetener": false
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": 0,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": 0,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "0811184030284",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 3.13,
+    "energy_kj": 53.91,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 3.171,
+    "sugars": 2.96,
+    "fibre": null,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": 5.7,
+    "has_sweetener": false
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 3,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 3,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "0812427010919",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 42.0,
+    "energy_kj": 175.7,
+    "fat": 0.84,
+    "sat_fat": 0.42,
+    "carbs": 7.59,
+    "sugars": 5.06,
+    "fibre": 0.0,
+    "salt": 0.08,
+    "sodium": 0.032,
+    "protein": 2.11,
+    "fvl_pct": 0.0,
+    "has_sweetener": true
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "D",
+    "score": 7,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 7,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "0813121024301",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 54.05,
+    "energy_kj": 226.2,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 13.851,
+    "sugars": 10.811,
+    "fibre": 1.351,
+    "salt": 0.008,
+    "sodium": 0.0034,
+    "protein": 0.338,
+    "fvl_pct": null,
+    "has_sweetener": false
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "E",
+    "score": 13,
+    "missing": [
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 13,
+    "estimated": true,
+    "missing": "fvl_pct"
+   }
+  },
+  {
+   "code": "0852311004242",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 2.0,
+    "energy_kj": 8.4,
+    "fat": 0.0,
+    "sat_fat": null,
+    "carbs": 3.8,
+    "sugars": 0.42,
+    "fibre": null,
+    "salt": 0.005,
+    "sodium": 0.002,
+    "protein": 0.0,
+    "fvl_pct": 10.7,
+    "has_sweetener": true
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "C",
+    "score": 4,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 4,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "0863003000404",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 5.29,
+    "energy_kj": 22.1,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 1.268,
+    "sugars": 1.057,
+    "fibre": 0.0,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": 1.6,
+    "has_sweetener": true
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 5,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 5,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "0865730000023",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 66.67,
+    "energy_kj": 278.9,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": null,
+    "has_sweetener": false
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 6,
+    "missing": [
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 6,
+    "estimated": true,
+    "missing": "fvl_pct"
+   }
+  },
+  {
+   "code": "0866036000236",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 34.0,
+    "energy_kj": 142.3,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 6.78,
+    "sugars": 1.69,
+    "fibre": 0.0,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": 10.0,
+    "has_sweetener": false
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 3,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 3,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "0869365000144",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 39.0,
+    "energy_kj": 163.2,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 9.58,
+    "sugars": 9.58,
+    "fibre": 0.0,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": 2.5,
+    "has_sweetener": false
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 11,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 11,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "20059750",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 60.0,
+    "energy_kj": 252.7,
+    "fat": 3.2,
+    "sat_fat": 2.0,
+    "carbs": 4.7,
+    "sugars": 4.7,
+    "fibre": 0.0,
+    "salt": 0.097,
+    "sodium": 0.039,
+    "protein": 3.2,
+    "fvl_pct": 0.0,
+    "has_sweetener": false
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": 2,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": 2,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "2006050211692",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 46.0,
+    "energy_kj": 197.0,
+    "fat": 0.5,
+    "sat_fat": 0.0,
+    "carbs": 11.0,
+    "sugars": 10.0,
+    "fibre": 0.5,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.5,
+    "fvl_pct": 92.9,
+    "has_sweetener": false
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 5,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 5,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "22167309",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 54.0,
+    "energy_kj": 231.0,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 12.0,
+    "sugars": 12.0,
+    "fibre": 0.985,
+    "salt": 0.01,
+    "sodium": 0.004,
+    "protein": 0.6,
+    "fvl_pct": null,
+    "has_sweetener": false
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "E",
+    "score": 14,
+    "missing": [
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 14,
+    "estimated": true,
+    "missing": "fvl_pct"
+   }
+  },
+  {
+   "code": "3020640008287",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 42.0,
+    "energy_kj": 163.2,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 8.9,
+    "sugars": 8.2,
+    "fibre": null,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.7,
+    "fvl_pct": 75.0,
+    "has_sweetener": false
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 6,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 6,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "3218930156002",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 58.0,
+    "energy_kj": 243.0,
+    "fat": 3.2,
+    "sat_fat": 2.3,
+    "carbs": 4.0,
+    "sugars": 4.0,
+    "fibre": 0.0,
+    "salt": 0.1,
+    "sodium": 0.04,
+    "protein": 3.3,
+    "fvl_pct": 0.0,
+    "has_sweetener": false
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 3,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 3,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3428274080028",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 46.0,
+    "energy_kj": 193.2,
+    "fat": 1.5,
+    "sat_fat": 1.0,
+    "carbs": 4.8,
+    "sugars": 4.8,
+    "fibre": 0.0,
+    "salt": 0.1,
+    "sodium": 0.04,
+    "protein": 3.3,
+    "fvl_pct": 0.0,
+    "has_sweetener": false
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": -1,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": -1,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3447870025110",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 45.0,
+    "energy_kj": 191.9,
+    "fat": 0.5,
+    "sat_fat": 0.1,
+    "carbs": 9.6,
+    "sugars": 9.6,
+    "fibre": 0.28,
+    "salt": 0.01,
+    "sodium": 0.004,
+    "protein": 0.6,
+    "fvl_pct": 100.0,
+    "has_sweetener": false
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 5,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 5,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3533630096107",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 67.0,
+    "energy_kj": 283.0,
+    "fat": 1.3,
+    "sat_fat": 0.8,
+    "carbs": 11.0,
+    "sugars": 10.7,
+    "fibre": 0.2,
+    "salt": 0.1,
+    "sodium": 0.04,
+    "protein": 2.7,
+    "fvl_pct": 10.0,
+    "has_sweetener": false
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 10,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 9,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3556740114035",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 60.0,
+    "energy_kj": 251.0,
+    "fat": 0.2,
+    "sat_fat": 0.0,
+    "carbs": 14.1,
+    "sugars": 12.0,
+    "fibre": 2.2,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.4,
+    "fvl_pct": 56.0,
+    "has_sweetener": false
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 13,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 13,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3564700999462",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 67.0,
+    "energy_kj": 281.0,
+    "fat": 1.3,
+    "sat_fat": 0.8,
+    "carbs": 11.0,
+    "sugars": 11.0,
+    "fibre": 0.0,
+    "salt": 0.1,
+    "sodium": 0.04,
+    "protein": 2.7,
+    "fvl_pct": 0.0,
+    "has_sweetener": false
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 10,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 9,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3663559000012",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 83.0,
+    "energy_kj": 348.8,
+    "fat": 0.1,
+    "sat_fat": 0.0,
+    "carbs": 19.8,
+    "sugars": 13.5,
+    "fibre": null,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.5,
+    "fvl_pct": 100.0,
+    "has_sweetener": false
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 12,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 12,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "3700490804979",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 40.0,
+    "energy_kj": 170.0,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 10.0,
+    "sugars": 9.6,
+    "fibre": null,
+    "salt": 0.03,
+    "sodium": 0.012,
+    "protein": 0.0,
+    "fvl_pct": 12.9,
+    "has_sweetener": false
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 11,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 11,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "3770007299796",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 53.0,
+    "energy_kj": 214.5,
+    "fat": 0.1,
+    "sat_fat": 0.0,
+    "carbs": 12.0,
+    "sugars": 12.0,
+    "fibre": 0.0,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.4,
+    "fvl_pct": 100.0,
+    "has_sweetener": false
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 8,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 8,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "4015533001741",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 43.0,
+    "energy_kj": 183.4,
+    "fat": 0.5,
+    "sat_fat": 0.1,
+    "carbs": 9.0,
+    "sugars": 9.0,
+    "fibre": null,
+    "salt": 0.01,
+    "sodium": 0.004,
+    "protein": 0.7,
+    "fvl_pct": 75.0,
+    "has_sweetener": false
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 6,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 6,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "4056489477365",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 56.0,
+    "energy_kj": 258.2,
+    "fat": 0.5,
+    "sat_fat": 0.5,
+    "carbs": 13.5,
+    "sugars": 13.5,
+    "fibre": null,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.6,
+    "fvl_pct": 0.0,
+    "has_sweetener": false
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 15,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 15,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "4056489906896",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 51.0,
+    "energy_kj": 215.0,
+    "fat": 1.4,
+    "sat_fat": 0.4,
+    "carbs": 6.5,
+    "sugars": 6.2,
+    "fibre": 0.0,
+    "salt": 0.25,
+    "sodium": 0.039,
+    "protein": 3.1,
+    "fvl_pct": null,
+    "has_sweetener": true
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "D",
+    "score": 7,
+    "missing": [
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 7,
+    "estimated": true,
+    "missing": "fvl_pct"
+   }
+  },
+  {
+   "code": "4060800106964",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 28.0,
+    "energy_kj": 119.8,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 7.0,
+    "sugars": 7.0,
+    "fibre": 0.1,
+    "salt": 0.01,
+    "sodium": 0.004,
+    "protein": 0.0,
+    "fvl_pct": 0.0,
+    "has_sweetener": false
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 7,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 7,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "4061464056183",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 50.0,
+    "energy_kj": 209.2,
+    "fat": 0.2,
+    "sat_fat": 0.04,
+    "carbs": 12.0,
+    "sugars": 11.6,
+    "fibre": null,
+    "salt": 0.03,
+    "sodium": 0.012,
+    "protein": 0.2,
+    "fvl_pct": 98.3,
+    "has_sweetener": false
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 7,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 7,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "42345978",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 40.0,
+    "energy_kj": 183.4,
+    "fat": 2.5,
+    "sat_fat": 2.2,
+    "carbs": 3.5,
+    "sugars": 1.8,
+    "fibre": 1.8,
+    "salt": 0.2,
+    "sodium": 0.08,
+    "protein": 1.0,
+    "fvl_pct": 0.0,
+    "has_sweetener": false
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 6,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 7,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "4260339810022",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 19.0,
+    "energy_kj": 80.0,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 4.6,
+    "sugars": 4.4,
+    "fibre": null,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": 11.9,
+    "has_sweetener": false
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 4,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 4,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "4337256296373",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 56.0,
+    "energy_kj": 207.0,
+    "fat": 0.5,
+    "sat_fat": 0.1,
+    "carbs": 11.8,
+    "sugars": 11.4,
+    "fibre": 1.608,
+    "salt": 0.01,
+    "sodium": 0.004,
+    "protein": 0.6,
+    "fvl_pct": null,
+    "has_sweetener": false
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "E",
+    "score": 13,
+    "missing": [
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 13,
+    "estimated": true,
+    "missing": "fvl_pct"
+   }
+  },
+  {
+   "code": "4388860445053",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 47.0,
+    "energy_kj": 201.0,
+    "fat": 0.5,
+    "sat_fat": 0.1,
+    "carbs": 11.0,
+    "sugars": 10.0,
+    "fibre": null,
+    "salt": 0.01,
+    "sodium": 0.004,
+    "protein": 0.5,
+    "fvl_pct": 75.0,
+    "has_sweetener": false
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 7,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 7,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "5201946900613",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 0.3,
+    "energy_kj": 0.0,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": 0.0,
+    "has_sweetener": false
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": 0,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": 0,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "5202178008269",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 54.0,
+    "energy_kj": 225.9,
+    "fat": 1.5,
+    "sat_fat": 0.3,
+    "carbs": 8.0,
+    "sugars": 4.9,
+    "fibre": 1.7,
+    "salt": 0.11,
+    "sodium": 0.044,
+    "protein": 1.2,
+    "fvl_pct": 0.0,
+    "has_sweetener": false
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 7,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 6,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "5391521841100",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 2.0,
+    "energy_kj": 8.0,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": 2.0,
+    "has_sweetener": true
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 4,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 4,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "5400141709797",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 59.0,
+    "energy_kj": 248.0,
+    "fat": 1.3,
+    "sat_fat": 0.8,
+    "carbs": 8.6,
+    "sugars": 8.5,
+    "fibre": 0.5,
+    "salt": 0.2,
+    "sodium": 0.08,
+    "protein": 3.0,
+    "fvl_pct": 0.0,
+    "has_sweetener": false
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 6,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 7,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "5414661000036",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 47.0,
+    "energy_kj": 198.45,
+    "fat": 1.55,
+    "sat_fat": 0.97,
+    "carbs": 4.8,
+    "sugars": 4.8,
+    "fibre": null,
+    "salt": 0.13,
+    "sodium": 0.052,
+    "protein": 3.5,
+    "fvl_pct": null,
+    "has_sweetener": false
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": -1,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": -1,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "5601151972533",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 3.0,
+    "energy_kj": 0.0,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": null,
+    "salt": 0.18,
+    "sodium": 0.072,
+    "protein": 0.0,
+    "fvl_pct": 0.1,
+    "has_sweetener": true
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 4,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 4,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "5901088006890",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 44.0,
+    "energy_kj": 189.0,
+    "fat": 0.5,
+    "sat_fat": 0.0,
+    "carbs": 11.0,
+    "sugars": 11.0,
+    "fibre": null,
+    "salt": 0.02,
+    "sodium": 0.008,
+    "protein": 0.5,
+    "fvl_pct": null,
+    "has_sweetener": false
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 12,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 12,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "5998200463297",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 56.0,
+    "energy_kj": 234.3,
+    "fat": 2.8,
+    "sat_fat": 1.9,
+    "carbs": 4.7,
+    "sugars": 4.7,
+    "fibre": null,
+    "salt": 0.13,
+    "sodium": 0.052,
+    "protein": 3.0,
+    "fvl_pct": 0.0,
+    "has_sweetener": false
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": 2,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": 2,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "6410405082657",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 47.0,
+    "energy_kj": 196.6,
+    "fat": 1.5,
+    "sat_fat": 1.0,
+    "carbs": 4.8,
+    "sugars": 4.8,
+    "fibre": null,
+    "salt": 0.097,
+    "sodium": 0.039,
+    "protein": 3.5,
+    "fvl_pct": 0.0,
+    "has_sweetener": false
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": -1,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": -1,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "7310070004505",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 3.0,
+    "energy_kj": 13.0,
+    "fat": 0.5,
+    "sat_fat": 0.1,
+    "carbs": 0.5,
+    "sugars": 0.5,
+    "fibre": null,
+    "salt": 0.01,
+    "sodium": 0.004,
+    "protein": 0.5,
+    "fvl_pct": 5.0,
+    "has_sweetener": true
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 4,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 4,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "7500462388539",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 0.0,
+    "energy_kj": 0.0,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 0.01,
+    "sodium": 0.0041,
+    "protein": 0.0,
+    "fvl_pct": 0.0,
+    "has_sweetener": true
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 4,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 4,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "7610097160254",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 43.0,
+    "energy_kj": 187.0,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 11.0,
+    "sugars": 11.0,
+    "fibre": 0.598,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": 50.0,
+    "has_sweetener": false
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 10,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 10,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "7613035281783",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 0.0,
+    "energy_kj": 0.0,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 0.008,
+    "sodium": 0.0024,
+    "protein": 0.0,
+    "fvl_pct": 0.0,
+    "has_sweetener": false
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": 0,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": 0,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "8002795001431",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 47.0,
+    "energy_kj": 199.0,
+    "fat": 1.6,
+    "sat_fat": 1.1,
+    "carbs": 5.0,
+    "sugars": 5.0,
+    "fibre": 0.0,
+    "salt": 0.1,
+    "sodium": 0.04,
+    "protein": 3.2,
+    "fvl_pct": 0.0,
+    "has_sweetener": false
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": 0,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": 0,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "8003170080942",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 48.0,
+    "energy_kj": 200.0,
+    "fat": 1.6,
+    "sat_fat": 1.2,
+    "carbs": 5.1,
+    "sugars": 5.1,
+    "fibre": 0.0,
+    "salt": 0.1,
+    "sodium": 0.04,
+    "protein": 3.2,
+    "fvl_pct": 0.0,
+    "has_sweetener": false
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": 1,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": 1,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "8012666051335",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 58.0,
+    "energy_kj": 245.0,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 14.0,
+    "sugars": 13.0,
+    "fibre": 0.5,
+    "salt": 0.01,
+    "sodium": 0.004,
+    "protein": 0.5,
+    "fvl_pct": 100.0,
+    "has_sweetener": false
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 9,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 9,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "8412318008593",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 36.0,
+    "energy_kj": 153.0,
+    "fat": 0.1,
+    "sat_fat": 0.0,
+    "carbs": 8.5,
+    "sugars": 7.0,
+    "fibre": null,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.2,
+    "fvl_pct": 50.0,
+    "has_sweetener": true
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 10,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 10,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "8421691853447",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 73.0,
+    "energy_kj": 308.0,
+    "fat": 3.0,
+    "sat_fat": 2.1,
+    "carbs": 8.4,
+    "sugars": 8.0,
+    "fibre": 0.0,
+    "salt": 16.0,
+    "sodium": 6.4,
+    "protein": 3.2,
+    "fvl_pct": 0.0,
+    "has_sweetener": false
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 28,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 28,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "8437000140108",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 46.0,
+    "energy_kj": 191.5,
+    "fat": 1.5,
+    "sat_fat": 1.3,
+    "carbs": 5.0,
+    "sugars": 4.2,
+    "fibre": null,
+    "salt": 0.1,
+    "sodium": 0.04,
+    "protein": 3.0,
+    "fvl_pct": null,
+    "has_sweetener": false
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": 1,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": 1,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "8480017249746",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 46.0,
+    "energy_kj": 194.0,
+    "fat": 1.6,
+    "sat_fat": 1.1,
+    "carbs": 4.8,
+    "sugars": 4.8,
+    "fibre": 0.0,
+    "salt": 0.13,
+    "sodium": 0.052,
+    "protein": 3.1,
+    "fvl_pct": 0.0,
+    "has_sweetener": false
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": 0,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": 0,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "8711200454471",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 395.0,
+    "energy_kj": 1653.0,
+    "fat": 0.5,
+    "sat_fat": 0.1,
+    "carbs": 93.0,
+    "sugars": 91.0,
+    "fibre": null,
+    "salt": 0.57,
+    "sodium": 0.228,
+    "protein": 0.5,
+    "fvl_pct": 0.0,
+    "has_sweetener": false
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 22,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 22,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "8888026436025",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 47.0,
+    "energy_kj": 71.0,
+    "fat": 1.0,
+    "sat_fat": 1.0,
+    "carbs": 1.0,
+    "sugars": 1.0,
+    "fibre": null,
+    "salt": 11.0,
+    "sodium": 4.4,
+    "protein": 1.0,
+    "fvl_pct": 1.2,
+    "has_sweetener": false
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 22,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 22,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "9335390000011",
+   "category": "beverage",
+   "nutrients": {
+    "energy_kcal": 65.77,
+    "energy_kj": 271.68,
+    "fat": 3.52,
+    "sat_fat": 2.4,
+    "carbs": 5.0,
+    "sugars": 4.72,
+    "fibre": 0.0,
+    "salt": 0.083,
+    "sodium": 0.0332,
+    "protein": 3.32,
+    "fvl_pct": 0.0,
+    "has_sweetener": false
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 4,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 4,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "0023278410500",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 143.0,
+    "energy_kj": 598.3,
+    "fat": 10.71,
+    "sat_fat": 7.14,
+    "carbs": 3.57,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 0.357,
+    "sodium": 0.143,
+    "protein": 17.86,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": 2,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": 2,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "0041220129256",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 233.33,
+    "energy_kj": 1090.0,
+    "fat": 23.333,
+    "sat_fat": 11.667,
+    "carbs": 3.333,
+    "sugars": 3.333,
+    "fibre": 0.0,
+    "salt": 1.917,
+    "sodium": 0.7667,
+    "protein": 10.0,
+    "fvl_pct": 3.4
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 18,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 18,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "0041303008119",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 393.0,
+    "energy_kj": 1644.3,
+    "fat": 32.14,
+    "sat_fat": 17.86,
+    "carbs": 3.57,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 1.607,
+    "sodium": 0.643,
+    "protein": 25.0,
+    "fvl_pct": 5.8
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 15,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 15,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "0046100302149",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 381.0,
+    "energy_kj": 1594.1,
+    "fat": 28.57,
+    "sat_fat": 16.67,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 1.668,
+    "sodium": 0.667,
+    "protein": 23.81,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 15,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 15,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "0070038656678",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 421.05,
+    "energy_kj": 1761.7,
+    "fat": 31.579,
+    "sat_fat": 18.421,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 1.579,
+    "sodium": 0.6316,
+    "protein": 26.316,
+    "fvl_pct": null
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 15,
+    "missing": [
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 15,
+    "estimated": true,
+    "missing": "fvl_pct"
+   }
+  },
+  {
+   "code": "0072830005593",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 286.0,
+    "energy_kj": 1196.6,
+    "fat": 21.43,
+    "sat_fat": 14.29,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 1.16,
+    "sodium": 0.464,
+    "protein": 25.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 11,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 11,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "0073080719230",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 145.0,
+    "energy_kj": 606.7,
+    "fat": 9.68,
+    "sat_fat": 6.45,
+    "carbs": 3.23,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 0.203,
+    "sodium": 0.081,
+    "protein": 9.68,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 4,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 4,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "0075925306759",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 357.14,
+    "energy_kj": 1482.14,
+    "fat": 28.571,
+    "sat_fat": 17.857,
+    "carbs": 3.571,
+    "sugars": 3.571,
+    "fibre": 0.0,
+    "salt": 1.518,
+    "sodium": 0.6071,
+    "protein": 21.429,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 15,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 15,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "0099336003861",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 321.0,
+    "energy_kj": 1343.1,
+    "fat": 32.14,
+    "sat_fat": 21.43,
+    "carbs": 7.14,
+    "sugars": 7.14,
+    "fibre": 0.0,
+    "salt": 0.848,
+    "sodium": 0.339,
+    "protein": 7.14,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 18,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 18,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "0099482415419",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 400.0,
+    "energy_kj": 1673.6,
+    "fat": 30.0,
+    "sat_fat": 20.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 1.75,
+    "sodium": 0.7,
+    "protein": 20.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 15,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 15,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "0205386055754",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 418.3,
+    "energy_kj": 1754.0,
+    "fat": 35.0,
+    "sat_fat": 23.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 0.9,
+    "sodium": 0.36,
+    "protein": 27.0,
+    "fvl_pct": null
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 12,
+    "missing": [
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 12,
+    "estimated": true,
+    "missing": "fvl_pct"
+   }
+  },
+  {
+   "code": "0236496012658",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 393.0,
+    "energy_kj": 1640.0,
+    "fat": 32.1,
+    "sat_fat": 21.4,
+    "carbs": 0.0,
+    "sugars": null,
+    "fibre": null,
+    "salt": 1.88,
+    "sodium": 0.75,
+    "protein": 25.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 16,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 16,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "0253289028078",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 333.0,
+    "energy_kj": 1370.0,
+    "fat": 26.0,
+    "sat_fat": 20.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": null,
+    "salt": 1.3,
+    "sodium": 0.52,
+    "protein": 24.0,
+    "fvl_pct": null
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 13,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 13,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "0254958020867",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 411.0,
+    "energy_kj": 1706.15,
+    "fat": 33.5,
+    "sat_fat": 20.51,
+    "carbs": 1.34,
+    "sugars": 0.2,
+    "fibre": null,
+    "salt": 0.68,
+    "sodium": 0.272,
+    "protein": 26.11,
+    "fvl_pct": null
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 11,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 11,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "0688267009891",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 286.0,
+    "energy_kj": 1196.6,
+    "fat": 21.43,
+    "sat_fat": 14.29,
+    "carbs": 10.71,
+    "sugars": 3.57,
+    "fibre": 0.0,
+    "salt": 0.715,
+    "sodium": 0.286,
+    "protein": 17.86,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 10,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 10,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "20016470",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 91.0,
+    "energy_kj": 380.9,
+    "fat": 4.0,
+    "sat_fat": 2.6,
+    "carbs": 1.0,
+    "sugars": 1.0,
+    "fibre": null,
+    "salt": 0.7,
+    "sodium": 0.28,
+    "protein": 12.7,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": 1,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": 1,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "20530969",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 258.0,
+    "energy_kj": 1071.1,
+    "fat": 21.0,
+    "sat_fat": 15.0,
+    "carbs": 2.3,
+    "sugars": 1.8,
+    "fibre": null,
+    "salt": 0.8,
+    "sodium": 0.32,
+    "protein": 15.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 10,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 11,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "2219990004099",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 402.0,
+    "energy_kj": 1654.0,
+    "fat": 30.0,
+    "sat_fat": 20.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": null,
+    "salt": 1.6,
+    "sodium": 0.64,
+    "protein": 32.0,
+    "fvl_pct": null
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 14,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 15,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "23069619",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 247.0,
+    "energy_kj": 1026.0,
+    "fat": 19.0,
+    "sat_fat": 12.9,
+    "carbs": 1.0,
+    "sugars": 1.0,
+    "fibre": null,
+    "salt": 0.5,
+    "sodium": 0.2,
+    "protein": 18.0,
+    "fvl_pct": null
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 8,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 8,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "2350273003290",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 363.0,
+    "energy_kj": 1512.5,
+    "fat": 31.0,
+    "sat_fat": 27.0,
+    "carbs": 0.5,
+    "sugars": 0.5,
+    "fibre": null,
+    "salt": 1.4,
+    "sodium": 0.56,
+    "protein": 21.0,
+    "fvl_pct": null
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 13,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 13,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "2441847021847",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 306.0,
+    "energy_kj": 1276.9,
+    "fat": 25.0,
+    "sat_fat": 18.0,
+    "carbs": 1.7,
+    "sugars": 0.0,
+    "fibre": null,
+    "salt": 1.7,
+    "sodium": 0.68,
+    "protein": 19.0,
+    "fvl_pct": null
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 14,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 14,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "2488676029125",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 340.0,
+    "energy_kj": 1427.0,
+    "fat": 28.0,
+    "sat_fat": 20.0,
+    "carbs": 1.0,
+    "sugars": 0.5,
+    "fibre": 0.0,
+    "salt": 1.2,
+    "sodium": 0.48,
+    "protein": 22.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 12,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 13,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "2860060019811",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 427.0,
+    "energy_kj": 1779.5,
+    "fat": 35.0,
+    "sat_fat": 24.0,
+    "carbs": 0.5,
+    "sugars": 0.5,
+    "fibre": null,
+    "salt": 0.92,
+    "sodium": 0.368,
+    "protein": 28.0,
+    "fvl_pct": null
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 12,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 12,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "2980236003809",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 355.0,
+    "energy_kj": 1455.5,
+    "fat": 29.0,
+    "sat_fat": 20.6,
+    "carbs": 1.0,
+    "sugars": 0.1,
+    "fibre": null,
+    "salt": 1.4,
+    "sodium": 0.56,
+    "protein": 21.5,
+    "fvl_pct": null
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 13,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 13,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "3060991505448",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 429.0,
+    "energy_kj": 1780.0,
+    "fat": 35.0,
+    "sat_fat": 22.0,
+    "carbs": 1.5,
+    "sugars": 0.5,
+    "fibre": 0.0,
+    "salt": 1.0,
+    "sodium": 0.4,
+    "protein": 27.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 12,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 12,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3073780656511",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 295.0,
+    "energy_kj": 1350.0,
+    "fat": 25.0,
+    "sat_fat": 15.5,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 1.7,
+    "sodium": 0.68,
+    "protein": 25.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 15,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 15,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3176582028859",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 328.0,
+    "energy_kj": 1361.5,
+    "fat": 26.0,
+    "sat_fat": 18.0,
+    "carbs": 0.5,
+    "sugars": 0.1,
+    "fibre": 0.0,
+    "salt": 1.7,
+    "sodium": 0.68,
+    "protein": 23.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 15,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 15,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3254550032586",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 249.0,
+    "energy_kj": 995.9,
+    "fat": 19.0,
+    "sat_fat": 12.0,
+    "carbs": 3.9,
+    "sugars": 0.9,
+    "fibre": 0.7,
+    "salt": 2.35,
+    "sodium": 0.94,
+    "protein": 13.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 18,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 18,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3257983140651",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 396.0,
+    "energy_kj": 1643.0,
+    "fat": 32.0,
+    "sat_fat": 21.0,
+    "carbs": 0.5,
+    "sugars": 0.5,
+    "fibre": 0.0,
+    "salt": 0.8,
+    "sodium": 0.32,
+    "protein": 27.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 10,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 11,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3270160891719",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 223.0,
+    "energy_kj": 934.0,
+    "fat": 9.5,
+    "sat_fat": 6.2,
+    "carbs": 22.0,
+    "sugars": 2.0,
+    "fibre": 2.4,
+    "salt": 1.5,
+    "sodium": 0.6,
+    "protein": 11.0,
+    "fvl_pct": 1.4
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 11,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 11,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3341504004642",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 361.0,
+    "energy_kj": 1501.5,
+    "fat": 33.0,
+    "sat_fat": 23.0,
+    "carbs": 0.5,
+    "sugars": 0.5,
+    "fibre": 0.0,
+    "salt": 2.2,
+    "sodium": 0.88,
+    "protein": 16.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 18,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 19,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3492842669007",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 377.0,
+    "energy_kj": 1561.0,
+    "fat": 33.0,
+    "sat_fat": 24.0,
+    "carbs": 1.0,
+    "sugars": 0.5,
+    "fibre": 0.0,
+    "salt": 2.5,
+    "sodium": 1.0,
+    "protein": 19.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 19,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 19,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3560070469635",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 238.0,
+    "energy_kj": 989.0,
+    "fat": 17.0,
+    "sat_fat": 12.0,
+    "carbs": 3.5,
+    "sugars": 1.0,
+    "fibre": 0.5,
+    "salt": 1.0,
+    "sodium": 0.4,
+    "protein": 14.0,
+    "fvl_pct": 7.4
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 11,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 11,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3596710442379",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 265.0,
+    "energy_kj": 1100.0,
+    "fat": 21.0,
+    "sat_fat": 15.0,
+    "carbs": 0.5,
+    "sugars": 0.5,
+    "fibre": 0.0,
+    "salt": 1.3,
+    "sodium": 0.52,
+    "protein": 19.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 12,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 12,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3596710451425",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 363.0,
+    "energy_kj": 1507.0,
+    "fat": 29.0,
+    "sat_fat": 20.0,
+    "carbs": 0.5,
+    "sugars": 0.5,
+    "fibre": 0.0,
+    "salt": 0.8,
+    "sodium": 0.32,
+    "protein": 25.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 10,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 11,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3770007325334",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 247.0,
+    "energy_kj": 1023.5,
+    "fat": 21.0,
+    "sat_fat": 14.0,
+    "carbs": 0.5,
+    "sugars": 0.5,
+    "fibre": null,
+    "salt": 0.6,
+    "sodium": 0.24,
+    "protein": 14.0,
+    "fvl_pct": null
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 10,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 11,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "3770012162719",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 301.0,
+    "energy_kj": 1267.8,
+    "fat": 8.1,
+    "sat_fat": 6.3,
+    "carbs": 47.0,
+    "sugars": 2.8,
+    "fibre": 1.8,
+    "salt": 26.1,
+    "sodium": 10.44,
+    "protein": 9.1,
+    "fvl_pct": 5.0
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 26,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 26,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3859892805012",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 298.0,
+    "energy_kj": 1234.0,
+    "fat": 24.1,
+    "sat_fat": 18.4,
+    "carbs": 3.0,
+    "sugars": 0.72,
+    "fibre": null,
+    "salt": 2.25,
+    "sodium": 0.9,
+    "protein": 17.12,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 17,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 17,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "4035626114349",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 421.0,
+    "energy_kj": 1757.0,
+    "fat": 36.0,
+    "sat_fat": 24.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": null,
+    "salt": 1.475,
+    "sodium": 0.59,
+    "protein": 25.0,
+    "fvl_pct": null
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 15,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 15,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "4056489117513",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 343.0,
+    "energy_kj": 1419.0,
+    "fat": 31.0,
+    "sat_fat": 22.0,
+    "carbs": 0.5,
+    "sugars": 0.5,
+    "fibre": 0.0,
+    "salt": 1.3,
+    "sodium": 0.52,
+    "protein": 16.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 14,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 14,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "4056489529361",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 67.0,
+    "energy_kj": 282.0,
+    "fat": 2.1,
+    "sat_fat": 1.3,
+    "carbs": 1.0,
+    "sugars": 1.0,
+    "fibre": 0.0,
+    "salt": 0.7,
+    "sodium": 0.28,
+    "protein": 11.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": 0,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": 0,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "4061458162296",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 266.0,
+    "energy_kj": 1110.5,
+    "fat": 16.0,
+    "sat_fat": 10.7,
+    "carbs": 2.0,
+    "sugars": 0.5,
+    "fibre": 0.0,
+    "salt": 1.57,
+    "sodium": 0.64,
+    "protein": 28.5,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 13,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 13,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "4065019064081",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 398.0,
+    "energy_kj": 1652.0,
+    "fat": 32.0,
+    "sat_fat": 20.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 2.0,
+    "sodium": 0.8,
+    "protein": 27.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 16,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 16,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "4260342994092",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 169.6,
+    "energy_kj": 880.6,
+    "fat": 17.0,
+    "sat_fat": 12.0,
+    "carbs": 0.8,
+    "sugars": 0.8,
+    "fibre": null,
+    "salt": 8.33,
+    "sodium": 3.332,
+    "protein": 14.0,
+    "fvl_pct": null
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 27,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 27,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "4311501118955",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 223.0,
+    "energy_kj": 923.6,
+    "fat": 20.0,
+    "sat_fat": 14.0,
+    "carbs": 0.8,
+    "sugars": 0.8,
+    "fibre": null,
+    "salt": 0.6,
+    "sodium": 0.24,
+    "protein": 10.0,
+    "fvl_pct": null
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 10,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 11,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "4311501754047",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 315.0,
+    "energy_kj": 1311.7,
+    "fat": 23.0,
+    "sat_fat": 15.0,
+    "carbs": 0.1,
+    "sugars": 0.1,
+    "fibre": null,
+    "salt": 1.7,
+    "sodium": 0.68,
+    "protein": 27.0,
+    "fvl_pct": null
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 14,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 14,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "5028440227608",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 411.0,
+    "energy_kj": 1701.5,
+    "fat": 34.5,
+    "sat_fat": 21.6,
+    "carbs": 0.1,
+    "sugars": 0.1,
+    "fibre": null,
+    "salt": 1.7,
+    "sodium": 0.68,
+    "protein": 24.9,
+    "fvl_pct": null
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 16,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 16,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "5400141412628",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 394.0,
+    "energy_kj": 1646.0,
+    "fat": 33.0,
+    "sat_fat": 23.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": null,
+    "salt": 1.9,
+    "sodium": 0.76,
+    "protein": 25.0,
+    "fvl_pct": null
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 16,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 16,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "5600655714700",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 229.0,
+    "energy_kj": 954.1,
+    "fat": 17.5,
+    "sat_fat": 11.63,
+    "carbs": 3.0,
+    "sugars": 2.7,
+    "fibre": 0.5,
+    "salt": 0.385,
+    "sodium": 0.154,
+    "protein": 14.8,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 7,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 7,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "5900857011998",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 343.0,
+    "energy_kj": 1435.0,
+    "fat": 26.0,
+    "sat_fat": 18.0,
+    "carbs": 1.3,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 0.983,
+    "sodium": 0.393,
+    "protein": 26.0,
+    "fvl_pct": null
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 11,
+    "missing": [
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 11,
+    "estimated": true,
+    "missing": "fvl_pct"
+   }
+  },
+  {
+   "code": "5902431271439",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 394.0,
+    "energy_kj": 1643.0,
+    "fat": 32.0,
+    "sat_fat": 20.0,
+    "carbs": 1.0,
+    "sugars": 0.0,
+    "fibre": null,
+    "salt": 1.9,
+    "sodium": 0.747,
+    "protein": 26.0,
+    "fvl_pct": null
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 16,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 16,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "7038010062322",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 321.0,
+    "energy_kj": 1343.1,
+    "fat": 23.0,
+    "sat_fat": 15.0,
+    "carbs": 0.8,
+    "sugars": 0.8,
+    "fibre": null,
+    "salt": 1.18,
+    "sodium": 0.472,
+    "protein": 28.0,
+    "fvl_pct": null
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 12,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 12,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "72352311",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 369.0,
+    "energy_kj": 1544.5,
+    "fat": 29.0,
+    "sat_fat": 21.0,
+    "carbs": 0.5,
+    "sugars": 0.5,
+    "fibre": 0.5,
+    "salt": 0.8,
+    "sodium": 0.32,
+    "protein": 27.0,
+    "fvl_pct": null
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 10,
+    "missing": [
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 11,
+    "estimated": true,
+    "missing": "fvl_pct"
+   }
+  },
+  {
+   "code": "8001230057712",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 402.0,
+    "energy_kj": 1654.0,
+    "fat": 30.0,
+    "sat_fat": 20.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": null,
+    "salt": 1.6,
+    "sodium": 0.64,
+    "protein": 32.0,
+    "fvl_pct": null
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 14,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 15,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "8002004211927",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 418.0,
+    "energy_kj": 1739.0,
+    "fat": 30.0,
+    "sat_fat": 21.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": null,
+    "salt": 1.8,
+    "sodium": 0.72,
+    "protein": 37.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 16,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 16,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "8004840500272",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 204.0,
+    "energy_kj": 852.0,
+    "fat": 12.0,
+    "sat_fat": 8.5,
+    "carbs": 6.5,
+    "sugars": 5.5,
+    "fibre": null,
+    "salt": 2.457,
+    "sodium": 0.983,
+    "protein": 17.5,
+    "fvl_pct": null
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 16,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 16,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "8051577500006",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 256.0,
+    "energy_kj": 1062.0,
+    "fat": 22.0,
+    "sat_fat": 11.0,
+    "carbs": 0.59,
+    "sugars": 0.43,
+    "fibre": null,
+    "salt": 0.8,
+    "sodium": 0.32,
+    "protein": 14.4,
+    "fvl_pct": null
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 10,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 11,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "8436535241762",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 342.0,
+    "energy_kj": 1418.5,
+    "fat": 28.0,
+    "sat_fat": 17.6,
+    "carbs": 2.5,
+    "sugars": 2.5,
+    "fibre": null,
+    "salt": 1.5,
+    "sodium": 0.6,
+    "protein": 20.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "D",
+    "score": 14,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 14,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "8594008278759",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 223.0,
+    "energy_kj": 923.0,
+    "fat": 21.0,
+    "sat_fat": 12.0,
+    "carbs": 3.3,
+    "sugars": 2.0,
+    "fibre": null,
+    "salt": 0.81,
+    "sodium": 0.324,
+    "protein": 5.3,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 14,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 14,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "9021700676501",
+   "category": "cheese",
+   "nutrients": {
+    "energy_kcal": 370.4,
+    "energy_kj": 1535.0,
+    "fat": 30.0,
+    "sat_fat": 20.0,
+    "carbs": 0.1,
+    "sugars": 0.1,
+    "fibre": 0.0,
+    "salt": 2.4,
+    "sodium": 0.96,
+    "protein": 25.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 18,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 19,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "0011150271479",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 800.0,
+    "energy_kj": 3347.2,
+    "fat": 93.33,
+    "sat_fat": 13.33,
+    "carbs": 0.0,
+    "sugars": null,
+    "fibre": null,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": 100.0
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": 0,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": 0,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "0041303025307",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 333.33,
+    "energy_kj": 1394.7,
+    "fat": 33.33,
+    "sat_fat": 23.33,
+    "carbs": 6.67,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 0.085,
+    "sodium": 0.0339,
+    "protein": 0.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 17,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 17,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "0051933258730",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 800.0,
+    "energy_kj": 3347.2,
+    "fat": 93.333,
+    "sat_fat": 13.333,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": null,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": 100.0
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": 0,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": 0,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "0070038599692",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 666.67,
+    "energy_kj": 2789.3,
+    "fat": 66.667,
+    "sat_fat": 6.667,
+    "carbs": 13.333,
+    "sugars": 3.333,
+    "fibre": 6.667,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 16.667,
+    "fvl_pct": null
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": -7,
+    "missing": [
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": -7,
+    "estimated": true,
+    "missing": "fvl_pct"
+   }
+  },
+  {
+   "code": "0072600006720",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 512.82,
+    "energy_kj": 2145.6,
+    "fat": 46.154,
+    "sat_fat": 6.41,
+    "carbs": 15.385,
+    "sugars": 6.41,
+    "fibre": 10.256,
+    "salt": 1.154,
+    "sodium": 0.4615,
+    "protein": 33.333,
+    "fvl_pct": null
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 3,
+    "missing": [
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 3,
+    "estimated": true,
+    "missing": "fvl_pct"
+   }
+  },
+  {
+   "code": "0073416020337",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 403.23,
+    "energy_kj": 1741.94,
+    "fat": 9.677,
+    "sat_fat": 1.613,
+    "carbs": 69.355,
+    "sugars": 3.226,
+    "fibre": 1.613,
+    "salt": 2.218,
+    "sodium": 0.8387,
+    "protein": 11.29,
+    "fvl_pct": 2.1
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 13,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 13,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "0099482450533",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 356.0,
+    "energy_kj": 1489.5,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 80.0,
+    "sugars": 0.0,
+    "fibre": 2.2,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 6.67,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": -2,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": -2,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "0317220709751",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 613.0,
+    "energy_kj": 2530.0,
+    "fat": 52.5,
+    "sat_fat": 3.95,
+    "carbs": 8.76,
+    "sugars": 4.63,
+    "fibre": 9.9,
+    "salt": 0.048,
+    "sodium": 0.019,
+    "protein": 21.4,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "A",
+    "score": -10,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": -10,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "0628915751833",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 600.0,
+    "energy_kj": 2641.0,
+    "fat": 53.0,
+    "sat_fat": 10.0,
+    "carbs": 20.0,
+    "sugars": 6.0,
+    "fibre": null,
+    "salt": 1.6,
+    "sodium": 0.64,
+    "protein": 20.0,
+    "fvl_pct": null
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 13,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 14,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "0717544202592",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 200.0,
+    "energy_kj": 836.8,
+    "fat": 16.67,
+    "sat_fat": 10.0,
+    "carbs": 6.67,
+    "sugars": 3.33,
+    "fibre": 0.0,
+    "salt": 0.417,
+    "sodium": 0.167,
+    "protein": 3.33,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 14,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 14,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "26008226",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 828.0,
+    "energy_kj": 3404.0,
+    "fat": 92.0,
+    "sat_fat": 14.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": 100.0
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": 0,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": 0,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "27044230",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 273.0,
+    "energy_kj": 1115.3,
+    "fat": 27.8,
+    "sat_fat": 19.2,
+    "carbs": 2.9,
+    "sugars": 2.8,
+    "fibre": null,
+    "salt": 0.8,
+    "sodium": 0.32,
+    "protein": 2.2,
+    "fvl_pct": 39.1
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 18,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 19,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "3083680022712",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 60.0,
+    "energy_kj": 252.0,
+    "fat": 0.6,
+    "sat_fat": 0.1,
+    "carbs": 7.4,
+    "sugars": 0.5,
+    "fibre": 4.7,
+    "salt": 0.34,
+    "sodium": 0.136,
+    "protein": 3.9,
+    "fvl_pct": 56.0
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": -1,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": -1,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3222476689252",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 122.0,
+    "energy_kj": 512.0,
+    "fat": 2.7,
+    "sat_fat": 0.7,
+    "carbs": 14.0,
+    "sugars": 0.0,
+    "fibre": 6.2,
+    "salt": 0.82,
+    "sodium": 0.328,
+    "protein": 7.3,
+    "fvl_pct": 85.4
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": -1,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": -1,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3241960501276",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 688.0,
+    "energy_kj": 2839.7,
+    "fat": 63.8,
+    "sat_fat": 11.8,
+    "carbs": 10.8,
+    "sugars": 3.0,
+    "fibre": 5.7,
+    "salt": 0.01,
+    "sodium": 0.004,
+    "protein": 14.7,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": -4,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": -4,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3250391045600",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 508.6,
+    "energy_kj": 2120.0,
+    "fat": 30.0,
+    "sat_fat": 3.1,
+    "carbs": 40.0,
+    "sugars": 35.0,
+    "fibre": 7.3,
+    "salt": 0.17,
+    "sodium": 0.07,
+    "protein": 16.0,
+    "fvl_pct": 45.0
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 6,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 6,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3266191067186",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 195.0,
+    "energy_kj": 813.5,
+    "fat": 8.9,
+    "sat_fat": 1.2,
+    "carbs": 14.0,
+    "sugars": 0.4,
+    "fibre": 7.4,
+    "salt": 0.5,
+    "sodium": 0.2,
+    "protein": 11.0,
+    "fvl_pct": null
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": -5,
+    "missing": [
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": -6,
+    "estimated": true,
+    "missing": "fvl_pct"
+   }
+  },
+  {
+   "code": "3336971212010",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 630.0,
+    "energy_kj": 2600.0,
+    "fat": 53.0,
+    "sat_fat": 10.0,
+    "carbs": 16.0,
+    "sugars": 6.0,
+    "fibre": 4.0,
+    "salt": 1.2,
+    "sodium": 0.48,
+    "protein": 20.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 10,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 11,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3449710252052",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 613.0,
+    "energy_kj": 2624.43,
+    "fat": 52.52,
+    "sat_fat": 3.953,
+    "carbs": 18.67,
+    "sugars": 4.0,
+    "fibre": null,
+    "salt": 0.019,
+    "sodium": 0.0076,
+    "protein": 21.4,
+    "fvl_pct": null
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": -5,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": -5,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "3456300011623",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 900.0,
+    "energy_kj": 3700.0,
+    "fat": 100.0,
+    "sat_fat": 86.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 20,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 20,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3545360000798",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 613.0,
+    "energy_kj": 2612.4,
+    "fat": 48.0,
+    "sat_fat": 7.0,
+    "carbs": 19.0,
+    "sugars": 7.5,
+    "fibre": 6.8,
+    "salt": 0.4,
+    "sodium": 0.16,
+    "protein": 27.0,
+    "fvl_pct": null
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": -5,
+    "missing": [
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 3,
+    "estimated": true,
+    "missing": "fvl_pct"
+   }
+  },
+  {
+   "code": "3560071016982",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 356.0,
+    "energy_kj": 1510.0,
+    "fat": 1.9,
+    "sat_fat": 0.3,
+    "carbs": 70.0,
+    "sugars": 2.1,
+    "fibre": 3.5,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 13.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": -5,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": -5,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3564700397114",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 611.2,
+    "energy_kj": 2531.0,
+    "fat": 50.0,
+    "sat_fat": 6.5,
+    "carbs": 11.0,
+    "sugars": 9.0,
+    "fibre": 8.6,
+    "salt": 0.8,
+    "sodium": 0.32,
+    "protein": 25.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 3,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 4,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3701215622151",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 322.0,
+    "energy_kj": 1459.5,
+    "fat": 4.9,
+    "sat_fat": 0.6,
+    "carbs": 49.2,
+    "sugars": 1.6,
+    "fibre": 12.3,
+    "salt": 0.08,
+    "sodium": 0.032,
+    "protein": 20.2,
+    "fvl_pct": 100.0
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": -16,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": -16,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3760135236855",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 634.0,
+    "energy_kj": 2513.5,
+    "fat": 53.0,
+    "sat_fat": 4.0,
+    "carbs": 1.5,
+    "sugars": 1.1,
+    "fibre": null,
+    "salt": 0.01,
+    "sodium": 0.004,
+    "protein": 31.0,
+    "fvl_pct": null
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": -6,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": -6,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "3770005830045",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 510.0,
+    "energy_kj": 2450.0,
+    "fat": 32.0,
+    "sat_fat": 3.0,
+    "carbs": 38.0,
+    "sugars": 0.0,
+    "fibre": 35.0,
+    "salt": 0.1,
+    "sodium": 0.04,
+    "protein": 20.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": -12,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": -12,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "4004980896703",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 597.0,
+    "energy_kj": 2475.0,
+    "fat": 46.0,
+    "sat_fat": 7.8,
+    "carbs": 16.0,
+    "sugars": 5.9,
+    "fibre": 9.5,
+    "salt": 0.4,
+    "sodium": 0.16,
+    "protein": 25.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": -6,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": 2,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "4038934727805",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 643.0,
+    "energy_kj": 2656.0,
+    "fat": 57.0,
+    "sat_fat": 6.4,
+    "carbs": 5.8,
+    "sugars": 2.8,
+    "fibre": 7.8,
+    "salt": 0.02,
+    "sodium": 0.008,
+    "protein": 24.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": -10,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": -10,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "4056489802372",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 824.0,
+    "energy_kj": 3389.2,
+    "fat": 91.6,
+    "sat_fat": 13.7,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": 100.0
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": 0,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": 0,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "4068261059119",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 702.0,
+    "energy_kj": 2886.0,
+    "fat": 78.0,
+    "sat_fat": 24.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 0.885,
+    "sodium": 0.354,
+    "protein": 0.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 15,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 15,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "4099200012209",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 88.0,
+    "energy_kj": 373.0,
+    "fat": 0.5,
+    "sat_fat": 0.1,
+    "carbs": 12.0,
+    "sugars": 1.0,
+    "fibre": 5.895,
+    "salt": 0.75,
+    "sodium": 0.3,
+    "protein": 6.8,
+    "fvl_pct": 74.6
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": -2,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": -2,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "4260694944363",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 634.0,
+    "energy_kj": 2626.9,
+    "fat": 52.0,
+    "sat_fat": 9.2,
+    "carbs": 9.1,
+    "sugars": 3.8,
+    "fibre": 6.9,
+    "salt": 0.798,
+    "sodium": 0.319,
+    "protein": 29.0,
+    "fvl_pct": null
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 4,
+    "missing": [
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 4,
+    "estimated": true,
+    "missing": "fvl_pct"
+   }
+  },
+  {
+   "code": "4311501434482",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 126.0,
+    "energy_kj": 528.0,
+    "fat": 2.6,
+    "sat_fat": 0.4,
+    "carbs": 15.2,
+    "sugars": 0.5,
+    "fibre": 6.2,
+    "salt": 0.3,
+    "sodium": 0.12,
+    "protein": 7.3,
+    "fvl_pct": null
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "B",
+    "score": -4,
+    "missing": [
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": -4,
+    "estimated": true,
+    "missing": "fvl_pct"
+   }
+  },
+  {
+   "code": "4337182052746",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 827.0,
+    "energy_kj": 3404.0,
+    "fat": 92.0,
+    "sat_fat": 9.2,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": null,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": null
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 3,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 3,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "4337182080640",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 98.3,
+    "energy_kj": 461.0,
+    "fat": 0.7,
+    "sat_fat": 0.1,
+    "carbs": 16.0,
+    "sugars": 0.3,
+    "fibre": null,
+    "salt": 0.75,
+    "sodium": 0.3,
+    "protein": 7.0,
+    "fvl_pct": 87.9
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": -3,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": -3,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "4337256177450",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 837.0,
+    "energy_kj": 3441.0,
+    "fat": 93.0,
+    "sat_fat": 9.2,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": 2,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": 2,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "4337256653169",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 557.0,
+    "energy_kj": 2220.0,
+    "fat": 43.0,
+    "sat_fat": 8.2,
+    "carbs": 21.0,
+    "sugars": 6.9,
+    "fibre": 5.441,
+    "salt": 1.6,
+    "sodium": 0.64,
+    "protein": 16.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 10,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 11,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "5000237136928",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 596.67,
+    "energy_kj": 2502.0,
+    "fat": 46.667,
+    "sat_fat": 7.333,
+    "carbs": 15.0,
+    "sugars": 14.0,
+    "fibre": 7.667,
+    "salt": 0.75,
+    "sodium": 0.3,
+    "protein": 27.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 4,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 4,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "5011022002311",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 580.0,
+    "energy_kj": 2493.0,
+    "fat": 48.0,
+    "sat_fat": 10.0,
+    "carbs": 17.0,
+    "sugars": 11.0,
+    "fibre": 11.0,
+    "salt": 0.9,
+    "sodium": 0.36,
+    "protein": 20.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 7,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 7,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "5018605003802",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 512.0,
+    "energy_kj": 1885.5,
+    "fat": 42.0,
+    "sat_fat": 3.7,
+    "carbs": 1.5,
+    "sugars": 1.5,
+    "fibre": null,
+    "salt": 0.1,
+    "sodium": 0.04,
+    "protein": 18.0,
+    "fvl_pct": null
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": -6,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": -6,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "5020580600723",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 351.0,
+    "energy_kj": 1582.5,
+    "fat": 0.5,
+    "sat_fat": 0.1,
+    "carbs": 84.0,
+    "sugars": 0.1,
+    "fibre": null,
+    "salt": 0.1,
+    "sodium": 0.04,
+    "protein": 8.0,
+    "fvl_pct": null
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": -1,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": -1,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "5060238480727",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 486.0,
+    "energy_kj": 2020.0,
+    "fat": 30.0,
+    "sat_fat": 3.9,
+    "carbs": 22.0,
+    "sugars": 5.3,
+    "fibre": 12.0,
+    "salt": 0.12,
+    "sodium": 0.048,
+    "protein": 26.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": -9,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": -9,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "5060399740432",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 553.0,
+    "energy_kj": 2229.4,
+    "fat": 38.2,
+    "sat_fat": 6.3,
+    "carbs": 13.0,
+    "sugars": 8.4,
+    "fibre": null,
+    "salt": 0.2,
+    "sodium": 0.08,
+    "protein": 35.0,
+    "fvl_pct": null
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": -2,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": -1,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "5425006847070",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 250.0,
+    "energy_kj": 1232.9,
+    "fat": 5.8,
+    "sat_fat": 0.8,
+    "carbs": 48.2,
+    "sugars": 16.4,
+    "fibre": null,
+    "salt": 0.002,
+    "sodium": 0.0008,
+    "protein": 11.7,
+    "fvl_pct": null
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": 1,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": 1,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "5997347542049",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 497.0,
+    "energy_kj": 2074.0,
+    "fat": 31.0,
+    "sat_fat": 6.8,
+    "carbs": 39.0,
+    "sugars": 6.0,
+    "fibre": null,
+    "salt": 3.5,
+    "sodium": 1.4,
+    "protein": 14.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 22,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 22,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "7640109179288",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 587.1,
+    "energy_kj": 2457.0,
+    "fat": 48.7,
+    "sat_fat": 6.5,
+    "carbs": 9.9,
+    "sugars": 9.0,
+    "fibre": 6.882,
+    "salt": 0.4,
+    "sodium": 0.16,
+    "protein": 27.3,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": -5,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 3,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "8002470029156",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 821.0,
+    "energy_kj": 3367.0,
+    "fat": 91.0,
+    "sat_fat": 13.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": null,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": 100.0
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": 0,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": 0,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "8007793000110",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 361.0,
+    "energy_kj": 1527.0,
+    "fat": 2.8,
+    "sat_fat": 0.7,
+    "carbs": 73.0,
+    "sugars": 0.9,
+    "fibre": 4.1,
+    "salt": 0.8,
+    "sodium": 0.32,
+    "protein": 8.8,
+    "fvl_pct": null
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": 2,
+    "missing": [
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 6,
+    "estimated": true,
+    "missing": "fvl_pct"
+   }
+  },
+  {
+   "code": "8018154003381",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 828.0,
+    "energy_kj": 3404.0,
+    "fat": 92.0,
+    "sat_fat": 15.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": null,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": 100.0
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": 1,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": 1,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "8055715950005",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 622.0,
+    "energy_kj": 2604.0,
+    "fat": 50.0,
+    "sat_fat": 7.0,
+    "carbs": 8.5,
+    "sugars": 3.1,
+    "fibre": null,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 29.0,
+    "fvl_pct": null
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": -4,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": -4,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "8059395390052",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 900.0,
+    "energy_kj": 3700.0,
+    "fat": 100.0,
+    "sat_fat": 10.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": null
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 4,
+    "missing": [
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 4,
+    "estimated": true,
+    "missing": "fvl_pct"
+   }
+  },
+  {
+   "code": "8410076009043",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 77.0,
+    "energy_kj": 325.9,
+    "fat": 1.7,
+    "sat_fat": 0.4,
+    "carbs": 11.8,
+    "sugars": 7.4,
+    "fibre": 2.7,
+    "salt": 0.4,
+    "sodium": 0.16,
+    "protein": 2.4,
+    "fvl_pct": 85.6
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": 1,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": 2,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "8411837111180",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 95.0,
+    "energy_kj": 405.0,
+    "fat": 2.1,
+    "sat_fat": 0.4,
+    "carbs": 12.0,
+    "sugars": 0.7,
+    "fibre": null,
+    "salt": 0.6,
+    "sodium": 0.24,
+    "protein": 5.6,
+    "fvl_pct": 85.3
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": -3,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": -2,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "8413164024379",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 576.0,
+    "energy_kj": 2389.0,
+    "fat": 43.0,
+    "sat_fat": 5.6,
+    "carbs": 19.0,
+    "sugars": 7.3,
+    "fibre": 6.6,
+    "salt": 2.1,
+    "sodium": 0.84,
+    "protein": 24.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 10,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 10,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "8414606568161",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 900.0,
+    "energy_kj": 3700.0,
+    "fat": 100.0,
+    "sat_fat": 14.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": null,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": 100.0
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": 0,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": 0,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "8422837143538",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 642.0,
+    "energy_kj": 2570.3,
+    "fat": 55.5,
+    "sat_fat": 6.1,
+    "carbs": 7.4,
+    "sugars": 4.3,
+    "fibre": null,
+    "salt": 0.34,
+    "sodium": 0.136,
+    "protein": 23.0,
+    "fvl_pct": null
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": -3,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": -3,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "8435177059315",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 618.0,
+    "energy_kj": 2485.4,
+    "fat": 51.0,
+    "sat_fat": 5.8,
+    "carbs": 9.2,
+    "sugars": 4.5,
+    "fibre": null,
+    "salt": 0.8,
+    "sodium": 0.32,
+    "protein": 26.0,
+    "fvl_pct": null
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": -1,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 7,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "8436041491484",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 580.0,
+    "energy_kj": 2579.21,
+    "fat": 49.8,
+    "sat_fat": 0.0,
+    "carbs": 24.0,
+    "sugars": 0.0,
+    "fibre": null,
+    "salt": 1.0,
+    "sodium": 0.4,
+    "protein": 19.33,
+    "fvl_pct": null
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": -3,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": -3,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "8437018599011",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 951.0,
+    "energy_kj": 3975.0,
+    "fat": 98.6,
+    "sat_fat": 13.4,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": null,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": 100.0
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": 0,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": 0,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "8720326065645",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 72.0,
+    "energy_kj": 300.0,
+    "fat": 1.2,
+    "sat_fat": 0.3,
+    "carbs": 11.0,
+    "sugars": 7.0,
+    "fibre": null,
+    "salt": 0.3,
+    "sodium": 0.12,
+    "protein": 2.5,
+    "fvl_pct": null
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 5,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 5,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "8720600624704",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 88.0,
+    "energy_kj": 373.0,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 12.6,
+    "sugars": 0.2,
+    "fibre": 5.2,
+    "salt": 0.2,
+    "sodium": 0.08,
+    "protein": 6.8,
+    "fvl_pct": 74.7
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": -6,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": -5,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "9003740076138",
+   "category": "fat",
+   "nutrients": {
+    "energy_kcal": 540.0,
+    "energy_kj": 2228.0,
+    "fat": 43.0,
+    "sat_fat": 5.3,
+    "carbs": 3.0,
+    "sugars": 1.0,
+    "fibre": 26.0,
+    "salt": 0.15,
+    "sodium": 0.06,
+    "protein": 22.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": -10,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": -10,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "0020182108486",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 535.0,
+    "energy_kj": 2238.4,
+    "fat": 39.53,
+    "sat_fat": 13.95,
+    "carbs": 51.16,
+    "sugars": 41.86,
+    "fibre": 4.7,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 6.98,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 26,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 26,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "0024000001706",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 59.0,
+    "energy_kj": 246.9,
+    "fat": 0.0,
+    "sat_fat": null,
+    "carbs": 13.0,
+    "sugars": 13.0,
+    "fibre": 0.8,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.5,
+    "fvl_pct": 100.0
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": -2,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": -2,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "0024300835919",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 657.0,
+    "energy_kj": 2748.9,
+    "fat": 24.5,
+    "sat_fat": 11.1,
+    "carbs": null,
+    "sugars": 62.4,
+    "fibre": 4.48,
+    "salt": 0.001,
+    "sodium": 0.0004,
+    "protein": 4.46,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 31,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 31,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "0038000142918",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 253.0,
+    "energy_kj": 1058.6,
+    "fat": 11.58,
+    "sat_fat": 4.74,
+    "carbs": 24.21,
+    "sugars": 8.42,
+    "fibre": 2.1,
+    "salt": 1.553,
+    "sodium": 0.621,
+    "protein": 11.58,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 16,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 16,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "0041318410440",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 275.0,
+    "energy_kj": 1150.6,
+    "fat": 9.69,
+    "sat_fat": 3.46,
+    "carbs": 36.0,
+    "sugars": 1.39,
+    "fibre": 1.41,
+    "salt": 0.002,
+    "sodium": 0.0006,
+    "protein": 11.1,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": 2,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": 2,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "0041497568505",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 333.0,
+    "energy_kj": 1393.3,
+    "fat": 8.33,
+    "sat_fat": 0.0,
+    "carbs": 50.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 16.667,
+    "sodium": 6.667,
+    "protein": 16.67,
+    "fvl_pct": 10.9
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 24,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 24,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "0042238723641",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 333.0,
+    "energy_kj": 1393.3,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 70.0,
+    "sugars": 50.0,
+    "fibre": null,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 6.667,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 18,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 18,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "0051000288127",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 95.83,
+    "energy_kj": 407.92,
+    "fat": 6.25,
+    "sat_fat": 1.667,
+    "carbs": 6.667,
+    "sugars": 0.417,
+    "fibre": 0.833,
+    "salt": 0.823,
+    "sodium": 0.3292,
+    "protein": 3.333,
+    "fvl_pct": 7.3
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 5,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 5,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "0059749969536",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 364.71,
+    "energy_kj": 1613.53,
+    "fat": 1.765,
+    "sat_fat": 0.471,
+    "carbs": 76.471,
+    "sugars": 3.529,
+    "fibre": 3.529,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 12.941,
+    "fvl_pct": null
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": -1,
+    "missing": [
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": -1,
+    "estimated": true,
+    "missing": "fvl_pct"
+   }
+  },
+  {
+   "code": "0075391024997",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 133.0,
+    "energy_kj": 556.5,
+    "fat": 4.42,
+    "sat_fat": 0.88,
+    "carbs": 14.16,
+    "sugars": 2.65,
+    "fibre": 0.9,
+    "salt": 2.08,
+    "sodium": 0.832,
+    "protein": 8.85,
+    "fvl_pct": 20.4
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 11,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 11,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "0077890459294",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 357.14,
+    "energy_kj": 1494.3,
+    "fat": 0.893,
+    "sat_fat": 0.0,
+    "carbs": 73.214,
+    "sugars": 3.571,
+    "fibre": 3.571,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 12.5,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": -1,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": -1,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "0078742123035",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 270.0,
+    "energy_kj": 1129.7,
+    "fat": 12.36,
+    "sat_fat": 8.99,
+    "carbs": 38.2,
+    "sugars": 26.97,
+    "fibre": 0.0,
+    "salt": 0.225,
+    "sodium": 0.09,
+    "protein": 2.25,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 19,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 19,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "0085582019695",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 607.0,
+    "energy_kj": 2539.7,
+    "fat": 46.43,
+    "sat_fat": 5.36,
+    "carbs": 25.0,
+    "sugars": 3.57,
+    "fibre": 17.9,
+    "salt": 0.268,
+    "sodium": 0.107,
+    "protein": 25.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 9,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 9,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "01142976",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 255.0,
+    "energy_kj": 1078.0,
+    "fat": 3.4,
+    "sat_fat": 0.4,
+    "carbs": 44.5,
+    "sugars": 2.3,
+    "fibre": 4.0,
+    "salt": 0.9,
+    "sodium": 0.36,
+    "protein": 9.6,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 3,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": 2,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "04534822",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 388.0,
+    "energy_kj": 1638.1,
+    "fat": 5.9,
+    "sat_fat": 0.6,
+    "carbs": 65.0,
+    "sugars": 1.4,
+    "fibre": 9.6,
+    "salt": 1.2,
+    "sodium": 0.48,
+    "protein": 14.0,
+    "fvl_pct": null
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": -1,
+    "missing": [
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": 0,
+    "estimated": true,
+    "missing": "fvl_pct"
+   }
+  },
+  {
+   "code": "0564652293536",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 543.0,
+    "energy_kj": 2263.0,
+    "fat": 34.0,
+    "sat_fat": 3.1,
+    "carbs": 51.0,
+    "sugars": 0.0,
+    "fibre": 5.5,
+    "salt": 1.1,
+    "sodium": 0.44,
+    "protein": 5.5,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 11,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 11,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "06353292",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 403.0,
+    "energy_kj": 1688.8,
+    "fat": 19.0,
+    "sat_fat": 12.0,
+    "carbs": 49.0,
+    "sugars": 21.0,
+    "fibre": 2.1,
+    "salt": 0.41,
+    "sodium": 0.164,
+    "protein": 8.0,
+    "fvl_pct": null
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 23,
+    "missing": [
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 23,
+    "estimated": true,
+    "missing": "fvl_pct"
+   }
+  },
+  {
+   "code": "0643843718635",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 51.31,
+    "energy_kj": 214.7,
+    "fat": 0.962,
+    "sat_fat": 0.16,
+    "carbs": 1.283,
+    "sugars": 0.321,
+    "fibre": 0.321,
+    "salt": 0.184,
+    "sodium": 0.0738,
+    "protein": 9.62,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": -4,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": -4,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "0860000241618",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 400.0,
+    "energy_kj": 1673.6,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 100.0,
+    "sugars": 100.0,
+    "fibre": 0.0,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": null
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 19,
+    "missing": [
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 19,
+    "estimated": true,
+    "missing": "fvl_pct"
+   }
+  },
+  {
+   "code": "0861282000023",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 490.0,
+    "energy_kj": 2050.2,
+    "fat": 33.33,
+    "sat_fat": 9.8,
+    "carbs": 39.22,
+    "sugars": 19.61,
+    "fibre": 7.8,
+    "salt": 0.072,
+    "sodium": 0.029,
+    "protein": 11.76,
+    "fvl_pct": 0.2
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 15,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 15,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "0874896008224",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 41.18,
+    "energy_kj": 208.03,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 9.41,
+    "sugars": 5.88,
+    "fibre": 3.5,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 1.18,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": 0,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": 0,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "15365972",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 261.0,
+    "energy_kj": 1071.0,
+    "fat": 17.0,
+    "sat_fat": 4.5,
+    "carbs": 14.0,
+    "sugars": 1.6,
+    "fibre": null,
+    "salt": 1.29,
+    "sodium": 0.516,
+    "protein": 12.0,
+    "fvl_pct": null
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 13,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 13,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "20956585",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 317.0,
+    "energy_kj": 1344.0,
+    "fat": 0.5,
+    "sat_fat": 0.0,
+    "carbs": 74.0,
+    "sugars": 69.0,
+    "fibre": 2.9,
+    "salt": 0.03,
+    "sodium": 0.012,
+    "protein": 2.6,
+    "fvl_pct": 99.0
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 14,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 14,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "2447173035220",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 107.0,
+    "energy_kj": 447.3,
+    "fat": 1.2,
+    "sat_fat": 0.5,
+    "carbs": 0.7,
+    "sugars": 0.7,
+    "fibre": null,
+    "salt": 0.94,
+    "sodium": 0.376,
+    "protein": 23.0,
+    "fvl_pct": null
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": -2,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": -2,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "28075769",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 113.0,
+    "energy_kj": 477.0,
+    "fat": 21.9,
+    "sat_fat": 0.3,
+    "carbs": 1.7,
+    "sugars": 0.7,
+    "fibre": 0.0,
+    "salt": 2.0,
+    "sodium": 0.8,
+    "protein": 22.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 3,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 3,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3175681132467",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 219.0,
+    "energy_kj": 917.0,
+    "fat": 9.0,
+    "sat_fat": 1.7,
+    "carbs": 26.0,
+    "sugars": 3.5,
+    "fibre": 6.3,
+    "salt": 0.95,
+    "sodium": 0.38,
+    "protein": 5.4,
+    "fvl_pct": 8.4
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 3,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": 2,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3242278060202",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 258.0,
+    "energy_kj": 1081.2,
+    "fat": 17.0,
+    "sat_fat": 4.6,
+    "carbs": 22.0,
+    "sugars": 4.0,
+    "fibre": null,
+    "salt": 2.0,
+    "sodium": 0.8,
+    "protein": 4.6,
+    "fvl_pct": null
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 17,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 17,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "3250392804404",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 216.0,
+    "energy_kj": 890.4,
+    "fat": 6.1,
+    "sat_fat": 3.7,
+    "carbs": 36.0,
+    "sugars": 22.0,
+    "fibre": 1.585,
+    "salt": 0.08,
+    "sodium": 0.032,
+    "protein": 3.1,
+    "fvl_pct": 54.8
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 10,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 10,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3263855407012",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 511.0,
+    "energy_kj": 2132.8,
+    "fat": 30.0,
+    "sat_fat": 18.0,
+    "carbs": 47.0,
+    "sugars": 1.1,
+    "fibre": 4.6,
+    "salt": 1.6,
+    "sodium": 0.64,
+    "protein": 11.0,
+    "fvl_pct": null
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 21,
+    "missing": [
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 22,
+    "estimated": true,
+    "missing": "fvl_pct"
+   }
+  },
+  {
+   "code": "3281780896466",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 178.0,
+    "energy_kj": 746.7,
+    "fat": 6.2,
+    "sat_fat": 0.9,
+    "carbs": 23.0,
+    "sugars": 3.4,
+    "fibre": 4.1,
+    "salt": 0.75,
+    "sodium": 0.3,
+    "protein": 5.5,
+    "fvl_pct": null
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": 2,
+    "missing": [
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 3,
+    "estimated": true,
+    "missing": "fvl_pct"
+   }
+  },
+  {
+   "code": "3282073488016",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 140.0,
+    "energy_kj": 590.92,
+    "fat": 9.86,
+    "sat_fat": 2.6,
+    "carbs": 0.3,
+    "sugars": 0.3,
+    "fibre": null,
+    "salt": 0.31,
+    "sodium": 0.124,
+    "protein": 13.0,
+    "fvl_pct": null
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": -1,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": -1,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "3372467071143",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 103.0,
+    "energy_kj": 430.6,
+    "fat": 6.4,
+    "sat_fat": 3.0,
+    "carbs": 8.4,
+    "sugars": 0.2,
+    "fibre": null,
+    "salt": 0.8,
+    "sodium": 0.32,
+    "protein": 3.0,
+    "fvl_pct": 9.9
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 5,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 6,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "3660992005048",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 336.0,
+    "energy_kj": 1399.0,
+    "fat": 22.5,
+    "sat_fat": 13.2,
+    "carbs": 28.8,
+    "sugars": 26.0,
+    "fibre": 0.9,
+    "salt": 0.1,
+    "sodium": 0.04,
+    "protein": 4.1,
+    "fvl_pct": null
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 21,
+    "missing": [
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 21,
+    "estimated": true,
+    "missing": "fvl_pct"
+   }
+  },
+  {
+   "code": "3663513047336",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 122.0,
+    "energy_kj": 590.7,
+    "fat": 3.1,
+    "sat_fat": 1.1,
+    "carbs": 8.0,
+    "sugars": 1.1,
+    "fibre": 0.0,
+    "salt": 1.1,
+    "sodium": 0.44,
+    "protein": 20.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "A",
+    "score": 0,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": 0,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "4008191013287",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 260.0,
+    "energy_kj": 1076.1,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 63.0,
+    "sugars": 63.0,
+    "fibre": null,
+    "salt": 0.2,
+    "sodium": 0.08,
+    "protein": 0.3,
+    "fvl_pct": 20.0
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 18,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 19,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "4056489179375",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 51.11,
+    "energy_kj": 176.89,
+    "fat": 0.911,
+    "sat_fat": 0.2,
+    "carbs": 5.311,
+    "sugars": 1.311,
+    "fibre": null,
+    "salt": 0.851,
+    "sodium": 0.3404,
+    "protein": 3.111,
+    "fvl_pct": null
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 3,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 3,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "4056489193777",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 153.0,
+    "energy_kj": 624.3,
+    "fat": 5.8,
+    "sat_fat": 1.5,
+    "carbs": 21.2,
+    "sugars": 2.2,
+    "fibre": 1.709,
+    "salt": 0.41,
+    "sodium": 0.164,
+    "protein": 2.9,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 3,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 3,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "4057900527607",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 532.0,
+    "energy_kj": 2217.0,
+    "fat": 34.5,
+    "sat_fat": 18.4,
+    "carbs": 48.5,
+    "sugars": 45.9,
+    "fibre": 2.6,
+    "salt": 0.15,
+    "sodium": 0.06,
+    "protein": 5.6,
+    "fvl_pct": null
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 29,
+    "missing": [
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 29,
+    "estimated": true,
+    "missing": "fvl_pct"
+   }
+  },
+  {
+   "code": "4305720082456",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 156.0,
+    "energy_kj": 670.5,
+    "fat": 11.0,
+    "sat_fat": null,
+    "carbs": 0.5,
+    "sugars": 0.5,
+    "fibre": null,
+    "salt": 1.967,
+    "sodium": 0.787,
+    "protein": 15.0,
+    "fvl_pct": null
+   },
+   "off_grade": null,
+   "expected": {
+    "grade": null,
+    "score": null,
+    "missing": [
+     "sat_fat"
+    ]
+   },
+   "kit_v2": {
+    "grade": null,
+    "score": null,
+    "estimated": false,
+    "missing": "sat_fat"
+   }
+  },
+  {
+   "code": "4800092110542",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 465.0,
+    "energy_kj": 1954.9,
+    "fat": 16.4,
+    "sat_fat": 8.1,
+    "carbs": 75.0,
+    "sugars": 43.1,
+    "fibre": 0.0,
+    "salt": 0.393,
+    "sodium": 0.157,
+    "protein": 4.3,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 26,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 26,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "4901360314942",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 530.0,
+    "energy_kj": 2217.5,
+    "fat": 28.27,
+    "sat_fat": 7.07,
+    "carbs": 60.07,
+    "sugars": 31.8,
+    "fibre": 7.1,
+    "salt": 0.707,
+    "sodium": 0.283,
+    "protein": 7.07,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 21,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 21,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "5410803970007",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 109.0,
+    "energy_kj": 464.18,
+    "fat": 0.14,
+    "sat_fat": 0.1,
+    "carbs": 25.0,
+    "sugars": 23.94,
+    "fibre": null,
+    "salt": 2.5,
+    "sodium": 1.0,
+    "protein": 2.0,
+    "fvl_pct": null
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 19,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 19,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "5600358330030",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 31.0,
+    "energy_kj": 81.6,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 4.0,
+    "sugars": 1.6,
+    "fibre": null,
+    "salt": 0.6,
+    "sodium": 0.24,
+    "protein": 0.8,
+    "fvl_pct": null
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": 2,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 3,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "5602132651461",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 328.0,
+    "energy_kj": 1394.0,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 82.0,
+    "sugars": 81.0,
+    "fibre": null,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": null
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 19,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 19,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "5900316552185",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 410.0,
+    "energy_kj": 1701.0,
+    "fat": 22.0,
+    "sat_fat": 12.5,
+    "carbs": 32.0,
+    "sugars": 6.1,
+    "fibre": 24.0,
+    "salt": 0.98,
+    "sodium": 0.392,
+    "protein": 8.9,
+    "fvl_pct": 33.5
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 15,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 15,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "5901398082867",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 213.0,
+    "energy_kj": 888.0,
+    "fat": 12.0,
+    "sat_fat": 1.0,
+    "carbs": 20.0,
+    "sugars": 7.4,
+    "fibre": 4.0,
+    "salt": 1.6,
+    "sodium": 0.64,
+    "protein": 3.9,
+    "fvl_pct": 30.1
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 10,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 11,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "6920077520109",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 349.25,
+    "energy_kj": 1467.01,
+    "fat": 0.149,
+    "sat_fat": 0.149,
+    "carbs": 77.612,
+    "sugars": 1.94,
+    "fibre": null,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 8.358,
+    "fvl_pct": null
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": 1,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": 1,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "7311043000548",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 500.0,
+    "energy_kj": 2092.0,
+    "fat": 27.0,
+    "sat_fat": 2.7,
+    "carbs": 49.0,
+    "sugars": 1.6,
+    "fibre": 1.278,
+    "salt": 1.2,
+    "sodium": 0.48,
+    "protein": 6.9,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 13,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 14,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "8003740120054",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 347.0,
+    "energy_kj": 1473.0,
+    "fat": 1.5,
+    "sat_fat": 0.3,
+    "carbs": 70.0,
+    "sugars": 3.4,
+    "fibre": 2.9,
+    "salt": 0.01,
+    "sodium": 0.004,
+    "protein": 12.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": 0,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": 1,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "8004030622005",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 207.0,
+    "energy_kj": 861.0,
+    "fat": 15.0,
+    "sat_fat": 3.9,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 1.2,
+    "sodium": 0.48,
+    "protein": 18.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 3,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 11,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "8005960500791",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 274.0,
+    "energy_kj": 1145.0,
+    "fat": 19.0,
+    "sat_fat": 3.4,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": null,
+    "salt": 13.3,
+    "sodium": 5.32,
+    "protein": 26.0,
+    "fvl_pct": null
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 26,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 26,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "8021733260068",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 211.0,
+    "energy_kj": 897.0,
+    "fat": 10.0,
+    "sat_fat": 5.6,
+    "carbs": 16.0,
+    "sugars": 0.9,
+    "fibre": null,
+    "salt": 0.8,
+    "sodium": 0.32,
+    "protein": 15.0,
+    "fvl_pct": null
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 4,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 11,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "8032532257173",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 134.0,
+    "energy_kj": 558.8,
+    "fat": 5.5,
+    "sat_fat": 1.5,
+    "carbs": 2.9,
+    "sugars": 0.5,
+    "fibre": 0.0,
+    "salt": 1.6,
+    "sodium": 0.64,
+    "protein": 18.0,
+    "fvl_pct": null
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": 2,
+    "missing": [
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 3,
+    "estimated": true,
+    "missing": "fvl_pct"
+   }
+  },
+  {
+   "code": "8032755324386",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 467.0,
+    "energy_kj": 1959.5,
+    "fat": 17.0,
+    "sat_fat": 1.6,
+    "carbs": 68.0,
+    "sugars": 24.0,
+    "fibre": 6.3,
+    "salt": 0.44,
+    "sodium": 0.176,
+    "protein": 7.3,
+    "fvl_pct": null
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 11,
+    "missing": [
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 10,
+    "estimated": true,
+    "missing": "fvl_pct"
+   }
+  },
+  {
+   "code": "8032804430648",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 355.0,
+    "energy_kj": 1506.0,
+    "fat": 2.0,
+    "sat_fat": 0.7,
+    "carbs": 76.0,
+    "sugars": 0.5,
+    "fibre": 2.5,
+    "salt": 0.01,
+    "sodium": 0.004,
+    "protein": 7.3,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": 1,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": 1,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "8410714185832",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 376.0,
+    "energy_kj": 1598.0,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 94.0,
+    "sugars": 94.0,
+    "fibre": null,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": null
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 19,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 19,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "8413585014645",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 20.0,
+    "energy_kj": 74.3,
+    "fat": 0.4,
+    "sat_fat": 0.0,
+    "carbs": 1.9,
+    "sugars": 0.8,
+    "fibre": null,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 1.6,
+    "fvl_pct": null
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": 0,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": 0,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "8421691849846",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 228.0,
+    "energy_kj": 939.8,
+    "fat": 22.0,
+    "sat_fat": 2.3,
+    "carbs": 7.0,
+    "sugars": 2.3,
+    "fibre": null,
+    "salt": 1.0,
+    "sodium": 0.4,
+    "protein": 0.4,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 8,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 8,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "8425205013969",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 117.0,
+    "energy_kj": 514.9,
+    "fat": 0.5,
+    "sat_fat": 0.1,
+    "carbs": 28.4,
+    "sugars": 26.5,
+    "fibre": null,
+    "salt": 0.2,
+    "sodium": 0.08,
+    "protein": 0.8,
+    "fvl_pct": 50.0
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 7,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 8,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "8428204008158",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 200.0,
+    "energy_kj": 708.2,
+    "fat": 2.6,
+    "sat_fat": 0.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 4.9,
+    "sodium": 1.96,
+    "protein": 36.0,
+    "fvl_pct": null
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 22,
+    "missing": [
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 22,
+    "estimated": true,
+    "missing": "fvl_pct"
+   }
+  },
+  {
+   "code": "8437000066828",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 139.0,
+    "energy_kj": 573.1,
+    "fat": 9.7,
+    "sat_fat": 1.2,
+    "carbs": 1.6,
+    "sugars": 1.2,
+    "fibre": null,
+    "salt": 1.1,
+    "sodium": 0.44,
+    "protein": 11.0,
+    "fvl_pct": null
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 3,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 3,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "8717813008544",
+   "category": "general",
+   "nutrients": {
+    "energy_kcal": 356.0,
+    "energy_kj": 1504.1,
+    "fat": 6.1,
+    "sat_fat": 5.6,
+    "carbs": 69.8,
+    "sugars": 58.0,
+    "fibre": null,
+    "salt": 0.025,
+    "sodium": 0.01,
+    "protein": 5.4,
+    "fvl_pct": 10.0
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 24,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 24,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "0077890747209",
+   "category": "not_applicable",
+   "nutrients": {
+    "energy_kcal": 5.05,
+    "energy_kj": 21.1,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 0.025,
+    "sodium": 0.0101,
+    "protein": 1.01,
+    "fvl_pct": 0.0
+   },
+   "off_grade": null,
+   "expected": {
+    "grade": null,
+    "score": null,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": null,
+    "score": null,
+    "estimated": false,
+    "missing": "not_applicable"
+   }
+  },
+  {
+   "code": "0643843801931",
+   "category": "not_applicable",
+   "nutrients": {
+    "energy_kcal": 52.31,
+    "energy_kj": 227.38,
+    "fat": 0.923,
+    "sat_fat": 0.308,
+    "carbs": 1.846,
+    "sugars": 0.923,
+    "fibre": 0.615,
+    "salt": 0.185,
+    "sodium": 0.0738,
+    "protein": 9.231,
+    "fvl_pct": 0.0
+   },
+   "off_grade": null,
+   "expected": {
+    "grade": null,
+    "score": null,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": null,
+    "score": null,
+    "estimated": false,
+    "missing": "not_applicable"
+   }
+  },
+  {
+   "code": "0803133110031",
+   "category": "not_applicable",
+   "nutrients": {
+    "energy_kcal": 0.0,
+    "energy_kj": 0.0,
+    "fat": 0.0,
+    "sat_fat": null,
+    "carbs": 0.0,
+    "sugars": null,
+    "fibre": null,
+    "salt": 98.215,
+    "sodium": 39.286,
+    "protein": 0.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": null,
+   "expected": {
+    "grade": null,
+    "score": null,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": null,
+    "score": null,
+    "estimated": false,
+    "missing": "not_applicable"
+   }
+  },
+  {
+   "code": "0811839031796",
+   "category": "not_applicable",
+   "nutrients": {
+    "energy_kcal": 0.0,
+    "energy_kj": 0.0,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 50.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": null
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": null,
+    "score": null,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": null,
+    "score": null,
+    "estimated": false,
+    "missing": "not_applicable"
+   }
+  },
+  {
+   "code": "0850037842100",
+   "category": "not_applicable",
+   "nutrients": {
+    "energy_kcal": 25.0,
+    "energy_kj": 104.6,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 5.0,
+    "sugars": 5.0,
+    "fibre": 0.0,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": null
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": null,
+    "score": null,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": null,
+    "score": null,
+    "estimated": false,
+    "missing": "not_applicable"
+   }
+  },
+  {
+   "code": "0852684003521",
+   "category": "not_applicable",
+   "nutrients": {
+    "energy_kcal": 400.0,
+    "energy_kj": 1673.6,
+    "fat": 18.0,
+    "sat_fat": 5.0,
+    "carbs": 50.0,
+    "sugars": 22.0,
+    "fibre": 10.0,
+    "salt": 0.75,
+    "sodium": 0.3,
+    "protein": 20.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": null,
+    "score": null,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": null,
+    "score": null,
+    "estimated": false,
+    "missing": "not_applicable"
+   }
+  },
+  {
+   "code": "0855919005383",
+   "category": "not_applicable",
+   "nutrients": {
+    "energy_kcal": 351.0,
+    "energy_kj": 1468.6,
+    "fat": 16.22,
+    "sat_fat": 5.41,
+    "carbs": 35.14,
+    "sugars": 18.92,
+    "fibre": 13.5,
+    "salt": 0.945,
+    "sodium": 0.378,
+    "protein": 27.03,
+    "fvl_pct": 15.3
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": null,
+    "score": null,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": null,
+    "score": null,
+    "estimated": false,
+    "missing": "not_applicable"
+   }
+  },
+  {
+   "code": "0856513002808",
+   "category": "not_applicable",
+   "nutrients": {
+    "energy_kcal": 407.0,
+    "energy_kj": 1702.9,
+    "fat": 11.11,
+    "sat_fat": 4.63,
+    "carbs": 40.74,
+    "sugars": 18.52,
+    "fibre": 3.7,
+    "salt": 0.788,
+    "sodium": 0.315,
+    "protein": 37.04,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": null,
+    "score": null,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": null,
+    "score": null,
+    "estimated": false,
+    "missing": "not_applicable"
+   }
+  },
+  {
+   "code": "2015650615328",
+   "category": "not_applicable",
+   "nutrients": {
+    "energy_kcal": 381.0,
+    "energy_kj": 1605.5,
+    "fat": 5.5,
+    "sat_fat": 1.1,
+    "carbs": 4.0,
+    "sugars": 0.0,
+    "fibre": 1.0,
+    "salt": 2.223,
+    "sodium": 0.889,
+    "protein": 78.0,
+    "fvl_pct": null
+   },
+   "off_grade": null,
+   "expected": {
+    "grade": null,
+    "score": null,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": null,
+    "score": null,
+    "estimated": false,
+    "missing": "not_applicable"
+   }
+  },
+  {
+   "code": "29494002",
+   "category": "not_applicable",
+   "nutrients": {
+    "energy_kcal": 235.66,
+    "energy_kj": 985.4,
+    "fat": 12.2,
+    "sat_fat": null,
+    "carbs": 24.8,
+    "sugars": 17.8,
+    "fibre": 6.4,
+    "salt": 4.525,
+    "sodium": 1.81,
+    "protein": 3.6,
+    "fvl_pct": 42.3
+   },
+   "off_grade": null,
+   "expected": {
+    "grade": null,
+    "score": null,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": null,
+    "score": null,
+    "estimated": false,
+    "missing": "not_applicable"
+   }
+  },
+  {
+   "code": "3166298565502",
+   "category": "not_applicable",
+   "nutrients": {
+    "energy_kcal": 291.0,
+    "energy_kj": 1220.0,
+    "fat": 3.25,
+    "sat_fat": 1.84,
+    "carbs": 44.4,
+    "sugars": 3.21,
+    "fibre": 22.7,
+    "salt": 0.068,
+    "sodium": 0.027,
+    "protein": 9.68,
+    "fvl_pct": 0.0
+   },
+   "off_grade": null,
+   "expected": {
+    "grade": null,
+    "score": null,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": null,
+    "score": null,
+    "estimated": false,
+    "missing": "not_applicable"
+   }
+  },
+  {
+   "code": "3288115013109",
+   "category": "not_applicable",
+   "nutrients": {
+    "energy_kcal": 17.0,
+    "energy_kj": 73.1,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 4.3,
+    "sugars": 4.3,
+    "fibre": null,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": 3.8
+   },
+   "off_grade": null,
+   "expected": {
+    "grade": null,
+    "score": null,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": null,
+    "score": null,
+    "estimated": false,
+    "missing": "not_applicable"
+   }
+  },
+  {
+   "code": "3456300000948",
+   "category": "not_applicable",
+   "nutrients": {
+    "energy_kcal": 0.0,
+    "energy_kj": 0.0,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 98.0,
+    "sodium": 39.2,
+    "protein": 0.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": null,
+   "expected": {
+    "grade": null,
+    "score": null,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": null,
+    "score": null,
+    "estimated": false,
+    "missing": "not_applicable"
+   }
+  },
+  {
+   "code": "3554745217003",
+   "category": "not_applicable",
+   "nutrients": {
+    "energy_kcal": 0.0,
+    "energy_kj": 0.0,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": null,
+    "salt": 78.0,
+    "sodium": 31.2,
+    "protein": 0.0,
+    "fvl_pct": null
+   },
+   "off_grade": null,
+   "expected": {
+    "grade": null,
+    "score": null,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": null,
+    "score": null,
+    "estimated": false,
+    "missing": "not_applicable"
+   }
+  },
+  {
+   "code": "3583788488651",
+   "category": "not_applicable",
+   "nutrients": {
+    "energy_kcal": 349.0,
+    "energy_kj": 1498.8,
+    "fat": 1.3,
+    "sat_fat": 0.5,
+    "carbs": 5.5,
+    "sugars": 4.5,
+    "fibre": 0.5,
+    "salt": 0.5,
+    "sodium": 0.2,
+    "protein": 79.6,
+    "fvl_pct": 0.0
+   },
+   "off_grade": null,
+   "expected": {
+    "grade": null,
+    "score": null,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": null,
+    "score": null,
+    "estimated": false,
+    "missing": "not_applicable"
+   }
+  },
+  {
+   "code": "3596710510610",
+   "category": "not_applicable",
+   "nutrients": {
+    "energy_kcal": 291.0,
+    "energy_kj": 1220.0,
+    "fat": 3.25,
+    "sat_fat": 1.84,
+    "carbs": 44.4,
+    "sugars": 3.21,
+    "fibre": 22.7,
+    "salt": 0.068,
+    "sodium": 0.027,
+    "protein": 9.68,
+    "fvl_pct": 0.0
+   },
+   "off_grade": null,
+   "expected": {
+    "grade": null,
+    "score": null,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": null,
+    "score": null,
+    "estimated": false,
+    "missing": "not_applicable"
+   }
+  },
+  {
+   "code": "4009932002003",
+   "category": "not_applicable",
+   "nutrients": {
+    "energy_kcal": 0.0,
+    "energy_kj": 0.0,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": null,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": null
+   },
+   "off_grade": null,
+   "expected": {
+    "grade": null,
+    "score": null,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": null,
+    "score": null,
+    "estimated": false,
+    "missing": "not_applicable"
+   }
+  },
+  {
+   "code": "4012852001803",
+   "category": "not_applicable",
+   "nutrients": {
+    "energy_kcal": 49.0,
+    "energy_kj": 205.0,
+    "fat": 0.5,
+    "sat_fat": 0.1,
+    "carbs": 11.5,
+    "sugars": 8.9,
+    "fibre": null,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.6,
+    "fvl_pct": 10.3
+   },
+   "off_grade": null,
+   "expected": {
+    "grade": null,
+    "score": null,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": null,
+    "score": null,
+    "estimated": false,
+    "missing": "not_applicable"
+   }
+  },
+  {
+   "code": "4053400208527",
+   "category": "not_applicable",
+   "nutrients": {
+    "energy_kcal": 17.0,
+    "energy_kj": 72.0,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 2.9,
+    "sugars": 0.5,
+    "fibre": null,
+    "salt": 0.01,
+    "sodium": 0.004,
+    "protein": 0.6,
+    "fvl_pct": 9.4
+   },
+   "off_grade": null,
+   "expected": {
+    "grade": null,
+    "score": null,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": null,
+    "score": null,
+    "estimated": false,
+    "missing": "not_applicable"
+   }
+  },
+  {
+   "code": "4260289443523",
+   "category": "not_applicable",
+   "nutrients": {
+    "energy_kcal": 379.0,
+    "energy_kj": 1458.0,
+    "fat": 10.0,
+    "sat_fat": 2.5,
+    "carbs": 37.0,
+    "sugars": 10.0,
+    "fibre": null,
+    "salt": 0.08,
+    "sodium": 0.032,
+    "protein": 27.0,
+    "fvl_pct": null
+   },
+   "off_grade": null,
+   "expected": {
+    "grade": null,
+    "score": null,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": null,
+    "score": null,
+    "estimated": false,
+    "missing": "not_applicable"
+   }
+  },
+  {
+   "code": "4260431672429",
+   "category": "not_applicable",
+   "nutrients": {
+    "energy_kcal": 72.0,
+    "energy_kj": 303.0,
+    "fat": 3.8,
+    "sat_fat": 0.8,
+    "carbs": 5.0,
+    "sugars": 4.5,
+    "fibre": 1.9,
+    "salt": 0.57,
+    "sodium": 0.228,
+    "protein": 3.4,
+    "fvl_pct": 97.7
+   },
+   "off_grade": null,
+   "expected": {
+    "grade": null,
+    "score": null,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": null,
+    "score": null,
+    "estimated": false,
+    "missing": "not_applicable"
+   }
+  },
+  {
+   "code": "4311501436189",
+   "category": "not_applicable",
+   "nutrients": {
+    "energy_kcal": 0.0,
+    "energy_kj": 0.0,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 94.3,
+    "sodium": 37.7,
+    "protein": 0.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": null,
+   "expected": {
+    "grade": null,
+    "score": null,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": null,
+    "score": null,
+    "estimated": false,
+    "missing": "not_applicable"
+   }
+  },
+  {
+   "code": "4337182057529",
+   "category": "not_applicable",
+   "nutrients": {
+    "energy_kcal": 330.0,
+    "energy_kj": 1380.0,
+    "fat": 7.5,
+    "sat_fat": 2.9,
+    "carbs": 39.5,
+    "sugars": 0.64,
+    "fibre": 25.7,
+    "salt": 0.036,
+    "sodium": 0.0142,
+    "protein": 13.3,
+    "fvl_pct": 0.0
+   },
+   "off_grade": null,
+   "expected": {
+    "grade": null,
+    "score": null,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": null,
+    "score": null,
+    "estimated": false,
+    "missing": "not_applicable"
+   }
+  },
+  {
+   "code": "5060385448984",
+   "category": "not_applicable",
+   "nutrients": {
+    "energy_kcal": 363.4,
+    "energy_kj": 1542.7,
+    "fat": 1.4,
+    "sat_fat": null,
+    "carbs": 1.7,
+    "sugars": 0.2,
+    "fibre": 0.0,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 86.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": null,
+   "expected": {
+    "grade": null,
+    "score": null,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": null,
+    "score": null,
+    "estimated": false,
+    "missing": "not_applicable"
+   }
+  },
+  {
+   "code": "6430056591681",
+   "category": "not_applicable",
+   "nutrients": {
+    "energy_kcal": 351.43,
+    "energy_kj": 1538.0,
+    "fat": 14.0,
+    "sat_fat": 5.714,
+    "carbs": 28.571,
+    "sugars": 4.0,
+    "fibre": null,
+    "salt": 0.7,
+    "sodium": 0.28,
+    "protein": 31.429,
+    "fvl_pct": null
+   },
+   "off_grade": null,
+   "expected": {
+    "grade": null,
+    "score": null,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": null,
+    "score": null,
+    "estimated": false,
+    "missing": "not_applicable"
+   }
+  },
+  {
+   "code": "7622201132583",
+   "category": "not_applicable",
+   "nutrients": {
+    "energy_kcal": 158.0,
+    "energy_kj": 656.0,
+    "fat": 0.1,
+    "sat_fat": 0.1,
+    "carbs": 63.0,
+    "sugars": 0.2,
+    "fibre": null,
+    "salt": 0.2,
+    "sodium": 0.08,
+    "protein": 0.1,
+    "fvl_pct": 0.0
+   },
+   "off_grade": null,
+   "expected": {
+    "grade": null,
+    "score": null,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": null,
+    "score": null,
+    "estimated": false,
+    "missing": "not_applicable"
+   }
+  },
+  {
+   "code": "7898922272208",
+   "category": "not_applicable",
+   "nutrients": {
+    "energy_kcal": 435.0,
+    "energy_kj": 1810.0,
+    "fat": 14.0,
+    "sat_fat": 2.0,
+    "carbs": 60.0,
+    "sugars": 3.7,
+    "fibre": 0.0,
+    "salt": 0.663,
+    "sodium": 0.265,
+    "protein": 16.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": null,
+   "expected": {
+    "grade": null,
+    "score": null,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": null,
+    "score": null,
+    "estimated": false,
+    "missing": "not_applicable"
+   }
+  },
+  {
+   "code": "80991915",
+   "category": "not_applicable",
+   "nutrients": {
+    "energy_kcal": 171.0,
+    "energy_kj": 692.2,
+    "fat": 0.6,
+    "sat_fat": 0.6,
+    "carbs": 67.0,
+    "sugars": 0.0,
+    "fibre": null,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": null,
+   "expected": {
+    "grade": null,
+    "score": null,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": null,
+    "score": null,
+    "estimated": false,
+    "missing": "not_applicable"
+   }
+  },
+  {
+   "code": "8431876262926",
+   "category": "not_applicable",
+   "nutrients": {
+    "energy_kcal": 0.0,
+    "energy_kj": 0.0,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": null,
+   "expected": {
+    "grade": null,
+    "score": null,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": null,
+    "score": null,
+    "estimated": false,
+    "missing": "not_applicable"
+   }
+  },
+  {
+   "code": "8436550482423",
+   "category": "not_applicable",
+   "nutrients": {
+    "energy_kcal": 335.55,
+    "energy_kj": 1399.24,
+    "fat": 1.15,
+    "sat_fat": 0.1,
+    "carbs": 10.1,
+    "sugars": 8.02,
+    "fibre": null,
+    "salt": 0.63,
+    "sodium": 0.252,
+    "protein": 71.2,
+    "fvl_pct": null
+   },
+   "off_grade": null,
+   "expected": {
+    "grade": null,
+    "score": null,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": null,
+    "score": null,
+    "estimated": false,
+    "missing": "not_applicable"
+   }
+  },
+  {
+   "code": "8718182066111",
+   "category": "not_applicable",
+   "nutrients": {
+    "energy_kcal": 52.8,
+    "energy_kj": 220.9,
+    "fat": 0.1,
+    "sat_fat": 0.0,
+    "carbs": 4.9,
+    "sugars": 4.9,
+    "fibre": null,
+    "salt": 0.2,
+    "sodium": 0.08,
+    "protein": 8.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": null,
+    "score": null,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": null,
+    "score": null,
+    "estimated": false,
+    "missing": "not_applicable"
+   }
+  },
+  {
+   "code": "0028749003762",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 571.43,
+    "energy_kj": 613.39,
+    "fat": 7.143,
+    "sat_fat": 2.679,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 0.156,
+    "sodium": 0.0625,
+    "protein": 20.536,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": 1,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": 1,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "0206076051438",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 150.0,
+    "energy_kj": 642.4,
+    "fat": 7.1,
+    "sat_fat": 3.1,
+    "carbs": 1.1,
+    "sugars": 0.6,
+    "fibre": 0.5,
+    "salt": 0.85,
+    "sodium": 0.34,
+    "protein": 21.0,
+    "fvl_pct": null
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 6,
+    "missing": [
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 6,
+    "estimated": true,
+    "missing": "fvl_pct"
+   }
+  },
+  {
+   "code": "0252873036086",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 512.0,
+    "energy_kj": 2105.6,
+    "fat": 40.0,
+    "sat_fat": 13.0,
+    "carbs": 1.8,
+    "sugars": 0.4,
+    "fibre": null,
+    "salt": 7.7,
+    "sodium": 3.08,
+    "protein": 35.0,
+    "fvl_pct": null
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 36,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 36,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "0291562090855",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 116.0,
+    "energy_kj": 488.8,
+    "fat": 3.7,
+    "sat_fat": 1.5,
+    "carbs": 0.7,
+    "sugars": 0.3,
+    "fibre": null,
+    "salt": 1.7,
+    "sodium": 0.68,
+    "protein": 20.0,
+    "fvl_pct": null
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 8,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 8,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "0292452028804",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 161.0,
+    "energy_kj": 632.1,
+    "fat": 6.7,
+    "sat_fat": 2.7,
+    "carbs": 0.6,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 0.08,
+    "sodium": 0.032,
+    "protein": 22.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": 1,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": 1,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "0292473058842",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 115.0,
+    "energy_kj": 483.5,
+    "fat": 2.5,
+    "sat_fat": 0.8,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 0.13,
+    "sodium": 0.052,
+    "protein": 23.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": -1,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": -1,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "0292475068559",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 114.0,
+    "energy_kj": 479.1,
+    "fat": 3.3,
+    "sat_fat": 1.5,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 0.15,
+    "sodium": 0.06,
+    "protein": 21.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": 0,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": 0,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "16419513",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 150.0,
+    "energy_kj": 624.0,
+    "fat": 10.3,
+    "sat_fat": 4.8,
+    "carbs": 2.9,
+    "sugars": 0.6,
+    "fibre": 0.5,
+    "salt": 0.89,
+    "sodium": 0.356,
+    "protein": 11.4,
+    "fvl_pct": null
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 7,
+    "missing": [
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 7,
+    "estimated": true,
+    "missing": "fvl_pct"
+   }
+  },
+  {
+   "code": "20196677",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 336.0,
+    "energy_kj": 1349.0,
+    "fat": 27.0,
+    "sat_fat": 10.8,
+    "carbs": 1.0,
+    "sugars": 0.5,
+    "fibre": 0.257,
+    "salt": 3.0,
+    "sodium": 1.2,
+    "protein": 22.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 28,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 28,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "20583644",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 113.0,
+    "energy_kj": 476.5,
+    "fat": 3.0,
+    "sat_fat": 1.2,
+    "carbs": 0.1,
+    "sugars": 0.1,
+    "fibre": null,
+    "salt": 0.2,
+    "sodium": 0.08,
+    "protein": 21.4,
+    "fvl_pct": null
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": 0,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": 1,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "2224658051766",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 125.0,
+    "energy_kj": 523.3,
+    "fat": 5.0,
+    "sat_fat": 1.9,
+    "carbs": 1.9,
+    "sugars": 0.7,
+    "fibre": null,
+    "salt": 1.1,
+    "sodium": 0.44,
+    "protein": 18.0,
+    "fvl_pct": null
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 5,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 5,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "2224658063172",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 125.0,
+    "energy_kj": 523.3,
+    "fat": 5.0,
+    "sat_fat": 1.9,
+    "carbs": 1.9,
+    "sugars": 0.0,
+    "fibre": null,
+    "salt": 0.96,
+    "sodium": 0.384,
+    "protein": 18.0,
+    "fvl_pct": null
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 4,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 4,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "2297404044749",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 96.0,
+    "energy_kj": 926.0,
+    "fat": 14.0,
+    "sat_fat": 6.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": null,
+    "salt": 18.0,
+    "sodium": 7.2,
+    "protein": 24.0,
+    "fvl_pct": null
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 27,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 27,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "2303738004332",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 120.0,
+    "energy_kj": 502.4,
+    "fat": 3.7,
+    "sat_fat": 1.9,
+    "carbs": 0.5,
+    "sugars": 0.5,
+    "fibre": null,
+    "salt": 0.2,
+    "sodium": 0.08,
+    "protein": 21.0,
+    "fvl_pct": null
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": 0,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": 1,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "2409285023229",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 135.0,
+    "energy_kj": 566.9,
+    "fat": 4.8,
+    "sat_fat": 1.6,
+    "carbs": 2.9,
+    "sugars": 0.0,
+    "fibre": null,
+    "salt": 0.2,
+    "sodium": 0.08,
+    "protein": 20.0,
+    "fvl_pct": null
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": 0,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": 1,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "2477858039366",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 221.0,
+    "energy_kj": 920.9,
+    "fat": 14.0,
+    "sat_fat": 5.4,
+    "carbs": 0.7,
+    "sugars": 0.7,
+    "fibre": null,
+    "salt": 2.1,
+    "sodium": 0.84,
+    "protein": 23.0,
+    "fvl_pct": 2.5
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 17,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 17,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "2600056058512",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 220.0,
+    "energy_kj": 912.9,
+    "fat": 17.0,
+    "sat_fat": 6.9,
+    "carbs": 0.7,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 0.13,
+    "sodium": 0.052,
+    "protein": 16.0,
+    "fvl_pct": null
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 6,
+    "missing": [
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 6,
+    "estimated": true,
+    "missing": "fvl_pct"
+   }
+  },
+  {
+   "code": "2686719053995",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 181.0,
+    "energy_kj": 1000.2,
+    "fat": 12.1,
+    "sat_fat": 4.6,
+    "carbs": 16.0,
+    "sugars": 1.1,
+    "fibre": null,
+    "salt": 3.2,
+    "sodium": 1.28,
+    "protein": 16.5,
+    "fvl_pct": null
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 21,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 22,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "2689200033520",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 989.0,
+    "energy_kj": 989.4,
+    "fat": 17.0,
+    "sat_fat": 6.6,
+    "carbs": 1.2,
+    "sugars": 0.8,
+    "fibre": null,
+    "salt": 2.8,
+    "sodium": 1.12,
+    "protein": 20.0,
+    "fvl_pct": null
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 21,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 21,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "2845169011096",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 257.0,
+    "energy_kj": 1074.5,
+    "fat": 21.0,
+    "sat_fat": 8.0,
+    "carbs": 0.5,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 2.1,
+    "sodium": 0.84,
+    "protein": 17.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 20,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 20,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3154230068587",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 137.0,
+    "energy_kj": 571.0,
+    "fat": 6.0,
+    "sat_fat": 2.3,
+    "carbs": 0.5,
+    "sugars": 0.5,
+    "fibre": 0.5,
+    "salt": 1.9,
+    "sodium": 0.76,
+    "protein": 20.0,
+    "fvl_pct": 1.8
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 12,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 12,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3257980158208",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 275.0,
+    "energy_kj": 1149.0,
+    "fat": 23.0,
+    "sat_fat": 9.2,
+    "carbs": 0.5,
+    "sugars": 0.5,
+    "fibre": 0.0,
+    "salt": 2.45,
+    "sodium": 0.98,
+    "protein": 17.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 24,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 24,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3265980165256",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 131.0,
+    "energy_kj": 550.9,
+    "fat": 5.7,
+    "sat_fat": 2.2,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 0.09,
+    "sodium": 0.036,
+    "protein": 20.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": 1,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": 1,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3265980310816",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 210.0,
+    "energy_kj": 875.0,
+    "fat": 15.0,
+    "sat_fat": 6.2,
+    "carbs": 3.6,
+    "sugars": 1.1,
+    "fibre": 2.6,
+    "salt": 1.0,
+    "sodium": 0.4,
+    "protein": 14.0,
+    "fvl_pct": 0.6
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 12,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 12,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3265980362167",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 250.4,
+    "energy_kj": 1039.0,
+    "fat": 20.0,
+    "sat_fat": 8.1,
+    "carbs": 2.0,
+    "sugars": 0.0,
+    "fibre": 1.2,
+    "salt": 0.5,
+    "sodium": 0.2,
+    "protein": 15.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 13,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 13,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3270270004375",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 297.0,
+    "energy_kj": 1225.9,
+    "fat": 25.0,
+    "sat_fat": 9.5,
+    "carbs": 2.7,
+    "sugars": 1.0,
+    "fibre": 0.307,
+    "salt": 1.5,
+    "sodium": 0.6,
+    "protein": 15.0,
+    "fvl_pct": 7.0
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 19,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 19,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3270270005068",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 298.0,
+    "energy_kj": 1210.6,
+    "fat": 25.0,
+    "sat_fat": 8.8,
+    "carbs": 2.8,
+    "sugars": 0.4,
+    "fibre": 0.7,
+    "salt": 1.5,
+    "sodium": 0.6,
+    "protein": 14.0,
+    "fvl_pct": 8.2
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 18,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 18,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3270270006164",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 315.0,
+    "energy_kj": 1303.3,
+    "fat": 27.0,
+    "sat_fat": 10.0,
+    "carbs": 2.9,
+    "sugars": 1.1,
+    "fibre": 0.379,
+    "salt": 1.2,
+    "sodium": 0.48,
+    "protein": 15.0,
+    "fvl_pct": 7.0
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 17,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 18,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3270270006645",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 311.0,
+    "energy_kj": 1284.2,
+    "fat": 28.0,
+    "sat_fat": 9.0,
+    "carbs": 1.6,
+    "sugars": 0.7,
+    "fibre": 0.598,
+    "salt": 1.6,
+    "sodium": 0.64,
+    "protein": 13.0,
+    "fvl_pct": 7.1
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 18,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 19,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3273230068561",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 207.0,
+    "energy_kj": 861.0,
+    "fat": 15.0,
+    "sat_fat": 6.2,
+    "carbs": 0.5,
+    "sugars": 0.5,
+    "fibre": 0.5,
+    "salt": 0.22,
+    "sodium": 0.088,
+    "protein": 18.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 7,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 7,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3330180044059",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 302.0,
+    "energy_kj": 1248.8,
+    "fat": 26.4,
+    "sat_fat": 9.0,
+    "carbs": 3.5,
+    "sugars": 0.7,
+    "fibre": null,
+    "salt": 2.0,
+    "sodium": 0.8,
+    "protein": 12.5,
+    "fvl_pct": 1.0
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 20,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 20,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "3350030166229",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 231.0,
+    "energy_kj": 972.0,
+    "fat": 6.5,
+    "sat_fat": 2.8,
+    "carbs": 1.0,
+    "sugars": 1.0,
+    "fibre": null,
+    "salt": 4.3,
+    "sodium": 1.72,
+    "protein": 42.0,
+    "fvl_pct": 0.2
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 24,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 24,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "3449860427683",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 128.7,
+    "energy_kj": 543.0,
+    "fat": 3.5,
+    "sat_fat": 1.3,
+    "carbs": 1.3,
+    "sugars": 1.0,
+    "fibre": 0.0,
+    "salt": 2.692,
+    "sodium": 1.077,
+    "protein": 23.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 15,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 15,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3512690001191",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 238.0,
+    "energy_kj": 1012.0,
+    "fat": 19.0,
+    "sat_fat": 9.0,
+    "carbs": 0.5,
+    "sugars": 0.5,
+    "fibre": 0.853,
+    "salt": 0.92,
+    "sodium": 0.368,
+    "protein": 16.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 15,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 15,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3521921800021",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 150.0,
+    "energy_kj": 689.7,
+    "fat": 7.5,
+    "sat_fat": 0.1,
+    "carbs": 3.2,
+    "sugars": 0.1,
+    "fibre": 0.1,
+    "salt": 2.3,
+    "sodium": 0.92,
+    "protein": 21.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 13,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 13,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3537580706123",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 257.0,
+    "energy_kj": 1066.0,
+    "fat": 21.0,
+    "sat_fat": 8.2,
+    "carbs": 0.5,
+    "sugars": 0.5,
+    "fibre": 0.453,
+    "salt": 1.6,
+    "sodium": 0.64,
+    "protein": 17.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 18,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 19,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3537580708301",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 277.0,
+    "energy_kj": 1148.5,
+    "fat": 23.0,
+    "sat_fat": 9.0,
+    "carbs": 0.5,
+    "sugars": 0.2,
+    "fibre": null,
+    "salt": 1.5,
+    "sodium": 0.6,
+    "protein": 17.0,
+    "fvl_pct": null
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 18,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 18,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "3596710532148",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 133.0,
+    "energy_kj": 559.0,
+    "fat": 5.0,
+    "sat_fat": 1.8,
+    "carbs": 0.5,
+    "sugars": 0.5,
+    "fibre": 0.0,
+    "salt": 0.22,
+    "sodium": 0.088,
+    "protein": 22.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": 1,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": 1,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3661112056261",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 116.0,
+    "energy_kj": 488.0,
+    "fat": 4.4,
+    "sat_fat": 1.5,
+    "carbs": 1.0,
+    "sugars": 1.0,
+    "fibre": null,
+    "salt": 1.8,
+    "sodium": 0.72,
+    "protein": 18.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 8,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 8,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "3700238313398",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 246.0,
+    "energy_kj": 989.5,
+    "fat": 21.0,
+    "sat_fat": 9.3,
+    "carbs": 0.5,
+    "sugars": 0.5,
+    "fibre": null,
+    "salt": 1.5,
+    "sodium": 0.6,
+    "protein": 12.0,
+    "fvl_pct": null
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 18,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 18,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "3760019716428",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 443.0,
+    "energy_kj": 1750.68,
+    "fat": 36.5,
+    "sat_fat": 12.4,
+    "carbs": 0.94,
+    "sugars": 0.94,
+    "fibre": null,
+    "salt": 3.9,
+    "sodium": 1.56,
+    "protein": 22.6,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 34,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 34,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "4056489120803",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 161.0,
+    "energy_kj": 673.0,
+    "fat": 9.0,
+    "sat_fat": 2.7,
+    "carbs": 1.0,
+    "sugars": 0.0,
+    "fibre": null,
+    "salt": 17.0,
+    "sodium": 6.8,
+    "protein": 19.0,
+    "fvl_pct": null
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 24,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 24,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "4056489681793",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 318.0,
+    "energy_kj": 1317.0,
+    "fat": 27.8,
+    "sat_fat": 10.5,
+    "carbs": 0.5,
+    "sugars": 0.2,
+    "fibre": 0.3,
+    "salt": 0.8,
+    "sodium": 0.32,
+    "protein": 16.4,
+    "fvl_pct": 0.5
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 16,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 17,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "4337185527623",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 319.0,
+    "energy_kj": 1319.8,
+    "fat": 24.0,
+    "sat_fat": 12.0,
+    "carbs": 4.4,
+    "sugars": 2.7,
+    "fibre": null,
+    "salt": 1.8,
+    "sodium": 0.72,
+    "protein": 21.0,
+    "fvl_pct": 5.5
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 21,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 21,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "5000169646199",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 190.0,
+    "energy_kj": 797.9,
+    "fat": 11.9,
+    "sat_fat": 4.6,
+    "carbs": 0.5,
+    "sugars": 0.5,
+    "fibre": 0.5,
+    "salt": 0.157,
+    "sodium": 0.063,
+    "protein": 20.3,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 4,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 4,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "5052449451764",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 172.0,
+    "energy_kj": 726.1,
+    "fat": 6.3,
+    "sat_fat": 3.1,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 0.285,
+    "sodium": 0.114,
+    "protein": 29.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 4,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 4,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "5400141391862",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 338.0,
+    "energy_kj": 1395.9,
+    "fat": 25.0,
+    "sat_fat": 11.0,
+    "carbs": 0.7,
+    "sugars": 0.7,
+    "fibre": null,
+    "salt": 3.9,
+    "sodium": 1.56,
+    "protein": 27.0,
+    "fvl_pct": null
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 33,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 33,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "7032069736470",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 192.0,
+    "energy_kj": 801.0,
+    "fat": 12.0,
+    "sat_fat": 5.6,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 0.5,
+    "sodium": 0.2,
+    "protein": 21.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "C",
+   "expected": {
+    "grade": "C",
+    "score": 7,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "C",
+    "score": 7,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "7300206303008",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 300.0,
+    "energy_kj": 1250.0,
+    "fat": 23.0,
+    "sat_fat": 8.3,
+    "carbs": 12.0,
+    "sugars": 2.6,
+    "fibre": null,
+    "salt": 1.9,
+    "sodium": 0.76,
+    "protein": 11.0,
+    "fvl_pct": 0.9
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 20,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 20,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "8004147001816",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 164.0,
+    "energy_kj": 693.8,
+    "fat": 2.9,
+    "sat_fat": 1.5,
+    "carbs": 0.5,
+    "sugars": 0.0,
+    "fibre": null,
+    "salt": 4.2,
+    "sodium": 1.68,
+    "protein": 34.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 23,
+    "missing": [
+     "fibre"
+    ]
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 23,
+    "estimated": true,
+    "missing": "fibre"
+   }
+  },
+  {
+   "code": "8004348122594",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 293.0,
+    "energy_kj": 1214.0,
+    "fat": 25.0,
+    "sat_fat": 8.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 3.1,
+    "sodium": 1.24,
+    "protein": 17.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 25,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 25,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "8007660298725",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 128.0,
+    "energy_kj": 538.6,
+    "fat": 5.0,
+    "sat_fat": 2.0,
+    "carbs": 0.8,
+    "sugars": 0.8,
+    "fibre": null,
+    "salt": 2.1,
+    "sodium": 0.84,
+    "protein": 20.0,
+    "fvl_pct": null
+   },
+   "off_grade": "D",
+   "expected": {
+    "grade": "D",
+    "score": 12,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "D",
+    "score": 12,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "8402001030260",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 269.6,
+    "energy_kj": 1127.5,
+    "fat": 16.0,
+    "sat_fat": 6.7,
+    "carbs": 0.5,
+    "sugars": 0.5,
+    "fibre": null,
+    "salt": 4.425,
+    "sodium": 1.77,
+    "protein": 31.0,
+    "fvl_pct": null
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 29,
+    "missing": [
+     "fibre",
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 29,
+    "estimated": true,
+    "missing": "fibre|fvl_pct"
+   }
+  },
+  {
+   "code": "8410762002358",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 266.0,
+    "energy_kj": 1099.0,
+    "fat": 24.0,
+    "sat_fat": 9.0,
+    "carbs": 1.2,
+    "sugars": 1.2,
+    "fibre": 0.0,
+    "salt": 1.8,
+    "sodium": 0.72,
+    "protein": 11.2,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "E",
+   "expected": {
+    "grade": "E",
+    "score": 19,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "E",
+    "score": 19,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "8480017250827",
+   "category": "red_meat",
+   "nutrients": {
+    "energy_kcal": 218.0,
+    "energy_kj": 927.75,
+    "fat": 16.0,
+    "sat_fat": 2.1,
+    "carbs": 0.75,
+    "sugars": 0.75,
+    "fibre": 0.0,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 19.0,
+    "fvl_pct": null
+   },
+   "off_grade": "B",
+   "expected": {
+    "grade": "B",
+    "score": 2,
+    "missing": [
+     "fvl_pct"
+    ]
+   },
+   "kit_v2": {
+    "grade": "B",
+    "score": 2,
+    "estimated": true,
+    "missing": "fvl_pct"
+   }
+  },
+  {
+   "code": "0041508600057",
+   "category": "water",
+   "nutrients": {
+    "energy_kcal": 0.0,
+    "energy_kj": 0.0,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": null
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": 0,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": 0,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "0850031700680",
+   "category": "water",
+   "nutrients": {
+    "energy_kcal": 0.0,
+    "energy_kj": 0.0,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": null,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": null
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": 0,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": 0,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "20264970",
+   "category": "water",
+   "nutrients": {
+    "energy_kcal": 0.0,
+    "energy_kj": 0.0,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": null,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": 0,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": 0,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "23098237",
+   "category": "water",
+   "nutrients": {
+    "energy_kcal": 1.0,
+    "energy_kj": 3.0,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 0.07,
+    "sodium": 0.028,
+    "protein": 0.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": 0,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": 0,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3162850141665",
+   "category": "water",
+   "nutrients": {
+    "energy_kcal": 0.0,
+    "energy_kj": 0.0,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 0.007,
+    "sodium": 0.0028,
+    "protein": 0.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": 0,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": 0,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3256860700209",
+   "category": "water",
+   "nutrients": {
+    "energy_kcal": 0.0,
+    "energy_kj": 0.0,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 0.014,
+    "sodium": 0.0056,
+    "protein": 0.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": 0,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": 0,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "3448784308672",
+   "category": "water",
+   "nutrients": {
+    "energy_kcal": 0.0,
+    "energy_kj": 0.0,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": 0,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": 0,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "4001754070109",
+   "category": "water",
+   "nutrients": {
+    "energy_kcal": 0.0,
+    "energy_kj": 0.0,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": null,
+    "salt": 13.6,
+    "sodium": 5.44,
+    "protein": 0.0,
+    "fvl_pct": null
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": 0,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": 0,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "4027109007767",
+   "category": "water",
+   "nutrients": {
+    "energy_kcal": 0.0,
+    "energy_kj": 0.0,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": null,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": 0,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": 0,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "40882475",
+   "category": "water",
+   "nutrients": {
+    "energy_kcal": 0.0,
+    "energy_kj": 0.0,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 0.001,
+    "sodium": 0.0003,
+    "protein": 0.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": 0,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": 0,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "4101130002110",
+   "category": "water",
+   "nutrients": {
+    "energy_kcal": 0.0,
+    "energy_kj": 0.0,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 0.008,
+    "sodium": 0.0024,
+    "protein": 0.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": 0,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": 0,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "42104964",
+   "category": "water",
+   "nutrients": {
+    "energy_kcal": 0.0,
+    "energy_kj": 0.0,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": null,
+    "salt": 0.13,
+    "sodium": 0.052,
+    "protein": 0.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": 0,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": 0,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "42143628",
+   "category": "water",
+   "nutrients": {
+    "energy_kcal": 0.0,
+    "energy_kj": 0.0,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": 0,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": 0,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "4741337001983",
+   "category": "water",
+   "nutrients": {
+    "energy_kcal": 17.0,
+    "energy_kj": 71.4,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 4.2,
+    "sugars": 4.2,
+    "fibre": null,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": 0,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": 0,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "5060042350032",
+   "category": "water",
+   "nutrients": {
+    "energy_kcal": 0.0,
+    "energy_kj": 0.0,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 0.007,
+    "sodium": 0.0029,
+    "protein": 0.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": 0,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": 0,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "5065001353505",
+   "category": "water",
+   "nutrients": {
+    "energy_kcal": 0.0,
+    "energy_kj": 0.0,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": null,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": null
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": 0,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": 0,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "5999138201463",
+   "category": "water",
+   "nutrients": {
+    "energy_kcal": 0.0,
+    "energy_kj": 0.0,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": 0,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": 0,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "7610525395067",
+   "category": "water",
+   "nutrients": {
+    "energy_kcal": 0.0,
+    "energy_kj": 0.0,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": 0,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": 0,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "7613035024021",
+   "category": "water",
+   "nutrients": {
+    "energy_kcal": 0.0,
+    "energy_kj": 0.0,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": null,
+    "salt": 0.004,
+    "sodium": 0.0014,
+    "protein": 0.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": 0,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": 0,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "8001050025748",
+   "category": "water",
+   "nutrients": {
+    "energy_kcal": 0.0,
+    "energy_kj": 0.0,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 0.001,
+    "sodium": 0.0002,
+    "protein": 0.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": 0,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": 0,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "8002270015809",
+   "category": "water",
+   "nutrients": {
+    "energy_kcal": 0.0,
+    "energy_kj": 0.0,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 0.078,
+    "sodium": 0.0312,
+    "protein": 0.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": 0,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": 0,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "8410749000629",
+   "category": "water",
+   "nutrients": {
+    "energy_kcal": 0.0,
+    "energy_kj": 0.0,
+    "fat": 0.0,
+    "sat_fat": null,
+    "carbs": 0.0,
+    "sugars": null,
+    "fibre": null,
+    "salt": 0.274,
+    "sodium": 0.1097,
+    "protein": 0.0,
+    "fvl_pct": 0.0
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": 0,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": 0,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "8411547213150",
+   "category": "water",
+   "nutrients": {
+    "energy_kcal": 0.0,
+    "energy_kj": 0.0,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": null
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": 0,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": 0,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "8429359003470",
+   "category": "water",
+   "nutrients": {
+    "energy_kcal": 0.0,
+    "energy_kj": 2035.0,
+    "fat": 55.0,
+    "sat_fat": 0.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": null,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": null
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": 0,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": 0,
+    "estimated": false,
+    "missing": null
+   }
+  },
+  {
+   "code": "8437000663997",
+   "category": "water",
+   "nutrients": {
+    "energy_kcal": 0.0,
+    "energy_kj": 0.0,
+    "fat": 0.0,
+    "sat_fat": 0.0,
+    "carbs": 0.0,
+    "sugars": 0.0,
+    "fibre": 0.0,
+    "salt": 0.0,
+    "sodium": 0.0,
+    "protein": 0.0,
+    "fvl_pct": null
+   },
+   "off_grade": "A",
+   "expected": {
+    "grade": "A",
+    "score": 0,
+    "missing": []
+   },
+   "kit_v2": {
+    "grade": "A",
+    "score": 0,
+    "estimated": false,
+    "missing": null
+   }
+  }
+ ]
+}

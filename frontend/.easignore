@@ -1,0 +1,44 @@
+# Dependencies (EAS installs them during build)
+node_modules/
+
+# Native build artifacts (EAS prebuild recreates these)
+ios/
+android/
+
+# Build output
+dist/
+build-output/
+
+# Expo local cache (regenerated during build)
+.expo/
+
+# Unused source emoji assets (app uses holo_emoji_normalized only)
+src/assets/Holo Emojis/
+
+# Unused nav-icon PNGs (tab bar uses vector icons)
+src/assets/nav-icons/
+
+# Duplicate unused Holo Icons folder (app uses holo-icons/ lowercase)
+src/assets/Holo Icons/
+
+# Dev-only files in emoji assets
+src/assets/holo_emoji_normalized/qa_sheet.png
+src/assets/holo_emoji_normalized/detection_results.json
+src/assets/holo_emoji_normalized/normalization_metrics.json
+src/assets/holo_emoji_normalized/report.csv
+
+# Dev/test files
+*.test.ts
+*.test.tsx
+__tests__/
+.jest/
+coverage/
+
+# Docs
+*.md
+!README.md
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/

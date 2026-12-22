@@ -1,0 +1,3077 @@
+[
+  {
+    "id": "emoji_0001",
+    "filename": "emoji_0001.png",
+    "label": "spoon",
+    "aliases": [
+      "cake",
+      "fork"
+    ],
+    "category": "kitchen_icons",
+    "caption": "a piece of cake with a fork and a spoon",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0002",
+    "filename": "emoji_0002.png",
+    "label": "chocolate",
+    "aliases": [
+      "cake",
+      "frosting"
+    ],
+    "category": "sweets",
+    "caption": "a chocolate cake with a frosting on it",
+    "confidence": 0.9,
+    "flags": []
+  },
+  {
+    "id": "emoji_0003",
+    "filename": "emoji_0003.png",
+    "label": "green",
+    "aliases": [
+      "plant",
+      "bunch",
+      "leaves"
+    ],
+    "category": "other",
+    "caption": "a large green plant with a bunch of leaves",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0004",
+    "filename": "emoji_0004.png",
+    "label": "plate",
+    "aliases": [
+      "food",
+      "cake"
+    ],
+    "category": "prepared_food",
+    "caption": "a plate of food with a piece of cake",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0005",
+    "filename": "emoji_0005.png",
+    "label": "doughnut",
+    "aliases": [
+      "frosted"
+    ],
+    "category": "desserts",
+    "caption": "a white frosted doughnut is on a black background",
+    "confidence": 0.8,
+    "flags": []
+  },
+  {
+    "id": "emoji_0006",
+    "filename": "emoji_0006.png",
+    "label": "broccoli",
+    "aliases": [
+      "meat",
+      "side"
+    ],
+    "category": "vegetables",
+    "caption": "a piece of meat with a side of broccoli on it",
+    "confidence": 0.8,
+    "flags": []
+  },
+  {
+    "id": "emoji_0007",
+    "filename": "emoji_0007.png",
+    "label": "cake",
+    "aliases": [
+      "blue",
+      "frosting"
+    ],
+    "category": "desserts",
+    "caption": "a white cake with a blue and white frosting on it",
+    "confidence": 0.4,
+    "flags": []
+  },
+  {
+    "id": "emoji_0008",
+    "filename": "emoji_0008.png",
+    "label": "green",
+    "aliases": [
+      "yellow",
+      "plant",
+      "stripe"
+    ],
+    "category": "other",
+    "caption": "a green and yellow plant with a yellow and white stripe",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0009",
+    "filename": "emoji_0009.png",
+    "label": "pot",
+    "aliases": [
+      "flower",
+      "green"
+    ],
+    "category": "kitchen_icons",
+    "caption": "a small flower in a green flower pot",
+    "confidence": 0.3,
+    "flags": []
+  },
+  {
+    "id": "emoji_0010",
+    "filename": "emoji_0010.png",
+    "label": "bread",
+    "aliases": [
+      "plate",
+      "food",
+      "carrots"
+    ],
+    "category": "grains",
+    "caption": "a plate of food with carrots and a piece of bread",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0011",
+    "filename": "emoji_0011.png",
+    "label": "plate",
+    "aliases": [
+      "food",
+      "cake"
+    ],
+    "category": "prepared_food",
+    "caption": "a plate of food with some small pieces of cake",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0012",
+    "filename": "emoji_0012.png",
+    "label": "food",
+    "aliases": [
+      "pile",
+      "table"
+    ],
+    "category": "prepared_food",
+    "caption": "a pile of food on a table",
+    "confidence": 0.4,
+    "flags": []
+  },
+  {
+    "id": "emoji_0013",
+    "filename": "emoji_0013.png",
+    "label": "plate",
+    "aliases": [
+      "substance"
+    ],
+    "category": "prepared_food",
+    "caption": "a white plate with a white substance on it",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0014",
+    "filename": "emoji_0014.png",
+    "label": "plate",
+    "aliases": [
+      "food",
+      "fish"
+    ],
+    "category": "prepared_food",
+    "caption": "a plate of food with a fish",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0015",
+    "filename": "emoji_0015.png",
+    "label": "cupcake",
+    "aliases": [
+      "frosting",
+      "top"
+    ],
+    "category": "desserts",
+    "caption": "a white cupcake with a white frosting on top",
+    "confidence": 0.7,
+    "flags": []
+  },
+  {
+    "id": "emoji_0016",
+    "filename": "emoji_0016.png",
+    "label": "house",
+    "aliases": [
+      "blue"
+    ],
+    "category": "other",
+    "caption": "a small house with a blue and white house",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0017",
+    "filename": "emoji_0017.png",
+    "label": "orange",
+    "aliases": [
+      "wood"
+    ],
+    "category": "fruits",
+    "caption": "a small orange is on a piece of wood",
+    "confidence": 0.6,
+    "flags": []
+  },
+  {
+    "id": "emoji_0018",
+    "filename": "emoji_0018.png",
+    "label": "plate",
+    "aliases": [
+      "food",
+      "meat",
+      "vegetables"
+    ],
+    "category": "prepared_food",
+    "caption": "a plate of food with meat and vegetables",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0019",
+    "filename": "emoji_0019.png",
+    "label": "chocolate",
+    "aliases": [
+      "wooden",
+      "table",
+      "topped",
+      "frosted",
+      "frosting"
+    ],
+    "category": "sweets",
+    "caption": "a wooden table topped with a chocolate frosted frosting",
+    "confidence": 0.9,
+    "flags": []
+  },
+  {
+    "id": "emoji_0020",
+    "filename": "emoji_0020.png",
+    "label": "plate",
+    "aliases": [
+      "topped",
+      "bunch",
+      "different",
+      "food"
+    ],
+    "category": "prepared_food",
+    "caption": "a white plate topped with a bunch of different colored food",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0021",
+    "filename": "emoji_0021.png",
+    "label": "green",
+    "aliases": [
+      "plant",
+      "vase"
+    ],
+    "category": "other",
+    "caption": "a green plant is in a green vase",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0022",
+    "filename": "emoji_0022.png",
+    "label": "food",
+    "aliases": [
+      "hanging",
+      "rope"
+    ],
+    "category": "prepared_food",
+    "caption": "a large piece of food is hanging on a rope",
+    "confidence": 0.4,
+    "flags": []
+  },
+  {
+    "id": "emoji_0023",
+    "filename": "emoji_0023.png",
+    "label": "cake",
+    "aliases": [
+      "red",
+      "frosting"
+    ],
+    "category": "desserts",
+    "caption": "a cake with a red and white frosting on it",
+    "confidence": 0.4,
+    "flags": []
+  },
+  {
+    "id": "emoji_0024",
+    "filename": "emoji_0024.png",
+    "label": "hot dog",
+    "aliases": [
+      "hot",
+      "dog",
+      "mustard",
+      "ketchup",
+      "bun"
+    ],
+    "category": "meat",
+    "caption": "a hot dog with mustard and ketchup on a bun",
+    "confidence": 1,
+    "flags": []
+  },
+  {
+    "id": "emoji_0025",
+    "filename": "emoji_0025.png",
+    "label": "green",
+    "aliases": [
+      "plant",
+      "flower"
+    ],
+    "category": "other",
+    "caption": "a large green plant with a flower in it",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0026",
+    "filename": "emoji_0026.png",
+    "label": "plate",
+    "aliases": [
+      "topped",
+      "fish",
+      "vegetables"
+    ],
+    "category": "prepared_food",
+    "caption": "a white plate topped with a fish and vegetables",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0027",
+    "filename": "emoji_0027.png",
+    "label": "glass",
+    "aliases": [
+      "object",
+      "jar"
+    ],
+    "category": "drinks",
+    "caption": "a small black and white object in a glass jar",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0028",
+    "filename": "emoji_0028.png",
+    "label": "broccoli",
+    "aliases": [
+      "cake",
+      "cheese"
+    ],
+    "category": "vegetables",
+    "caption": "a piece of cake with broccoli and cheese on it",
+    "confidence": 0.8,
+    "flags": []
+  },
+  {
+    "id": "emoji_0029",
+    "filename": "emoji_0029.png",
+    "label": "banana",
+    "aliases": [
+      "jar",
+      "food",
+      "spoon"
+    ],
+    "category": "fruits",
+    "caption": "a jar of food with a banana and a spoon",
+    "confidence": 0.6,
+    "flags": []
+  },
+  {
+    "id": "emoji_0030",
+    "filename": "emoji_0030.png",
+    "label": "broccoli",
+    "aliases": [
+      "pile",
+      "green",
+      "table"
+    ],
+    "category": "vegetables",
+    "caption": "a pile of green broccoli on a table",
+    "confidence": 0.8,
+    "flags": []
+  },
+  {
+    "id": "emoji_0031",
+    "filename": "emoji_0031.png",
+    "label": "bottle",
+    "aliases": [],
+    "category": "drinks",
+    "caption": "a white bottle with a black and white background",
+    "confidence": 0.6,
+    "flags": []
+  },
+  {
+    "id": "emoji_0032",
+    "filename": "emoji_0032.png",
+    "label": "food",
+    "aliases": [
+      "item",
+      "sitting",
+      "paper"
+    ],
+    "category": "prepared_food",
+    "caption": "a food item is sitting on a paper",
+    "confidence": 0.4,
+    "flags": []
+  },
+  {
+    "id": "emoji_0033",
+    "filename": "emoji_0033.png",
+    "label": "green",
+    "aliases": [
+      "plant",
+      "stem"
+    ],
+    "category": "other",
+    "caption": "a large green plant with a green stem",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0034",
+    "filename": "emoji_0034.png",
+    "label": "green",
+    "aliases": [
+      "plant",
+      "stem"
+    ],
+    "category": "other",
+    "caption": "a green plant with a green stem",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0035",
+    "filename": "emoji_0035.png",
+    "label": "box",
+    "aliases": [
+      "top"
+    ],
+    "category": "other",
+    "caption": "a box with a box on top of it",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0036",
+    "filename": "emoji_0036.png",
+    "label": "green",
+    "aliases": [
+      "plant",
+      "flower"
+    ],
+    "category": "other",
+    "caption": "a green plant with a green flower in it",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0037",
+    "filename": "emoji_0037.png",
+    "label": "bowl",
+    "aliases": [
+      "food"
+    ],
+    "category": "prepared_food",
+    "caption": "a bowl of food with a bowl of food on it",
+    "confidence": 0.4,
+    "flags": []
+  },
+  {
+    "id": "emoji_0038",
+    "filename": "emoji_0038.png",
+    "label": "hat",
+    "aliases": [
+      "surface"
+    ],
+    "category": "kitchen_icons",
+    "caption": "a white and black hat on a white surface",
+    "confidence": 0.3,
+    "flags": []
+  },
+  {
+    "id": "emoji_0039",
+    "filename": "emoji_0039.png",
+    "label": "broccoli",
+    "aliases": [
+      "cheese",
+      "plate"
+    ],
+    "category": "vegetables",
+    "caption": "a piece of cheese and a piece of broccoli on a plate",
+    "confidence": 0.8,
+    "flags": []
+  },
+  {
+    "id": "emoji_0040",
+    "filename": "emoji_0040.png",
+    "label": "honey",
+    "aliases": [
+      "jar",
+      "table",
+      "top"
+    ],
+    "category": "sweets",
+    "caption": "a jar of honey on a table with a jar of honey on top",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0041",
+    "filename": "emoji_0041.png",
+    "label": "vegetable",
+    "aliases": [
+      "fruit",
+      "table"
+    ],
+    "category": "vegetables",
+    "caption": "a fruit and vegetable on a table",
+    "confidence": 0.9,
+    "flags": []
+  },
+  {
+    "id": "emoji_0042",
+    "filename": "emoji_0042.png",
+    "label": "fruit",
+    "aliases": [
+      "bowl",
+      "dried",
+      "sitting",
+      "table"
+    ],
+    "category": "fruits",
+    "caption": "a bowl of dried fruit sitting on a table",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0043",
+    "filename": "emoji_0043.png",
+    "label": "plate",
+    "aliases": [
+      "green",
+      "bunch",
+      "yellow",
+      "plants"
+    ],
+    "category": "prepared_food",
+    "caption": "a green and white plate with a bunch of green and yellow plants",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0044",
+    "filename": "emoji_0044.png",
+    "label": "fire",
+    "aliases": [
+      "hydrant"
+    ],
+    "category": "other",
+    "caption": "a black and white photo of a black and white fire hydrant",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0045",
+    "filename": "emoji_0045.png",
+    "label": "plant",
+    "aliases": [
+      "green",
+      "leaf"
+    ],
+    "category": "other",
+    "caption": "a plant with a green leaf on it",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0046",
+    "filename": "emoji_0046.png",
+    "label": "orange",
+    "aliases": [
+      "glass",
+      "juice",
+      "slice",
+      "lemon"
+    ],
+    "category": "fruits",
+    "caption": "a glass of orange juice and a slice of lemon",
+    "confidence": 0.6,
+    "flags": []
+  },
+  {
+    "id": "emoji_0047",
+    "filename": "emoji_0047.png",
+    "label": "kite",
+    "aliases": [
+      "air"
+    ],
+    "category": "other",
+    "caption": "a colorful and colorful kite is in the air",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0048",
+    "filename": "emoji_0048.png",
+    "label": "chocolate",
+    "aliases": [
+      "cake",
+      "frosting",
+      "top"
+    ],
+    "category": "sweets",
+    "caption": "a chocolate cake with a frosting on top",
+    "confidence": 0.9,
+    "flags": []
+  },
+  {
+    "id": "emoji_0049",
+    "filename": "emoji_0049.png",
+    "label": "green",
+    "aliases": [
+      "plant",
+      "flower"
+    ],
+    "category": "other",
+    "caption": "a green plant with a green flower in it",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0050",
+    "filename": "emoji_0050.png",
+    "label": "strawberry",
+    "aliases": [
+      "cake",
+      "pink",
+      "frosting",
+      "top"
+    ],
+    "category": "fruits",
+    "caption": "a cake with a pink frosting and a strawberry on top",
+    "confidence": 1,
+    "flags": []
+  },
+  {
+    "id": "emoji_0051",
+    "filename": "emoji_0051.png",
+    "label": "fruit",
+    "aliases": [
+      "cut",
+      "red",
+      "flower"
+    ],
+    "category": "fruits",
+    "caption": "a fruit is cut in half with a red flower in it",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0052",
+    "filename": "emoji_0052.png",
+    "label": "water",
+    "aliases": [
+      "cake",
+      "amount"
+    ],
+    "category": "drinks",
+    "caption": "a small piece of cake with a small amount of water in it",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0053",
+    "filename": "emoji_0053.png",
+    "label": "bowl",
+    "aliases": [
+      "plant",
+      "top"
+    ],
+    "category": "prepared_food",
+    "caption": "a small white bowl with a plant on top of it",
+    "confidence": 0.4,
+    "flags": []
+  },
+  {
+    "id": "emoji_0054",
+    "filename": "emoji_0054.png",
+    "label": "green",
+    "aliases": [
+      "plant",
+      "stem"
+    ],
+    "category": "other",
+    "caption": "a green plant with a green stem",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0055",
+    "filename": "emoji_0055.png",
+    "label": "bread",
+    "aliases": [
+      "plate",
+      "food",
+      "carrots"
+    ],
+    "category": "grains",
+    "caption": "a plate of food with carrots and a piece of bread",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0056",
+    "filename": "emoji_0056.png",
+    "label": "bread",
+    "aliases": [
+      "loaf",
+      "plate"
+    ],
+    "category": "grains",
+    "caption": "a small loaf of bread on a plate",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0057",
+    "filename": "emoji_0057.png",
+    "label": "green",
+    "aliases": [
+      "plant",
+      "bunch",
+      "leaves"
+    ],
+    "category": "other",
+    "caption": "a green plant with a bunch of leaves",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0058",
+    "filename": "emoji_0058.png",
+    "label": "banana",
+    "aliases": [
+      "fruit",
+      "table"
+    ],
+    "category": "fruits",
+    "caption": "a banana and a piece of fruit on a table",
+    "confidence": 0.6,
+    "flags": []
+  },
+  {
+    "id": "emoji_0059",
+    "filename": "emoji_0059.png",
+    "label": "cake",
+    "aliases": [
+      "bird"
+    ],
+    "category": "desserts",
+    "caption": "a piece of cake with a bird on it",
+    "confidence": 0.4,
+    "flags": []
+  },
+  {
+    "id": "emoji_0060",
+    "filename": "emoji_0060.png",
+    "label": "plate",
+    "aliases": [
+      "topped",
+      "cow"
+    ],
+    "category": "prepared_food",
+    "caption": "a white plate topped with a white and black cow",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0061",
+    "filename": "emoji_0061.png",
+    "label": "fruit",
+    "aliases": [
+      "fish"
+    ],
+    "category": "fruits",
+    "caption": "a fish with a piece of fruit on it",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0062",
+    "filename": "emoji_0062.png",
+    "label": "plate",
+    "aliases": [
+      "pair",
+      "donuts"
+    ],
+    "category": "prepared_food",
+    "caption": "a pair of white and black donuts on a white plate",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0063",
+    "filename": "emoji_0063.png",
+    "label": "bird",
+    "aliases": [
+      "sitting",
+      "table"
+    ],
+    "category": "other",
+    "caption": "a white and black bird sitting on a table",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0064",
+    "filename": "emoji_0064.png",
+    "label": "cake",
+    "aliases": [
+      "bunch",
+      "frosting"
+    ],
+    "category": "desserts",
+    "caption": "a cake with a bunch of frosting on it",
+    "confidence": 0.4,
+    "flags": []
+  },
+  {
+    "id": "emoji_0065",
+    "filename": "emoji_0065.png",
+    "label": "broccoli",
+    "aliases": [
+      "green",
+      "plant",
+      "frosting"
+    ],
+    "category": "vegetables",
+    "caption": "a green and white broccoli plant with a white frosting",
+    "confidence": 0.8,
+    "flags": []
+  },
+  {
+    "id": "emoji_0066",
+    "filename": "emoji_0066.png",
+    "label": "pot",
+    "aliases": [
+      "red",
+      "flower",
+      "blue"
+    ],
+    "category": "kitchen_icons",
+    "caption": "a large red flower in a blue and white flower pot",
+    "confidence": 0.3,
+    "flags": []
+  },
+  {
+    "id": "emoji_0067",
+    "filename": "emoji_0067.png",
+    "label": "sandwich",
+    "aliases": [
+      "pickle"
+    ],
+    "category": "fast_food",
+    "caption": "a sandwich with a pickle on it",
+    "confidence": 0.8,
+    "flags": []
+  },
+  {
+    "id": "emoji_0068",
+    "filename": "emoji_0068.png",
+    "label": "yellow",
+    "aliases": [
+      "cloth",
+      "bunch",
+      "stuff"
+    ],
+    "category": "other",
+    "caption": "a large yellow and white cloth with a bunch of yellow and white stuff on it",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0069",
+    "filename": "emoji_0069.png",
+    "label": "plate",
+    "aliases": [
+      "meat"
+    ],
+    "category": "prepared_food",
+    "caption": "a large piece of meat on a white plate",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0070",
+    "filename": "emoji_0070.png",
+    "label": "plate",
+    "aliases": [
+      "food",
+      "table"
+    ],
+    "category": "prepared_food",
+    "caption": "a plate of food on a table",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0071",
+    "filename": "emoji_0071.png",
+    "label": "bread",
+    "aliases": [
+      "slice",
+      "cut",
+      "out"
+    ],
+    "category": "grains",
+    "caption": "a piece of bread with a slice cut out of it",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0072",
+    "filename": "emoji_0072.png",
+    "label": "plate",
+    "aliases": [
+      "topped",
+      "bunch",
+      "different",
+      "types",
+      "vegetables"
+    ],
+    "category": "prepared_food",
+    "caption": "a white plate topped with a bunch of different types of vegetables",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0073",
+    "filename": "emoji_0073.png",
+    "label": "bread",
+    "aliases": [
+      "loaf",
+      "cake",
+      "top"
+    ],
+    "category": "grains",
+    "caption": "a small loaf of bread with a small piece of cake on top",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0074",
+    "filename": "emoji_0074.png",
+    "label": "broccoli",
+    "aliases": [
+      "pile",
+      "table"
+    ],
+    "category": "vegetables",
+    "caption": "a pile of broccoli on a table",
+    "confidence": 0.8,
+    "flags": []
+  },
+  {
+    "id": "emoji_0075",
+    "filename": "emoji_0075.png",
+    "label": "red",
+    "aliases": [
+      "suitcase",
+      "sitting",
+      "top",
+      "wall"
+    ],
+    "category": "other",
+    "caption": "a red suitcase sitting on top of a white wall",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0076",
+    "filename": "emoji_0076.png",
+    "label": "plate",
+    "aliases": [
+      "food",
+      "fish"
+    ],
+    "category": "prepared_food",
+    "caption": "a plate of food with a fish",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0077",
+    "filename": "emoji_0077.png",
+    "label": "sandwich",
+    "aliases": [
+      "plate",
+      "food",
+      "cut"
+    ],
+    "category": "fast_food",
+    "caption": "a plate of food with a cut in half sandwich",
+    "confidence": 0.8,
+    "flags": []
+  },
+  {
+    "id": "emoji_0078",
+    "filename": "emoji_0078.png",
+    "label": "cloth",
+    "aliases": [
+      "bunch",
+      "yarn"
+    ],
+    "category": "other",
+    "caption": "a white cloth with a bunch of white yarn on it",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0079",
+    "filename": "emoji_0079.png",
+    "label": "plate",
+    "aliases": [
+      "meat",
+      "vegetables"
+    ],
+    "category": "prepared_food",
+    "caption": "a meat and vegetables are on a plate",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0080",
+    "filename": "emoji_0080.png",
+    "label": "pizza",
+    "aliases": [
+      "lot",
+      "toppings"
+    ],
+    "category": "fast_food",
+    "caption": "a pizza with a lot of toppings on it",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0081",
+    "filename": "emoji_0081.png",
+    "label": "honey",
+    "aliases": [
+      "jar",
+      "cake"
+    ],
+    "category": "sweets",
+    "caption": "a jar of honey and a piece of cake",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0082",
+    "filename": "emoji_0082.png",
+    "label": "plate",
+    "aliases": [
+      "meat",
+      "fork"
+    ],
+    "category": "prepared_food",
+    "caption": "a piece of meat with a fork on a plate",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0083",
+    "filename": "emoji_0083.png",
+    "label": "chocolate",
+    "aliases": [
+      "frosted",
+      "doughnut",
+      "frosting"
+    ],
+    "category": "sweets",
+    "caption": "a chocolate frosted doughnut with a chocolate frosting on it",
+    "confidence": 0.9,
+    "flags": []
+  },
+  {
+    "id": "emoji_0084",
+    "filename": "emoji_0084.png",
+    "label": "cake",
+    "aliases": [
+      "flower"
+    ],
+    "category": "desserts",
+    "caption": "a small piece of cake with a flower on it",
+    "confidence": 0.4,
+    "flags": []
+  },
+  {
+    "id": "emoji_0085",
+    "filename": "emoji_0085.png",
+    "label": "fruit",
+    "aliases": [
+      "bowl"
+    ],
+    "category": "fruits",
+    "caption": "a bowl of fruit with a small piece of fruit",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0086",
+    "filename": "emoji_0086.png",
+    "label": "cake",
+    "aliases": [
+      "frosted"
+    ],
+    "category": "desserts",
+    "caption": "a black and white photo of a white frosted cake",
+    "confidence": 0.4,
+    "flags": []
+  },
+  {
+    "id": "emoji_0087",
+    "filename": "emoji_0087.png",
+    "label": "apple",
+    "aliases": [
+      "red"
+    ],
+    "category": "fruits",
+    "caption": "a red apple is on a red apple",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0088",
+    "filename": "emoji_0088.png",
+    "label": "fruit",
+    "aliases": [
+      "glass",
+      "jar"
+    ],
+    "category": "fruits",
+    "caption": "a glass jar with a piece of fruit in it",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0089",
+    "filename": "emoji_0089.png",
+    "label": "coffee",
+    "aliases": [
+      "plate",
+      "food",
+      "cup",
+      "spoon"
+    ],
+    "category": "drinks",
+    "caption": "a plate of food with a cup of coffee and a spoon",
+    "confidence": 0.6,
+    "flags": []
+  },
+  {
+    "id": "emoji_0090",
+    "filename": "emoji_0090.png",
+    "label": "food",
+    "aliases": [
+      "table"
+    ],
+    "category": "prepared_food",
+    "caption": "a small white piece of food on a table",
+    "confidence": 0.4,
+    "flags": []
+  },
+  {
+    "id": "emoji_0091",
+    "filename": "emoji_0091.png",
+    "label": "yellow",
+    "aliases": [
+      "frisbee",
+      "sticking",
+      "out",
+      "cloth"
+    ],
+    "category": "other",
+    "caption": "a yellow and black frisbee sticking out of a yellow cloth",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0092",
+    "filename": "emoji_0092.png",
+    "label": "orange",
+    "aliases": [
+      "striped",
+      "fish",
+      "beach"
+    ],
+    "category": "fruits",
+    "caption": "a large orange and white striped fish on a beach",
+    "confidence": 0.6,
+    "flags": []
+  },
+  {
+    "id": "emoji_0093",
+    "filename": "emoji_0093.png",
+    "label": "close",
+    "aliases": [
+      "up",
+      "plant",
+      "green",
+      "leaves"
+    ],
+    "category": "other",
+    "caption": "a close up picture of a plant with green leaves",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0094",
+    "filename": "emoji_0094.png",
+    "label": "object",
+    "aliases": [
+      "sitting",
+      "table"
+    ],
+    "category": "other",
+    "caption": "a white and black colored object sitting on a table",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0095",
+    "filename": "emoji_0095.png",
+    "label": "spoon",
+    "aliases": [
+      "frying",
+      "pan"
+    ],
+    "category": "kitchen_icons",
+    "caption": "a frying pan with a frying pan with a frying pan with a frying pan with a spoon",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0096",
+    "filename": "emoji_0096.png",
+    "label": "fish",
+    "aliases": [
+      "mouth"
+    ],
+    "category": "fish",
+    "caption": "a fish with a fish in it's mouth",
+    "confidence": 0.4,
+    "flags": []
+  },
+  {
+    "id": "emoji_0097",
+    "filename": "emoji_0097.png",
+    "label": "broccoli",
+    "aliases": [
+      "close",
+      "up",
+      "plant"
+    ],
+    "category": "vegetables",
+    "caption": "a close up picture of a broccoli plant",
+    "confidence": 0.8,
+    "flags": []
+  },
+  {
+    "id": "emoji_0098",
+    "filename": "emoji_0098.png",
+    "label": "blue",
+    "aliases": [
+      "striped",
+      "green",
+      "plants"
+    ],
+    "category": "other",
+    "caption": "two blue and white striped and green plants",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0099",
+    "filename": "emoji_0099.png",
+    "label": "broccoli",
+    "aliases": [
+      "cake",
+      "slice"
+    ],
+    "category": "vegetables",
+    "caption": "a piece of cake with a slice of broccoli on it",
+    "confidence": 0.8,
+    "flags": []
+  },
+  {
+    "id": "emoji_0100",
+    "filename": "emoji_0100.png",
+    "label": "food",
+    "aliases": [
+      "pile",
+      "table"
+    ],
+    "category": "prepared_food",
+    "caption": "a pile of food on a table",
+    "confidence": 0.4,
+    "flags": []
+  },
+  {
+    "id": "emoji_0101",
+    "filename": "emoji_0101.png",
+    "label": "bottle",
+    "aliases": [
+      "bowl",
+      "fruit",
+      "water"
+    ],
+    "category": "drinks",
+    "caption": "a small bowl of fruit with a bottle of water",
+    "confidence": 0.6,
+    "flags": []
+  },
+  {
+    "id": "emoji_0102",
+    "filename": "emoji_0102.png",
+    "label": "plate",
+    "aliases": [
+      "food"
+    ],
+    "category": "prepared_food",
+    "caption": "a piece of food on a plate",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0103",
+    "filename": "emoji_0103.png",
+    "label": "plate",
+    "aliases": [
+      "meat"
+    ],
+    "category": "prepared_food",
+    "caption": "a piece of meat on a white plate",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0104",
+    "filename": "emoji_0104.png",
+    "label": "orange",
+    "aliases": [
+      "glass",
+      "juice",
+      "slice"
+    ],
+    "category": "fruits",
+    "caption": "a glass of orange juice and a slice of orange",
+    "confidence": 0.6,
+    "flags": []
+  },
+  {
+    "id": "emoji_0105",
+    "filename": "emoji_0105.png",
+    "label": "close",
+    "aliases": [
+      "up",
+      "green",
+      "plant"
+    ],
+    "category": "other",
+    "caption": "a close up of a close up of a green plant",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0106",
+    "filename": "emoji_0106.png",
+    "label": "food",
+    "aliases": [
+      "sitting",
+      "table"
+    ],
+    "category": "prepared_food",
+    "caption": "a small piece of food is sitting on a table",
+    "confidence": 0.4,
+    "flags": []
+  },
+  {
+    "id": "emoji_0107",
+    "filename": "emoji_0107.png",
+    "label": "object",
+    "aliases": [
+      "middle",
+      "blue"
+    ],
+    "category": "other",
+    "caption": "a white object is in the middle of a blue object",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0108",
+    "filename": "emoji_0108.png",
+    "label": "orange",
+    "aliases": [
+      "sitting",
+      "top",
+      "green",
+      "plant"
+    ],
+    "category": "fruits",
+    "caption": "a small orange sitting on top of a green plant",
+    "confidence": 0.6,
+    "flags": []
+  },
+  {
+    "id": "emoji_0109",
+    "filename": "emoji_0109.png",
+    "label": "pile",
+    "aliases": [
+      "different",
+      "donuts",
+      "surface"
+    ],
+    "category": "other",
+    "caption": "a pile of different colored donuts on a white surface",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0110",
+    "filename": "emoji_0110.png",
+    "label": "bowl",
+    "aliases": [
+      "pot",
+      "plant",
+      "food"
+    ],
+    "category": "prepared_food",
+    "caption": "a small pot with a plant and a small bowl of food",
+    "confidence": 0.4,
+    "flags": []
+  },
+  {
+    "id": "emoji_0111",
+    "filename": "emoji_0111.png",
+    "label": "green",
+    "aliases": [],
+    "category": "other",
+    "caption": "a green and white green and white green and white green and white green and white green and white",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0112",
+    "filename": "emoji_0112.png",
+    "label": "pile",
+    "aliases": [
+      "doughnuts",
+      "table"
+    ],
+    "category": "other",
+    "caption": "a pile of doughnuts on a table",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0113",
+    "filename": "emoji_0113.png",
+    "label": "bowl",
+    "aliases": [
+      "green",
+      "flower"
+    ],
+    "category": "prepared_food",
+    "caption": "a green and white flower in a green and white bowl",
+    "confidence": 0.4,
+    "flags": []
+  },
+  {
+    "id": "emoji_0114",
+    "filename": "emoji_0114.png",
+    "label": "plate",
+    "aliases": [
+      "red",
+      "cake",
+      "sitting",
+      "top"
+    ],
+    "category": "prepared_food",
+    "caption": "a red and white cake sitting on top of a red and white plate",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0115",
+    "filename": "emoji_0115.png",
+    "label": "jewelry",
+    "aliases": [
+      "wood"
+    ],
+    "category": "other",
+    "caption": "a piece of jewelry with a piece of wood on it",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0116",
+    "filename": "emoji_0116.png",
+    "label": "plate",
+    "aliases": [
+      "stuffed",
+      "animal"
+    ],
+    "category": "prepared_food",
+    "caption": "a stuffed animal is on a white plate",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0117",
+    "filename": "emoji_0117.png",
+    "label": "meat",
+    "aliases": [
+      "side",
+      "vegetables"
+    ],
+    "category": "meat",
+    "caption": "a large piece of meat with a side of vegetables",
+    "confidence": 0.4,
+    "flags": []
+  },
+  {
+    "id": "emoji_0118",
+    "filename": "emoji_0118.png",
+    "label": "plate",
+    "aliases": [
+      "topped",
+      "green",
+      "looking",
+      "food"
+    ],
+    "category": "prepared_food",
+    "caption": "a white plate topped with a white and green looking food",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0119",
+    "filename": "emoji_0119.png",
+    "label": "bowl",
+    "aliases": [
+      "green",
+      "plants"
+    ],
+    "category": "prepared_food",
+    "caption": "a white bowl with some green plants on it",
+    "confidence": 0.4,
+    "flags": []
+  },
+  {
+    "id": "emoji_0120",
+    "filename": "emoji_0120.png",
+    "label": "pile",
+    "aliases": [
+      "dried",
+      "up",
+      "plants",
+      "table"
+    ],
+    "category": "other",
+    "caption": "a pile of dried up plants on a table",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0121",
+    "filename": "emoji_0121.png",
+    "label": "plate",
+    "aliases": [
+      "bunch",
+      "different",
+      "types",
+      "food"
+    ],
+    "category": "prepared_food",
+    "caption": "a white plate with a bunch of different types of food",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0122",
+    "filename": "emoji_0122.png",
+    "label": "french fries",
+    "aliases": [
+      "hamburger",
+      "side",
+      "french",
+      "fries"
+    ],
+    "category": "fast_food",
+    "caption": "a large hamburger with a side of french fries",
+    "confidence": 1,
+    "flags": []
+  },
+  {
+    "id": "emoji_0123",
+    "filename": "emoji_0123.png",
+    "label": "cake",
+    "aliases": [
+      "red",
+      "frosting",
+      "top"
+    ],
+    "category": "desserts",
+    "caption": "a cake with a red and white frosting on top",
+    "confidence": 0.4,
+    "flags": []
+  },
+  {
+    "id": "emoji_0124",
+    "filename": "emoji_0124.png",
+    "label": "food",
+    "aliases": [
+      "sitting",
+      "table"
+    ],
+    "category": "prepared_food",
+    "caption": "a small piece of food is sitting on a table",
+    "confidence": 0.4,
+    "flags": []
+  },
+  {
+    "id": "emoji_0125",
+    "filename": "emoji_0125.png",
+    "label": "towel",
+    "aliases": [
+      "sitting",
+      "surface"
+    ],
+    "category": "other",
+    "caption": "a white towel is sitting on a white surface",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0126",
+    "filename": "emoji_0126.png",
+    "label": "fish",
+    "aliases": [
+      "side",
+      "vegetables"
+    ],
+    "category": "fish",
+    "caption": "a fish with a side of vegetables on it",
+    "confidence": 0.4,
+    "flags": []
+  },
+  {
+    "id": "emoji_0127",
+    "filename": "emoji_0127.png",
+    "label": "pile",
+    "aliases": [
+      "green",
+      "vegetables",
+      "table"
+    ],
+    "category": "other",
+    "caption": "a pile of green vegetables on a table",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0128",
+    "filename": "emoji_0128.png",
+    "label": "honey",
+    "aliases": [
+      "jar",
+      "coca",
+      "cola"
+    ],
+    "category": "sweets",
+    "caption": "a jar of honey and a small jar of coca cola",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0129",
+    "filename": "emoji_0129.png",
+    "label": "food",
+    "aliases": [
+      "pile",
+      "table"
+    ],
+    "category": "prepared_food",
+    "caption": "a pile of food on a table",
+    "confidence": 0.4,
+    "flags": []
+  },
+  {
+    "id": "emoji_0130",
+    "filename": "emoji_0130.png",
+    "label": "orange",
+    "aliases": [
+      "red",
+      "fruit",
+      "top"
+    ],
+    "category": "fruits",
+    "caption": "a large red and white fruit with a small orange on top",
+    "confidence": 0.6,
+    "flags": []
+  },
+  {
+    "id": "emoji_0131",
+    "filename": "emoji_0131.png",
+    "label": "plate",
+    "aliases": [
+      "red",
+      "flower"
+    ],
+    "category": "prepared_food",
+    "caption": "a red and white plate with a red and white flower",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0132",
+    "filename": "emoji_0132.png",
+    "label": "plate",
+    "aliases": [
+      "food",
+      "flower"
+    ],
+    "category": "prepared_food",
+    "caption": "a plate of food with a flower on it",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0133",
+    "filename": "emoji_0133.png",
+    "label": "pot",
+    "aliases": [
+      "green",
+      "flower"
+    ],
+    "category": "kitchen_icons",
+    "caption": "a green flower in a green flower pot",
+    "confidence": 0.3,
+    "flags": []
+  },
+  {
+    "id": "emoji_0134",
+    "filename": "emoji_0134.png",
+    "label": "plate",
+    "aliases": [
+      "meat"
+    ],
+    "category": "prepared_food",
+    "caption": "a large piece of meat on a white plate",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0135",
+    "filename": "emoji_0135.png",
+    "label": "painting",
+    "aliases": [
+      "dragon",
+      "clock"
+    ],
+    "category": "other",
+    "caption": "a painting of a dragon with a clock on it",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0136",
+    "filename": "emoji_0136.png",
+    "label": "ice cream",
+    "aliases": [
+      "plate",
+      "topped",
+      "strawberry",
+      "ice",
+      "cream"
+    ],
+    "category": "dairy",
+    "caption": "a white plate topped with a strawberry ice cream",
+    "confidence": 1,
+    "flags": []
+  },
+  {
+    "id": "emoji_0137",
+    "filename": "emoji_0137.png",
+    "label": "plate",
+    "aliases": [
+      "food"
+    ],
+    "category": "prepared_food",
+    "caption": "a large piece of food on a plate",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0138",
+    "filename": "emoji_0138.png",
+    "label": "banana",
+    "aliases": [
+      "plate",
+      "food",
+      "fruit"
+    ],
+    "category": "fruits",
+    "caption": "a plate of food with fruit and a banana",
+    "confidence": 0.6,
+    "flags": []
+  },
+  {
+    "id": "emoji_0139",
+    "filename": "emoji_0139.png",
+    "label": "strawberry",
+    "aliases": [
+      "plate",
+      "topped",
+      "banana"
+    ],
+    "category": "fruits",
+    "caption": "a white plate topped with a strawberry and a banana",
+    "confidence": 1,
+    "flags": []
+  },
+  {
+    "id": "emoji_0140",
+    "filename": "emoji_0140.png",
+    "label": "broccoli",
+    "aliases": [
+      "pile",
+      "green",
+      "table"
+    ],
+    "category": "vegetables",
+    "caption": "a pile of green broccoli on a table",
+    "confidence": 0.8,
+    "flags": []
+  },
+  {
+    "id": "emoji_0141",
+    "filename": "emoji_0141.png",
+    "label": "green",
+    "aliases": [
+      "bird",
+      "standing",
+      "middle",
+      "tree"
+    ],
+    "category": "other",
+    "caption": "a large, green, black and white bird is standing in the middle of a tree",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0142",
+    "filename": "emoji_0142.png",
+    "label": "fish",
+    "aliases": [
+      "bunch",
+      "vegetables"
+    ],
+    "category": "fish",
+    "caption": "a large fish with a bunch of vegetables on it",
+    "confidence": 0.4,
+    "flags": []
+  },
+  {
+    "id": "emoji_0143",
+    "filename": "emoji_0143.png",
+    "label": "hot dog",
+    "aliases": [
+      "plate",
+      "food",
+      "hot",
+      "dog",
+      "vegetables"
+    ],
+    "category": "meat",
+    "caption": "a plate of food with a hot dog and some vegetables",
+    "confidence": 1,
+    "flags": []
+  },
+  {
+    "id": "emoji_0144",
+    "filename": "emoji_0144.png",
+    "label": "cake",
+    "aliases": [
+      "frosting"
+    ],
+    "category": "desserts",
+    "caption": "a cake with a white frosting on it",
+    "confidence": 0.4,
+    "flags": []
+  },
+  {
+    "id": "emoji_0145",
+    "filename": "emoji_0145.png",
+    "label": "apple",
+    "aliases": [
+      "fruit",
+      "cut"
+    ],
+    "category": "fruits",
+    "caption": "a fruit with a cut in half apple on it",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0146",
+    "filename": "emoji_0146.png",
+    "label": "food",
+    "aliases": [],
+    "category": "prepared_food",
+    "caption": "a small piece of food is on a black background",
+    "confidence": 0.4,
+    "flags": []
+  },
+  {
+    "id": "emoji_0147",
+    "filename": "emoji_0147.png",
+    "label": "food",
+    "aliases": [
+      "surface"
+    ],
+    "category": "prepared_food",
+    "caption": "a large piece of food on a black surface",
+    "confidence": 0.4,
+    "flags": []
+  },
+  {
+    "id": "emoji_0148",
+    "filename": "emoji_0148.png",
+    "label": "plate",
+    "aliases": [
+      "food"
+    ],
+    "category": "prepared_food",
+    "caption": "a piece of food that is on a plate",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0149",
+    "filename": "emoji_0149.png",
+    "label": "green",
+    "aliases": [
+      "plant",
+      "leaf"
+    ],
+    "category": "other",
+    "caption": "a green plant with a green leaf on it",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0150",
+    "filename": "emoji_0150.png",
+    "label": "cake",
+    "aliases": [
+      "bowl",
+      "filled"
+    ],
+    "category": "desserts",
+    "caption": "a white bowl filled with a piece of cake",
+    "confidence": 0.4,
+    "flags": []
+  },
+  {
+    "id": "emoji_0151",
+    "filename": "emoji_0151.png",
+    "label": "pizza",
+    "aliases": [
+      "slices",
+      "paper",
+      "plate"
+    ],
+    "category": "fast_food",
+    "caption": "two slices of pizza on a paper plate",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0152",
+    "filename": "emoji_0152.png",
+    "label": "banana",
+    "aliases": [
+      "sitting",
+      "peel"
+    ],
+    "category": "fruits",
+    "caption": "a banana is sitting on a banana peel",
+    "confidence": 0.6,
+    "flags": []
+  },
+  {
+    "id": "emoji_0153",
+    "filename": "emoji_0153.png",
+    "label": "object",
+    "aliases": [
+      "top"
+    ],
+    "category": "other",
+    "caption": "a black and white object with a black top",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0154",
+    "filename": "emoji_0154.png",
+    "label": "coffee",
+    "aliases": [
+      "cup",
+      "green",
+      "flower"
+    ],
+    "category": "drinks",
+    "caption": "a cup of coffee with a green flower in it",
+    "confidence": 0.6,
+    "flags": []
+  },
+  {
+    "id": "emoji_0155",
+    "filename": "emoji_0155.png",
+    "label": "green",
+    "aliases": [
+      "plant",
+      "top"
+    ],
+    "category": "other",
+    "caption": "a large green plant with a green top",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0156",
+    "filename": "emoji_0156.png",
+    "label": "cheese",
+    "aliases": [
+      "covered"
+    ],
+    "category": "dairy",
+    "caption": "a cheese covered cheese covered cheese covered cheese",
+    "confidence": 0.6,
+    "flags": []
+  },
+  {
+    "id": "emoji_0157",
+    "filename": "emoji_0157.png",
+    "label": "cake",
+    "aliases": [
+      "flower"
+    ],
+    "category": "desserts",
+    "caption": "a large white cake with a flower on it",
+    "confidence": 0.4,
+    "flags": []
+  },
+  {
+    "id": "emoji_0158",
+    "filename": "emoji_0158.png",
+    "label": "object",
+    "aliases": [
+      "air"
+    ],
+    "category": "other",
+    "caption": "a large white object is in the air",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0159",
+    "filename": "emoji_0159.png",
+    "label": "plant",
+    "aliases": [
+      "bunch",
+      "leaves"
+    ],
+    "category": "other",
+    "caption": "a plant with a bunch of leaves on it",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0160",
+    "filename": "emoji_0160.png",
+    "label": "sandwich",
+    "aliases": [
+      "side",
+      "lettuce",
+      "cheese"
+    ],
+    "category": "fast_food",
+    "caption": "a sandwich with a side of lettuce and a side of cheese",
+    "confidence": 0.8,
+    "flags": []
+  },
+  {
+    "id": "emoji_0161",
+    "filename": "emoji_0161.png",
+    "label": "coffee",
+    "aliases": [
+      "cup",
+      "green",
+      "flower"
+    ],
+    "category": "drinks",
+    "caption": "a cup of coffee with a green flower in it",
+    "confidence": 0.6,
+    "flags": []
+  },
+  {
+    "id": "emoji_0162",
+    "filename": "emoji_0162.png",
+    "label": "green",
+    "aliases": [
+      "yellow"
+    ],
+    "category": "other",
+    "caption": "a green and yellow green and yellow green and yellow green and yellow green and yellow green and yellow",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0163",
+    "filename": "emoji_0163.png",
+    "label": "food",
+    "aliases": [
+      "surface"
+    ],
+    "category": "prepared_food",
+    "caption": "a small white piece of food on a white surface",
+    "confidence": 0.4,
+    "flags": []
+  },
+  {
+    "id": "emoji_0164",
+    "filename": "emoji_0164.png",
+    "label": "fish",
+    "aliases": [],
+    "category": "fish",
+    "caption": "a fish with a fish in it",
+    "confidence": 0.4,
+    "flags": []
+  },
+  {
+    "id": "emoji_0165",
+    "filename": "emoji_0165.png",
+    "label": "hot dog",
+    "aliases": [
+      "plate",
+      "food",
+      "hot",
+      "dog"
+    ],
+    "category": "meat",
+    "caption": "a large plate of food with a hot dog in it",
+    "confidence": 1,
+    "flags": []
+  },
+  {
+    "id": "emoji_0166",
+    "filename": "emoji_0166.png",
+    "label": "pile",
+    "aliases": [
+      "green",
+      "yellow",
+      "vegetables",
+      "table"
+    ],
+    "category": "other",
+    "caption": "a pile of green and yellow vegetables on a table",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0167",
+    "filename": "emoji_0167.png",
+    "label": "object",
+    "aliases": [
+      "being",
+      "held"
+    ],
+    "category": "other",
+    "caption": "a large object is being held in a black and white photo",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0168",
+    "filename": "emoji_0168.png",
+    "label": "fish",
+    "aliases": [
+      "food"
+    ],
+    "category": "fish",
+    "caption": "a piece of food with a fish in it",
+    "confidence": 0.4,
+    "flags": []
+  },
+  {
+    "id": "emoji_0169",
+    "filename": "emoji_0169.png",
+    "label": "cloth",
+    "aliases": [
+      "bunch",
+      "yarn"
+    ],
+    "category": "other",
+    "caption": "a white cloth with a bunch of white yarn",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0170",
+    "filename": "emoji_0170.png",
+    "label": "chocolate",
+    "aliases": [
+      "pair",
+      "cake",
+      "couple",
+      "frosting"
+    ],
+    "category": "sweets",
+    "caption": "a pair of chocolate cake with a couple of chocolate frosting",
+    "confidence": 0.9,
+    "flags": []
+  },
+  {
+    "id": "emoji_0171",
+    "filename": "emoji_0171.png",
+    "label": "bottle",
+    "aliases": [
+      "jar",
+      "plant"
+    ],
+    "category": "drinks",
+    "caption": "a small jar of a plant with a small bottle",
+    "confidence": 0.6,
+    "flags": []
+  },
+  {
+    "id": "emoji_0172",
+    "filename": "emoji_0172.png",
+    "label": "row",
+    "aliases": [
+      "pink",
+      "cupcakes",
+      "table"
+    ],
+    "category": "other",
+    "caption": "a row of pink and white cupcakes on a table",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0173",
+    "filename": "emoji_0173.png",
+    "label": "apple",
+    "aliases": [
+      "red",
+      "green",
+      "flower"
+    ],
+    "category": "fruits",
+    "caption": "a red and green apple with a red flower in it",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0174",
+    "filename": "emoji_0174.png",
+    "label": "plate",
+    "aliases": [
+      "cake"
+    ],
+    "category": "prepared_food",
+    "caption": "a piece of cake on a plate",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0175",
+    "filename": "emoji_0175.png",
+    "label": "chocolate",
+    "aliases": [
+      "cake",
+      "frosting",
+      "top"
+    ],
+    "category": "sweets",
+    "caption": "a chocolate cake with a frosting on top",
+    "confidence": 0.9,
+    "flags": []
+  },
+  {
+    "id": "emoji_0176",
+    "filename": "emoji_0176.png",
+    "label": "red",
+    "aliases": [
+      "vase",
+      "flower",
+      "inside"
+    ],
+    "category": "other",
+    "caption": "a red and white vase with a red flower inside",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0177",
+    "filename": "emoji_0177.png",
+    "label": "sandwich",
+    "aliases": [
+      "pickle",
+      "top"
+    ],
+    "category": "fast_food",
+    "caption": "a sandwich with a pickle on top of it",
+    "confidence": 0.8,
+    "flags": []
+  },
+  {
+    "id": "emoji_0178",
+    "filename": "emoji_0178.png",
+    "label": "bottle",
+    "aliases": [
+      "red",
+      "liquid"
+    ],
+    "category": "drinks",
+    "caption": "a red and white bottle of red liquid",
+    "confidence": 0.6,
+    "flags": []
+  },
+  {
+    "id": "emoji_0179",
+    "filename": "emoji_0179.png",
+    "label": "chocolate",
+    "aliases": [
+      "cake",
+      "knife",
+      "sticking",
+      "out"
+    ],
+    "category": "sweets",
+    "caption": "a chocolate cake with a knife sticking out of it",
+    "confidence": 0.9,
+    "flags": []
+  },
+  {
+    "id": "emoji_0180",
+    "filename": "emoji_0180.png",
+    "label": "wooden",
+    "aliases": [
+      "object",
+      "handle",
+      "flower"
+    ],
+    "category": "other",
+    "caption": "a wooden object with a handle and a flower in it",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0181",
+    "filename": "emoji_0181.png",
+    "label": "spoon",
+    "aliases": [
+      "cup",
+      "frosting"
+    ],
+    "category": "kitchen_icons",
+    "caption": "a white cup with a white frosting and a white spoon",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0182",
+    "filename": "emoji_0182.png",
+    "label": "substance",
+    "aliases": [
+      "surface"
+    ],
+    "category": "other",
+    "caption": "a small white substance is on a white surface",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0183",
+    "filename": "emoji_0183.png",
+    "label": "fish",
+    "aliases": [
+      "lot"
+    ],
+    "category": "fish",
+    "caption": "a fish with a lot of fish on it",
+    "confidence": 0.4,
+    "flags": []
+  },
+  {
+    "id": "emoji_0184",
+    "filename": "emoji_0184.png",
+    "label": "plant",
+    "aliases": [
+      "green",
+      "flower"
+    ],
+    "category": "other",
+    "caption": "a plant with a green flower in it",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0185",
+    "filename": "emoji_0185.png",
+    "label": "dessert",
+    "aliases": [
+      "frosted",
+      "frosting"
+    ],
+    "category": "desserts",
+    "caption": "a white frosted white dessert with white frosting",
+    "confidence": 0.7,
+    "flags": []
+  },
+  {
+    "id": "emoji_0186",
+    "filename": "emoji_0186.png",
+    "label": "food",
+    "aliases": [
+      "flower"
+    ],
+    "category": "prepared_food",
+    "caption": "a piece of food with a flower in it",
+    "confidence": 0.4,
+    "flags": []
+  },
+  {
+    "id": "emoji_0187",
+    "filename": "emoji_0187.png",
+    "label": "bowl",
+    "aliases": [
+      "filled",
+      "mixture",
+      "food"
+    ],
+    "category": "prepared_food",
+    "caption": "a white bowl filled with a mixture of food",
+    "confidence": 0.4,
+    "flags": []
+  },
+  {
+    "id": "emoji_0188",
+    "filename": "emoji_0188.png",
+    "label": "green",
+    "aliases": [
+      "plant",
+      "bunch",
+      "leaves"
+    ],
+    "category": "other",
+    "caption": "a large green plant with a bunch of green leaves",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0189",
+    "filename": "emoji_0189.png",
+    "label": "food",
+    "aliases": [
+      "slice",
+      "cut",
+      "out"
+    ],
+    "category": "prepared_food",
+    "caption": "a large piece of food with a slice cut out of it",
+    "confidence": 0.4,
+    "flags": []
+  },
+  {
+    "id": "emoji_0190",
+    "filename": "emoji_0190.png",
+    "label": "red",
+    "aliases": [
+      "striped",
+      "pepperoni"
+    ],
+    "category": "other",
+    "caption": "a red and white striped and black pepperoni",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0191",
+    "filename": "emoji_0191.png",
+    "label": "object",
+    "aliases": [],
+    "category": "other",
+    "caption": "a white and black object with a white background",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0192",
+    "filename": "emoji_0192.png",
+    "label": "red",
+    "aliases": [
+      "flower",
+      "top"
+    ],
+    "category": "other",
+    "caption": "a red and white flower with a red top",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0193",
+    "filename": "emoji_0193.png",
+    "label": "tree",
+    "aliases": [
+      "bunch",
+      "leaves"
+    ],
+    "category": "other",
+    "caption": "a tree with a bunch of leaves on it",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0194",
+    "filename": "emoji_0194.png",
+    "label": "bananas",
+    "aliases": [
+      "pair",
+      "apples"
+    ],
+    "category": "other",
+    "caption": "two ripe bananas and a pair of ripe apples",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0195",
+    "filename": "emoji_0195.png",
+    "label": "plate",
+    "aliases": [
+      "bird",
+      "standing"
+    ],
+    "category": "prepared_food",
+    "caption": "a small white bird is standing on a white plate",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0196",
+    "filename": "emoji_0196.png",
+    "label": "plate",
+    "aliases": [
+      "yellow",
+      "kite"
+    ],
+    "category": "prepared_food",
+    "caption": "a yellow and white plate with a yellow and white kite",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0197",
+    "filename": "emoji_0197.png",
+    "label": "blue",
+    "aliases": [
+      "bird",
+      "shaped",
+      "object",
+      "middle",
+      "sky"
+    ],
+    "category": "other",
+    "caption": "a small blue and white bird shaped object in the middle of a blue sky",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0198",
+    "filename": "emoji_0198.png",
+    "label": "fruit",
+    "aliases": [
+      "cart",
+      "filled",
+      "vegetables"
+    ],
+    "category": "fruits",
+    "caption": "a fruit cart filled with fruit and vegetables",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0199",
+    "filename": "emoji_0199.png",
+    "label": "red",
+    "aliases": [
+      "object",
+      "air"
+    ],
+    "category": "other",
+    "caption": "a large red and white object is in the air",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0200",
+    "filename": "emoji_0200.png",
+    "label": "food",
+    "aliases": [
+      "pile",
+      "table"
+    ],
+    "category": "prepared_food",
+    "caption": "a pile of food on a table",
+    "confidence": 0.4,
+    "flags": []
+  },
+  {
+    "id": "emoji_0201",
+    "filename": "emoji_0201.png",
+    "label": "cake",
+    "aliases": [
+      "frosting"
+    ],
+    "category": "desserts",
+    "caption": "a white cake with a white frosting on it",
+    "confidence": 0.4,
+    "flags": []
+  },
+  {
+    "id": "emoji_0202",
+    "filename": "emoji_0202.png",
+    "label": "green",
+    "aliases": [
+      "plant",
+      "flower"
+    ],
+    "category": "other",
+    "caption": "a green plant with a green flower in it",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0203",
+    "filename": "emoji_0203.png",
+    "label": "surfboard",
+    "aliases": [
+      "beach"
+    ],
+    "category": "other",
+    "caption": "a large white surfboard on a beach",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0204",
+    "filename": "emoji_0204.png",
+    "label": "coffee",
+    "aliases": [
+      "cup",
+      "spoon",
+      "top"
+    ],
+    "category": "drinks",
+    "caption": "a cup of coffee with a spoon on top",
+    "confidence": 0.6,
+    "flags": []
+  },
+  {
+    "id": "emoji_0205",
+    "filename": "emoji_0205.png",
+    "label": "cracker",
+    "aliases": [
+      "jar",
+      "food",
+      "top"
+    ],
+    "category": "grains",
+    "caption": "a jar of food with a small cracker on top",
+    "confidence": 0.7,
+    "flags": []
+  },
+  {
+    "id": "emoji_0206",
+    "filename": "emoji_0206.png",
+    "label": "pot",
+    "aliases": [
+      "green",
+      "plant",
+      "flower"
+    ],
+    "category": "kitchen_icons",
+    "caption": "a green plant is in a green flower pot",
+    "confidence": 0.3,
+    "flags": []
+  },
+  {
+    "id": "emoji_0207",
+    "filename": "emoji_0207.png",
+    "label": "cake",
+    "aliases": [
+      "table"
+    ],
+    "category": "desserts",
+    "caption": "a small piece of cake on a table",
+    "confidence": 0.4,
+    "flags": []
+  },
+  {
+    "id": "emoji_0208",
+    "filename": "emoji_0208.png",
+    "label": "strawberry",
+    "aliases": [
+      "cake",
+      "frosting",
+      "top"
+    ],
+    "category": "fruits",
+    "caption": "a cake with a white frosting and a strawberry on top",
+    "confidence": 1,
+    "flags": []
+  },
+  {
+    "id": "emoji_0209",
+    "filename": "emoji_0209.png",
+    "label": "pizza",
+    "aliases": [
+      "toppings",
+      "table"
+    ],
+    "category": "fast_food",
+    "caption": "a pizza with toppings on a table",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0210",
+    "filename": "emoji_0210.png",
+    "label": "plate",
+    "aliases": [],
+    "category": "prepared_food",
+    "caption": "a black and white photo of a white plate",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0211",
+    "filename": "emoji_0211.png",
+    "label": "dessert",
+    "aliases": [
+      "cake",
+      "top"
+    ],
+    "category": "desserts",
+    "caption": "a dessert with a piece of cake on top",
+    "confidence": 0.7,
+    "flags": []
+  },
+  {
+    "id": "emoji_0212",
+    "filename": "emoji_0212.png",
+    "label": "doughnut",
+    "aliases": [
+      "sprinkles",
+      "sitting",
+      "table"
+    ],
+    "category": "desserts",
+    "caption": "a doughnut with sprinkles on it sitting on a table",
+    "confidence": 0.8,
+    "flags": []
+  },
+  {
+    "id": "emoji_0213",
+    "filename": "emoji_0213.png",
+    "label": "green",
+    "aliases": [
+      "plant",
+      "yellow",
+      "flower"
+    ],
+    "category": "other",
+    "caption": "a large green plant with a yellow flower",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0214",
+    "filename": "emoji_0214.png",
+    "label": "orange",
+    "aliases": [
+      "sitting",
+      "green",
+      "plant"
+    ],
+    "category": "fruits",
+    "caption": "a orange is sitting on a green plant",
+    "confidence": 0.6,
+    "flags": []
+  },
+  {
+    "id": "emoji_0215",
+    "filename": "emoji_0215.png",
+    "label": "sandwich",
+    "aliases": [
+      "side",
+      "vegetables"
+    ],
+    "category": "fast_food",
+    "caption": "a large sandwich with a side of vegetables",
+    "confidence": 0.8,
+    "flags": []
+  },
+  {
+    "id": "emoji_0216",
+    "filename": "emoji_0216.png",
+    "label": "fish",
+    "aliases": [
+      "bowl",
+      "filled",
+      "shaped",
+      "like",
+      "bird"
+    ],
+    "category": "fish",
+    "caption": "a white bowl filled with a fish shaped like a bird",
+    "confidence": 0.4,
+    "flags": []
+  },
+  {
+    "id": "emoji_0217",
+    "filename": "emoji_0217.png",
+    "label": "plate",
+    "aliases": [
+      "fork"
+    ],
+    "category": "prepared_food",
+    "caption": "a white plate with a white fork and a white plate with a white plate",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0218",
+    "filename": "emoji_0218.png",
+    "label": "french fries",
+    "aliases": [
+      "hamburger",
+      "side",
+      "french",
+      "fries"
+    ],
+    "category": "fast_food",
+    "caption": "a large hamburger with a side of french fries",
+    "confidence": 1,
+    "flags": []
+  },
+  {
+    "id": "emoji_0219",
+    "filename": "emoji_0219.png",
+    "label": "bowl",
+    "aliases": [
+      "food",
+      "top"
+    ],
+    "category": "prepared_food",
+    "caption": "a small white bowl with a small piece of food on top",
+    "confidence": 0.4,
+    "flags": []
+  },
+  {
+    "id": "emoji_0220",
+    "filename": "emoji_0220.png",
+    "label": "cake",
+    "aliases": [
+      "paper"
+    ],
+    "category": "desserts",
+    "caption": "a piece of cake on a piece of paper",
+    "confidence": 0.4,
+    "flags": []
+  },
+  {
+    "id": "emoji_0221",
+    "filename": "emoji_0221.png",
+    "label": "plate",
+    "aliases": [
+      "bunch",
+      "food"
+    ],
+    "category": "prepared_food",
+    "caption": "a white plate with a bunch of food on it",
+    "confidence": 0.5,
+    "flags": []
+  },
+  {
+    "id": "emoji_0222",
+    "filename": "emoji_0222.png",
+    "label": "object",
+    "aliases": [
+      "air",
+      "middle"
+    ],
+    "category": "other",
+    "caption": "a small white object in the air with a white object in the middle",
+    "confidence": 0.1,
+    "flags": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0223",
+    "filename": "emoji_0223.png",
+    "label": "cake",
+    "aliases": [
+      "cup"
+    ],
+    "category": "desserts",
+    "caption": "a large white cup with a large piece of cake on it",
+    "confidence": 0.4,
+    "flags": []
+  }
+]

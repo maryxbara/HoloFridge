@@ -1,0 +1,715 @@
+{
+  "version": 1,
+  "tasks": [
+    {
+      "id": "milk_door",
+      "type": "spot",
+      "node": "u1.d2.sort",
+      "titleKey": "academy.task.spot.title",
+      "holoKey": "academy.task.spot.holo",
+      "rightKey": "academy.task.spot.holo_right",
+      "image": "spot_fridge_milk_door",
+      "areas": [
+        { "id": "jar", "labelKey": "academy.task.spot.area_jar", "box": [0.34, 0.25, 0.44, 0.39] },
+        { "id": "spinach", "labelKey": "academy.task.spot.area_spinach", "box": [0.47, 0.27, 0.67, 0.39] },
+        { "id": "pot", "labelKey": "academy.task.spot.area_pot", "box": [0.35, 0.47, 0.62, 0.6] },
+        { "id": "fish", "labelKey": "academy.task.spot.area_fish", "box": [0.32, 0.67, 0.64, 0.8] },
+        { "id": "milk", "labelKey": "academy.task.spot.area_milk", "box": [0.87, 0.52, 0.97, 0.93] }
+      ],
+      "answer": "milk",
+      "answerKey": "academy.task.spot.answer",
+      "whyKey": "academy.task.spot.why",
+      "source": {
+        "key": "academy.source.illinois",
+        "ref": "https://eat-move-save.extension.illinois.edu/eat/cook-smart/food-safety",
+        "quote": "Store milk and other dairy products in the main part of the fridge, not the door. Many times the temperature in the door of the fridge is not cold enough for milk and other dairy products."
+      }
+    },
+    {
+      "id": "fridge_places",
+      "type": "match",
+      "node": "u1.d2.sort",
+      "titleKey": "academy.task.match.title",
+      "holoKey": "academy.task.match.holo",
+      "pairs": [
+        {
+          "item": "raw_fish",
+          "place": "bottom_shelf",
+          "source": {
+            "key": "academy.source.illinois",
+            "ref": "https://extension.illinois.edu/food-safety/refrigerator-storage",
+            "quote": "Store raw meat, poultry, and seafood on the bottom shelf of the refrigerator so juices don’t drip onto other foods and cause cross-contamination."
+          }
+        },
+        {
+          "item": "milk",
+          "place": "top_shelf",
+          "source": {
+            "key": "academy.source.illinois",
+            "ref": "https://extension.illinois.edu/food-safety/refrigerator-storage",
+            "quote": "Top Shelf: Ready-to-eat foods; foods that will not be heated (milk, juices, beverages, cheese, raw vegetables)"
+          }
+        },
+        {
+          "item": "mustard",
+          "place": "door",
+          "source": {
+            "key": "academy.source.illinois",
+            "ref": "https://extension.illinois.edu/food-safety/refrigerator-storage",
+            "quote": "Store less perishable foods, such as condiments like mustard, pickles, jellies, and ketchup, in the door, which is often warmer than other parts of the refrigerator."
+          }
+        },
+        {
+          "item": "frozen_peas",
+          "place": "freezer",
+          "source": {
+            "key": "academy.source.illinois",
+            "ref": "https://extension.illinois.edu/food-safety/refrigerator-storage",
+            "quote": "0 F (or below) Safe temperature for frozen foods."
+          }
+        }
+      ],
+      "whyKey": "academy.task.match.why",
+      "source": {
+        "key": "academy.source.illinois",
+        "ref": "https://extension.illinois.edu/food-safety/refrigerator-storage",
+        "quote": "Store raw meat, poultry, and seafood on the bottom shelf of the refrigerator so juices don’t drip onto other foods and cause cross-contamination."
+      }
+    },
+    {
+      "id": "balanced_plate",
+      "type": "build",
+      "node": "u1.d4.list",
+      "titleKey": "academy.task.build.title",
+      "holoKey": "academy.task.build.holo",
+      "fixed": [
+        { "id": "vegetables", "share": 0.5 },
+        { "id": "grains", "share": 0.25 }
+      ],
+      "options": ["salmon", "more_rice"],
+      "answer": "salmon",
+      "cover": "cover_balanced_plate",
+      "whyKey": "academy.task.build.why",
+      "source": {
+        "key": "academy.source.harvard_plate",
+        "ref": "https://nutritionsource.hsph.harvard.edu/healthy-eating-plate/",
+        "quote": "Make most of your meal vegetables and fruits – ½ of your plate. … Go for whole grains – ¼ of your plate. … Protein power – ¼ of your plate."
+      }
+    },
+    {
+      "id": "milk_inside",
+      "type": "mission",
+      "node": "u1.d6.shelf",
+      "titleKey": "academy.task.mission.title",
+      "holoKey": "academy.task.mission.holo",
+      "rightKey": "academy.task.mission.holo_right",
+      "whyKey": null,
+      "source": null
+    },
+    {
+      "id": "onions_golden",
+      "type": "photo",
+      "node": "u2.d8.oil",
+      "titleKey": "academy.task.photo.title",
+      "holoKey": "academy.task.photo.holo",
+      "options": [
+        { "id": "pale", "image": "pq_onions_1_pale", "labelKey": "academy.task.photo.pale" },
+        { "id": "golden", "image": "pq_onions_2_golden", "labelKey": "academy.task.photo.golden" },
+        { "id": "dark", "image": "pq_onions_3_dark", "labelKey": "academy.task.photo.dark" }
+      ],
+      "answer": "golden",
+      "whyKey": "academy.task.photo.why",
+      "source": { "key": "academy.source.technique", "ref": "kitchen_technique", "quote": null }
+    },
+    {
+      "id": "list_check",
+      "type": "mission",
+      "node": "u1.d4.list",
+      "titleKey": "academy.task.mission_list.title",
+      "holoKey": "academy.task.mission_list.holo",
+      "rightKey": "academy.task.mission_list.holo_right",
+      "whyKey": null,
+      "source": null
+    },
+    {
+      "id": "fridge_times",
+      "type": "match",
+      "node": "u1.d6.shelf",
+      "titleKey": "academy.task.match_fridge_times.title",
+      "holoKey": "academy.task.match_fridge_times.holo",
+      "pairs": [
+        {
+          "item": "raw_ground_meat",
+          "place": "days_1_2",
+          "source": {
+            "key": "academy.source.illinois",
+            "ref": "https://extension.illinois.edu/food-safety/refrigerator-storage",
+            "quote": "Raw ground meat | 1-2 days"
+          }
+        },
+        {
+          "item": "raw_steak",
+          "place": "days_3_5",
+          "source": {
+            "key": "academy.source.illinois",
+            "ref": "https://extension.illinois.edu/food-safety/refrigerator-storage",
+            "quote": "Raw roasts, steaks, chops, smoked | 3-5 days"
+          }
+        },
+        {
+          "item": "leftovers",
+          "place": "days_3_4",
+          "source": {
+            "key": "academy.source.illinois",
+            "ref": "https://extension.illinois.edu/food-safety/refrigerator-storage",
+            "quote": "Cooked meat dishes and leftovers | 3-4 days"
+          }
+        },
+        {
+          "item": "sliced_bacon",
+          "place": "days_7",
+          "source": {
+            "key": "academy.source.illinois",
+            "ref": "https://extension.illinois.edu/food-safety/refrigerator-storage",
+            "quote": "Sliced bacon | 7 days"
+          }
+        }
+      ],
+      "whyKey": "academy.task.match_fridge_times.why",
+      "source": {
+        "key": "academy.source.illinois",
+        "ref": "https://extension.illinois.edu/food-safety/refrigerator-storage",
+        "quote": "Keep uncooked, ground meat and poultry in the refrigerator only one or two days before cooking or freezing"
+      }
+    },
+    {
+      "id": "pan_handle",
+      "type": "spot",
+      "node": "u2.d8.oil",
+      "titleKey": "academy.task.spot_pan.title",
+      "holoKey": "academy.task.spot_pan.holo",
+      "rightKey": "academy.task.spot_pan.holo_right",
+      "image": "spot_stove_pan_handle",
+      "areas": [
+        {
+          "id": "kettle",
+          "labelKey": "academy.task.spot_pan.area_kettle",
+          "box": [
+            0.14,
+            0.14,
+            0.44,
+            0.48
+          ]
+        },
+        {
+          "id": "lid",
+          "labelKey": "academy.task.spot_pan.area_lid",
+          "box": [
+            0.51,
+            0.32,
+            0.85,
+            0.48
+          ]
+        },
+        {
+          "id": "spoon",
+          "labelKey": "academy.task.spot_pan.area_spoon",
+          "box": [
+            0,
+            0.54,
+            0.38,
+            0.77
+          ]
+        },
+        {
+          "id": "handle",
+          "labelKey": "academy.task.spot_pan.area_handle",
+          "box": [
+            0.4,
+            0.49,
+            0.93,
+            0.93
+          ],
+          "more": [
+            [
+              0.28,
+              0.78,
+              0.48,
+              0.94
+            ]
+          ]
+        }
+      ],
+      "answer": "handle",
+      "answerKey": "academy.task.spot_pan.answer",
+      "whyKey": "academy.task.spot_pan.why",
+      "source": {
+        "key": "academy.source.usfa",
+        "ref": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/cooking/",
+        "quote": "Turn pot handles toward the back of the stove so that no one can bump them or pull them over."
+      }
+    },
+    {
+      "id": "protein_choices",
+      "type": "match",
+      "node": "u2.d10.protein",
+      "titleKey": "academy.task.match_protein.title",
+      "holoKey": "academy.task.match_protein.holo",
+      "pairs": [
+        {
+          "item": "beans",
+          "place": "healthy_protein",
+          "source": {
+            "key": "academy.source.harvard_plate",
+            "ref": "https://nutritionsource.hsph.harvard.edu/healthy-eating-plate/",
+            "quote": "Fish, poultry, beans, and nuts are all healthy, versatile protein sources—they can be mixed into salads, and pair well with vegetables on a plate."
+          }
+        },
+        {
+          "item": "red_meat",
+          "place": "limit",
+          "source": {
+            "key": "academy.source.harvard_plate",
+            "ref": "https://nutritionsource.hsph.harvard.edu/healthy-eating-plate/",
+            "quote": "Limit red meat, and avoid processed meats such as bacon and sausage."
+          }
+        },
+        {
+          "item": "bacon",
+          "place": "avoid",
+          "source": {
+            "key": "academy.source.harvard_plate",
+            "ref": "https://nutritionsource.hsph.harvard.edu/healthy-eating-plate/",
+            "quote": "Limit red meat, and avoid processed meats such as bacon and sausage."
+          }
+        }
+      ],
+      "whyKey": "academy.task.match_protein.why",
+      "source": {
+        "key": "academy.source.harvard_plate",
+        "ref": "https://nutritionsource.hsph.harvard.edu/healthy-eating-plate/",
+        "quote": "Limit red meat, and avoid processed meats such as bacon and sausage."
+      }
+    },
+    {
+      "id": "protein_plate",
+      "type": "build",
+      "node": "u2.d10.protein",
+      "titleKey": "academy.task.build.title",
+      "holoKey": "academy.task.build_protein.holo",
+      "fixed": [
+        {
+          "id": "vegetables",
+          "share": 0.5
+        },
+        {
+          "id": "grains",
+          "share": 0.25
+        }
+      ],
+      "options": [
+        "beans",
+        "bacon"
+      ],
+      "answer": "beans",
+      "cover": "cover_protein_plate",
+      "whyKey": "academy.task.build_protein.why",
+      "source": {
+        "key": "academy.source.harvard_plate",
+        "ref": "https://nutritionsource.hsph.harvard.edu/healthy-eating-plate/",
+        "quote": "Fish, poultry, beans, and nuts are all healthy, versatile protein sources—they can be mixed into salads, and pair well with vegetables on a plate."
+      }
+    },
+    {
+      "id": "fifo_front",
+      "type": "mission",
+      "node": "u2.d11.waste",
+      "titleKey": "academy.task.mission_fifo.title",
+      "holoKey": "academy.task.mission_fifo.holo",
+      "rightKey": "academy.task.mission_fifo.holo_right",
+      "whyKey": "academy.task.mission_fifo.why",
+      "source": {
+        "key": "academy.source.illinois",
+        "ref": "https://extension.illinois.edu/food-safety/refrigerator-storage",
+        "quote": "Practice the First In, First Out method to reduce food waste."
+      }
+    },
+    {
+      "id": "fifo_shelf",
+      "type": "spot",
+      "node": "u2.d11.waste",
+      "titleKey": "academy.task.spot_fifo.title",
+      "holoKey": "academy.task.spot_fifo.holo",
+      "rightKey": "academy.task.spot_fifo.holo_right",
+      "image": "spot_fridge_fifo",
+      "areas": [
+        {
+          "id": "new_yogurt",
+          "labelKey": "academy.task.spot_fifo.area_new_yogurt",
+          "box": [
+            0.17,
+            0.64,
+            0.34,
+            0.89
+          ]
+        },
+        {
+          "id": "cheese",
+          "labelKey": "academy.task.spot_fifo.area_cheese",
+          "box": [
+            0.35,
+            0.7,
+            0.54,
+            0.89
+          ]
+        },
+        {
+          "id": "eggs",
+          "labelKey": "academy.task.spot_fifo.area_eggs",
+          "box": [
+            0.56,
+            0.6,
+            0.86,
+            0.89
+          ]
+        },
+        {
+          "id": "old_yogurt",
+          "labelKey": "academy.task.spot_fifo.area_old_yogurt",
+          "box": [
+            0.18,
+            0.22,
+            0.4,
+            0.44
+          ]
+        }
+      ],
+      "answer": "old_yogurt",
+      "answerKey": "academy.task.spot_fifo.answer",
+      "whyKey": "academy.task.mission_fifo.why",
+      "source": {
+        "key": "academy.source.illinois",
+        "ref": "https://extension.illinois.edu/food-safety/refrigerator-storage",
+        "quote": "Practice the First In, First Out method to reduce food waste."
+      }
+    },
+    {
+      "id": "plate_parts",
+      "type": "match",
+      "node": "u2.d13.plan",
+      "titleKey": "academy.task.match_plate.title",
+      "holoKey": "academy.task.match_plate.holo",
+      "pairs": [
+        {
+          "item": "brown_rice",
+          "place": "whole_grains",
+          "source": {
+            "key": "academy.source.harvard_plate",
+            "ref": "https://nutritionsource.hsph.harvard.edu/healthy-eating-plate/",
+            "quote": "Whole and intact grains—whole wheat, barley, wheat berries, quinoa, oats, brown rice, and foods made with them, such as whole wheat pasta—have a milder effect on blood sugar and insulin than white bread, white rice, and other refined grains."
+          }
+        },
+        {
+          "item": "fish",
+          "place": "protein",
+          "source": {
+            "key": "academy.source.harvard_plate",
+            "ref": "https://nutritionsource.hsph.harvard.edu/healthy-eating-plate/",
+            "quote": "Fish, poultry, beans, and nuts are all healthy, versatile protein sources—they can be mixed into salads, and pair well with vegetables on a plate."
+          }
+        },
+        {
+          "item": "spinach",
+          "place": "vegetables",
+          "source": {
+            "key": "academy.source.harvard_plate",
+            "ref": "https://nutritionsource.hsph.harvard.edu/healthy-eating-plate/",
+            "quote": "make about half of your ingredients a variety of colorful vegetables (carrots, celery, spinach, tomatoes, sautéed in olive oil)"
+          }
+        },
+        {
+          "item": "olive_oil",
+          "place": "healthy_oil",
+          "source": {
+            "key": "academy.source.harvard_plate",
+            "ref": "https://nutritionsource.hsph.harvard.edu/healthy-eating-plate/",
+            "quote": "Choose healthy vegetable oils like olive, canola, soy, corn, sunflower, peanut, and others"
+          }
+        }
+      ],
+      "whyKey": "academy.task.match_plate.why",
+      "source": {
+        "key": "academy.source.harvard_plate",
+        "ref": "https://nutritionsource.hsph.harvard.edu/healthy-eating-plate/",
+        "quote": "Go for whole grains – ¼ of your plate. … Protein power – ¼ of your plate. … Healthy plant oils – in moderation."
+      }
+    },
+    {
+      "id": "plan_plate",
+      "type": "build",
+      "node": "u2.d13.plan",
+      "titleKey": "academy.task.build.title",
+      "holoKey": "academy.task.build_plan.holo",
+      "fixed": [
+        {
+          "id": "vegetables",
+          "share": 0.5
+        },
+        {
+          "id": "protein",
+          "share": 0.25
+        }
+      ],
+      "options": [
+        "brown_rice",
+        "white_bread"
+      ],
+      "answer": "brown_rice",
+      "cover": "cover_plan_plate",
+      "whyKey": "academy.task.build_plan.why",
+      "source": {
+        "key": "academy.source.harvard_plate",
+        "ref": "https://nutritionsource.hsph.harvard.edu/healthy-eating-plate/",
+        "quote": "Go for whole grains – ¼ of your plate. Whole and intact grains—whole wheat, barley, wheat berries, quinoa, oats, brown rice, and foods made with them, such as whole wheat pasta—have a milder effect on blood sugar and insulin than white bread, white rice, and other refined grains."
+      }
+    },
+    {
+      "id": "raw_bottom",
+      "type": "mission",
+      "node": "u3.d15.audit",
+      "titleKey": "academy.task.mission_raw.title",
+      "holoKey": "academy.task.mission_raw.holo",
+      "rightKey": "academy.task.mission_raw.holo_right",
+      "whyKey": "academy.task.mission_raw.why",
+      "source": {
+        "key": "academy.source.illinois",
+        "ref": "https://extension.illinois.edu/food-safety/refrigerator-storage",
+        "quote": "Store raw meat, poultry, and seafood on the bottom shelf of the refrigerator so juices don’t drip onto other foods and cause cross-contamination."
+      }
+    },
+    {
+      "id": "raw_top",
+      "type": "spot",
+      "node": "u3.d15.audit",
+      "titleKey": "academy.task.spot.title",
+      "holoKey": "academy.task.spot_raw.holo",
+      "rightKey": "academy.task.spot_raw.holo_right",
+      "image": "spot_fridge_raw_top",
+      "areas": [
+        {
+          "id": "raw_chicken",
+          "labelKey": "academy.task.spot_raw.area_chicken",
+          "box": [
+            0.15,
+            0.24,
+            0.4,
+            0.38
+          ]
+        },
+        {
+          "id": "salad",
+          "labelKey": "academy.task.spot_raw.area_salad",
+          "box": [
+            0.15,
+            0.39,
+            0.4,
+            0.51
+          ]
+        },
+        {
+          "id": "eggs",
+          "labelKey": "academy.task.spot_raw.area_eggs",
+          "box": [
+            0.15,
+            0.55,
+            0.38,
+            0.66
+          ]
+        },
+        {
+          "id": "ketchup",
+          "labelKey": "academy.task.spot_raw.area_ketchup",
+          "box": [
+            0.7,
+            0.48,
+            0.84,
+            0.71
+          ]
+        }
+      ],
+      "answer": "raw_chicken",
+      "answerKey": "academy.task.spot_raw.answer",
+      "whyKey": "academy.task.mission_raw.why",
+      "source": {
+        "key": "academy.source.illinois",
+        "ref": "https://extension.illinois.edu/food-safety/refrigerator-storage",
+        "quote": "Store raw meat, poultry, and seafood on the bottom shelf of the refrigerator so juices don’t drip onto other foods and cause cross-contamination."
+      }
+    },
+    {
+      "id": "plate_photo",
+      "type": "photo",
+      "node": "u3.d17.plate",
+      "titleKey": "academy.task.photo_plate.title",
+      "holoKey": "academy.task.photo_plate.holo",
+      "options": [
+        {
+          "id": "balanced",
+          "image": "pq_plate_1_balanced",
+          "labelKey": "academy.task.photo_plate.balanced"
+        },
+        {
+          "id": "pasta",
+          "image": "pq_plate_2_pasta",
+          "labelKey": "academy.task.photo_plate.pasta"
+        },
+        {
+          "id": "meat",
+          "image": "pq_plate_3_meat",
+          "labelKey": "academy.task.photo_plate.meat"
+        }
+      ],
+      "answer": "balanced",
+      "whyKey": "academy.task.photo_plate.why",
+      "source": {
+        "key": "academy.source.harvard_plate",
+        "ref": "https://nutritionsource.hsph.harvard.edu/healthy-eating-plate/",
+        "quote": "Make most of your meal vegetables and fruits – ½ of your plate."
+      }
+    },
+    {
+      "id": "veg_plate",
+      "type": "build",
+      "node": "u3.d17.plate",
+      "titleKey": "academy.task.build.title",
+      "holoKey": "academy.task.build_veg.holo",
+      "fixed": [
+        {
+          "id": "grains",
+          "share": 0.25
+        },
+        {
+          "id": "protein",
+          "share": 0.25
+        }
+      ],
+      "options": [
+        "vegetables",
+        "potatoes"
+      ],
+      "answer": "vegetables",
+      "cover": "cover_veg_plate",
+      "whyKey": "academy.task.build_veg.why",
+      "source": {
+        "key": "academy.source.harvard_plate",
+        "ref": "https://nutritionsource.hsph.harvard.edu/healthy-eating-plate/",
+        "quote": "Make most of your meal vegetables and fruits – ½ of your plate. Aim for color and variety, and remember that potatoes don’t count as vegetables on the Healthy Eating Plate because of their negative impact on blood sugar."
+      }
+    },
+    {
+      "id": "freezer_date",
+      "type": "mission",
+      "node": "u3.d19.nobuy",
+      "titleKey": "academy.task.mission_freezer.title",
+      "holoKey": "academy.task.mission_freezer.holo",
+      "rightKey": "academy.task.mission_freezer.holo_right",
+      "whyKey": "academy.task.mission_freezer.why",
+      "source": {
+        "key": "academy.source.illinois",
+        "ref": "https://extension.illinois.edu/food-safety/freezer-storage",
+        "quote": "For this reason, date packages before you put them in the freezer."
+      }
+    },
+    {
+      "id": "freezer_times",
+      "type": "match",
+      "node": "u3.d19.nobuy",
+      "titleKey": "academy.task.match_freezer.title",
+      "holoKey": "academy.task.match_freezer.holo",
+      "pairs": [
+        {
+          "item": "bread",
+          "place": "months_3",
+          "source": {
+            "key": "academy.source.illinois",
+            "ref": "https://extension.illinois.edu/food-safety/freezer-storage",
+            "quote": "Bread | 3 months; freeze commercial or homemade bread in a heavy-duty freezer bag."
+          }
+        },
+        {
+          "item": "butter",
+          "place": "months_12",
+          "source": {
+            "key": "academy.source.illinois",
+            "ref": "https://extension.illinois.edu/food-safety/freezer-storage",
+            "quote": "Butter or Margarine | 12 months"
+          }
+        },
+        {
+          "item": "cooked_poultry",
+          "place": "months_4_6",
+          "source": {
+            "key": "academy.source.illinois",
+            "ref": "https://extension.illinois.edu/food-safety/freezer-storage",
+            "quote": "Cooked Poultry | 4 to 6 months"
+          }
+        },
+        {
+          "item": "soup",
+          "place": "months_2_4",
+          "source": {
+            "key": "academy.source.illinois",
+            "ref": "https://extension.illinois.edu/food-safety/freezer-storage",
+            "quote": "Soups and Stews | 2 to 4 months"
+          }
+        }
+      ],
+      "whyKey": "academy.task.match_freezer.why",
+      "source": {
+        "key": "academy.source.illinois",
+        "ref": "https://extension.illinois.edu/food-safety/freezer-storage",
+        "quote": "Storage for a long period of time is not dangerous, but flavors and textures can deteriorate."
+      }
+    }
+  ],
+  "exams": [
+    {
+      "node": "u1.test",
+      "questions": 10,
+      "pass": 8,
+      "templates": ["L1", "L2", "L3", "L7", "match", "spot"],
+      "subject": "fridge",
+      "level": "foundations"
+    },
+    {
+      "node": "u2.test",
+      "questions": 10,
+      "pass": 8,
+      "templates": [
+        "L1",
+        "L2",
+        "L3",
+        "L7",
+        "match",
+        "spot"
+      ],
+      "subject": "cooking",
+      "level": "foundations"
+    },
+    {
+      "node": "u3.test",
+      "questions": 10,
+      "pass": 8,
+      "templates": [
+        "L1",
+        "L2",
+        "L3",
+        "L7",
+        "match",
+        "spot"
+      ],
+      "subject": "fridge",
+      "level": "applied"
+    }
+  ]
+}

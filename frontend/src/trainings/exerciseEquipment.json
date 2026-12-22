@@ -1,0 +1,1572 @@
+{
+ "_about": "Equipment each training-plan exercise needs (18 Nov 2026). From the Legram Coach library (library-legram.ts + supabase/seed.sql), with Holo overrides where Legram said \"none\" but the move needs kit: pull-up bar, dip bars, suspension trainer, medicine ball, pool, battle rope, foam roller. Generated; do not edit by hand.",
+ "exercises": {
+  "ex_001": {
+   "equipment": "barbell",
+   "pattern": "squat",
+   "primary": [
+    "quads",
+    "glutes"
+   ]
+  },
+  "ex_002": {
+   "equipment": "barbell",
+   "pattern": "squat",
+   "primary": [
+    "quads"
+   ]
+  },
+  "ex_003": {
+   "equipment": "kettlebell",
+   "pattern": "squat",
+   "primary": [
+    "quads",
+    "glutes"
+   ]
+  },
+  "ex_004": {
+   "equipment": "box",
+   "pattern": "squat",
+   "primary": [
+    "quads",
+    "glutes"
+   ]
+  },
+  "ex_005": {
+   "equipment": "dumbbell",
+   "pattern": "squat",
+   "primary": [
+    "quads"
+   ]
+  },
+  "ex_007": {
+   "equipment": "barbell",
+   "pattern": "hinge",
+   "primary": [
+    "hamstrings",
+    "glutes",
+    "back"
+   ]
+  },
+  "ex_009": {
+   "equipment": "barbell",
+   "pattern": "hinge",
+   "primary": [
+    "hamstrings",
+    "glutes"
+   ]
+  },
+  "ex_010": {
+   "equipment": "barbell",
+   "pattern": "hinge",
+   "primary": [
+    "glutes"
+   ]
+  },
+  "ex_011": {
+   "equipment": "none",
+   "pattern": "hinge",
+   "primary": [
+    "glutes"
+   ]
+  },
+  "ex_012": {
+   "equipment": "kettlebell",
+   "pattern": "hinge",
+   "primary": [
+    "glutes",
+    "hamstrings"
+   ]
+  },
+  "ex_014": {
+   "equipment": "dumbbell",
+   "pattern": "lunge",
+   "primary": [
+    "quads",
+    "glutes"
+   ]
+  },
+  "ex_015": {
+   "equipment": "dumbbell",
+   "pattern": "lunge",
+   "primary": [
+    "quads",
+    "glutes"
+   ]
+  },
+  "ex_016": {
+   "equipment": "bench",
+   "pattern": "lunge",
+   "primary": [
+    "quads",
+    "glutes"
+   ]
+  },
+  "ex_017": {
+   "equipment": "box",
+   "pattern": "lunge",
+   "primary": [
+    "quads",
+    "glutes"
+   ]
+  },
+  "ex_018": {
+   "equipment": "barbell",
+   "pattern": "push_horizontal",
+   "primary": [
+    "chest",
+    "triceps"
+   ]
+  },
+  "ex_019": {
+   "equipment": "dumbbell",
+   "pattern": "push_horizontal",
+   "primary": [
+    "chest",
+    "triceps"
+   ]
+  },
+  "ex_020": {
+   "equipment": "dumbbell",
+   "pattern": "push_horizontal",
+   "primary": [
+    "chest",
+    "triceps"
+   ]
+  },
+  "ex_023": {
+   "equipment": "dip_bars",
+   "pattern": "push_horizontal",
+   "primary": [
+    "chest",
+    "triceps"
+   ]
+  },
+  "ex_024": {
+   "equipment": "barbell",
+   "pattern": "push_vertical",
+   "primary": [
+    "shoulders",
+    "triceps"
+   ]
+  },
+  "ex_025": {
+   "equipment": "dumbbell",
+   "pattern": "push_vertical",
+   "primary": [
+    "shoulders"
+   ]
+  },
+  "ex_026": {
+   "equipment": "barbell",
+   "pattern": "push_vertical",
+   "primary": [
+    "shoulders",
+    "chest"
+   ]
+  },
+  "ex_028": {
+   "equipment": "barbell",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "back",
+    "biceps"
+   ]
+  },
+  "ex_029": {
+   "equipment": "dumbbell",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "back"
+   ]
+  },
+  "ex_030": {
+   "equipment": "cable",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "back",
+    "biceps"
+   ]
+  },
+  "ex_033": {
+   "equipment": "pullup_bar",
+   "pattern": "pull_vertical",
+   "primary": [
+    "back",
+    "biceps"
+   ]
+  },
+  "ex_034": {
+   "equipment": "machine",
+   "pattern": "pull_vertical",
+   "primary": [
+    "back"
+   ]
+  },
+  "ex_035": {
+   "equipment": "machine",
+   "pattern": "pull_vertical",
+   "primary": [
+    "back"
+   ]
+  },
+  "ex_036": {
+   "equipment": "none",
+   "pattern": "core",
+   "primary": [
+    "core"
+   ]
+  },
+  "ex_037": {
+   "equipment": "none",
+   "pattern": "core",
+   "primary": [
+    "core",
+    "back"
+   ]
+  },
+  "ex_038": {
+   "equipment": "none",
+   "pattern": "core",
+   "primary": [
+    "core"
+   ]
+  },
+  "ex_040": {
+   "equipment": "cable",
+   "pattern": "core",
+   "primary": [
+    "core"
+   ]
+  },
+  "ex_041": {
+   "equipment": "dumbbell",
+   "pattern": "carry",
+   "primary": [
+    "grip",
+    "core"
+   ]
+  },
+  "ex_042": {
+   "equipment": "kettlebell",
+   "pattern": "carry",
+   "primary": [
+    "core",
+    "grip"
+   ]
+  },
+  "ex_043": {
+   "equipment": "box",
+   "pattern": "cardio",
+   "primary": [
+    "legs"
+   ]
+  },
+  "ex_044": {
+   "equipment": "machine",
+   "pattern": "cardio",
+   "primary": [
+    "legs"
+   ]
+  },
+  "ex_045": {
+   "equipment": "machine",
+   "pattern": "cardio",
+   "primary": [
+    "back",
+    "legs"
+   ]
+  },
+  "ex_046": {
+   "equipment": "none",
+   "pattern": "cardio",
+   "primary": [
+    "legs"
+   ]
+  },
+  "ex_047": {
+   "equipment": "band",
+   "pattern": "mobility",
+   "primary": [
+    "rotators"
+   ]
+  },
+  "ex_048": {
+   "equipment": "none",
+   "pattern": "mobility",
+   "primary": [
+    "hips"
+   ]
+  },
+  "ex_101": {
+   "equipment": "none",
+   "pattern": "squat",
+   "primary": [
+    "quads",
+    "glutes"
+   ]
+  },
+  "ex_102": {
+   "equipment": "barbell",
+   "pattern": "squat",
+   "primary": [
+    "quads",
+    "glutes"
+   ]
+  },
+  "ex_103": {
+   "equipment": "barbell",
+   "pattern": "squat",
+   "primary": [
+    "quads",
+    "glutes"
+   ]
+  },
+  "ex_107": {
+   "equipment": "dumbbell",
+   "pattern": "lunge",
+   "primary": [
+    "adductors",
+    "glutes"
+   ]
+  },
+  "ex_108": {
+   "equipment": "dumbbell",
+   "pattern": "lunge",
+   "primary": [
+    "glutes",
+    "quads"
+   ]
+  },
+  "ex_109": {
+   "equipment": "none",
+   "pattern": "squat",
+   "primary": [
+    "quads",
+    "glutes"
+   ]
+  },
+  "ex_112": {
+   "equipment": "barbell",
+   "pattern": "hinge",
+   "primary": [
+    "glutes",
+    "quads",
+    "adductors"
+   ]
+  },
+  "ex_113": {
+   "equipment": "dumbbell",
+   "pattern": "hinge",
+   "primary": [
+    "hamstrings",
+    "glutes"
+   ]
+  },
+  "ex_114": {
+   "equipment": "none",
+   "pattern": "hinge",
+   "primary": [
+    "glutes"
+   ]
+  },
+  "ex_118": {
+   "equipment": "bench",
+   "pattern": "hinge",
+   "primary": [
+    "hamstrings"
+   ]
+  },
+  "ex_120": {
+   "equipment": "machine",
+   "pattern": "hinge",
+   "primary": [
+    "hamstrings"
+   ]
+  },
+  "ex_124": {
+   "equipment": "cable",
+   "pattern": "hinge",
+   "primary": [
+    "hips",
+    "glutes"
+   ]
+  },
+  "ex_125": {
+   "equipment": "cable",
+   "pattern": "hinge",
+   "primary": [
+    "glutes"
+   ]
+  },
+  "ex_127": {
+   "equipment": "band",
+   "pattern": "hinge",
+   "primary": [
+    "hips",
+    "glutes"
+   ]
+  },
+  "ex_129": {
+   "equipment": "band",
+   "pattern": "hinge",
+   "primary": [
+    "glutes"
+   ]
+  },
+  "ex_131": {
+   "equipment": "dumbbell",
+   "pattern": "squat",
+   "primary": [
+    "calves"
+   ]
+  },
+  "ex_132": {
+   "equipment": "machine",
+   "pattern": "squat",
+   "primary": [
+    "calves"
+   ]
+  },
+  "ex_133": {
+   "equipment": "dumbbell",
+   "pattern": "squat",
+   "primary": [
+    "calves"
+   ]
+  },
+  "ex_134": {
+   "equipment": "machine",
+   "pattern": "squat",
+   "primary": [
+    "calves"
+   ]
+  },
+  "ex_136": {
+   "equipment": "dumbbell",
+   "pattern": "squat",
+   "primary": [
+    "adductors",
+    "glutes",
+    "quads"
+   ]
+  },
+  "ex_137": {
+   "equipment": "dumbbell",
+   "pattern": "squat",
+   "primary": [
+    "quads",
+    "glutes"
+   ]
+  },
+  "ex_139": {
+   "equipment": "kettlebell",
+   "pattern": "squat",
+   "primary": [
+    "quads",
+    "glutes"
+   ]
+  },
+  "ex_140": {
+   "equipment": "machine",
+   "pattern": "squat",
+   "primary": [
+    "quads",
+    "glutes"
+   ]
+  },
+  "ex_141": {
+   "equipment": "dumbbell",
+   "pattern": "hinge",
+   "primary": [
+    "hamstrings",
+    "glutes"
+   ]
+  },
+  "ex_142": {
+   "equipment": "barbell",
+   "pattern": "hinge",
+   "primary": [
+    "hamstrings",
+    "glutes"
+   ]
+  },
+  "ex_143": {
+   "equipment": "kettlebell",
+   "pattern": "hinge",
+   "primary": [
+    "glutes",
+    "hamstrings"
+   ]
+  },
+  "ex_145": {
+   "equipment": "machine",
+   "pattern": "hinge",
+   "primary": [
+    "hamstrings",
+    "glutes"
+   ]
+  },
+  "ex_146": {
+   "equipment": "cable",
+   "pattern": "hinge",
+   "primary": [
+    "hamstrings",
+    "glutes"
+   ]
+  },
+  "ex_147": {
+   "equipment": "band",
+   "pattern": "squat",
+   "primary": [
+    "quads"
+   ]
+  },
+  "ex_148": {
+   "equipment": "band",
+   "pattern": "squat",
+   "primary": [
+    "quads"
+   ]
+  },
+  "ex_149": {
+   "equipment": "pullup_bar",
+   "pattern": "pull_vertical",
+   "primary": [
+    "back"
+   ]
+  },
+  "ex_150": {
+   "equipment": "machine",
+   "pattern": "pull_vertical",
+   "primary": [
+    "back"
+   ]
+  },
+  "ex_151": {
+   "equipment": "pullup_bar",
+   "pattern": "pull_vertical",
+   "primary": [
+    "back"
+   ]
+  },
+  "ex_152": {
+   "equipment": "cable",
+   "pattern": "pull_vertical",
+   "primary": [
+    "back"
+   ]
+  },
+  "ex_155": {
+   "equipment": "barbell",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "back"
+   ]
+  },
+  "ex_156": {
+   "equipment": "machine",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "back"
+   ]
+  },
+  "ex_157": {
+   "equipment": "machine",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "back"
+   ]
+  },
+  "ex_158": {
+   "equipment": "suspension",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "back"
+   ]
+  },
+  "ex_159": {
+   "equipment": "barbell",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "back"
+   ]
+  },
+  "ex_160": {
+   "equipment": "barbell",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "back"
+   ]
+  },
+  "ex_161": {
+   "equipment": "dumbbell",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "back",
+    "abs"
+   ]
+  },
+  "ex_162": {
+   "equipment": "barbell",
+   "pattern": "pull_vertical",
+   "primary": [
+    "traps"
+   ]
+  },
+  "ex_163": {
+   "equipment": "dumbbell",
+   "pattern": "pull_vertical",
+   "primary": [
+    "traps"
+   ]
+  },
+  "ex_165": {
+   "equipment": "dumbbell",
+   "pattern": "pull_horizontal",
+   "primary": []
+  },
+  "ex_167": {
+   "equipment": "cable",
+   "pattern": "pull_horizontal",
+   "primary": []
+  },
+  "ex_168": {
+   "equipment": "band",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "back"
+   ]
+  },
+  "ex_169": {
+   "equipment": "pullup_bar",
+   "pattern": "pull_vertical",
+   "primary": [
+    "back",
+    "traps"
+   ]
+  },
+  "ex_173": {
+   "equipment": "dumbbell",
+   "pattern": "carry",
+   "primary": [
+    "shoulders",
+    "abs"
+   ]
+  },
+  "ex_176": {
+   "equipment": "dumbbell",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "back"
+   ]
+  },
+  "ex_177": {
+   "equipment": "band",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "back"
+   ]
+  },
+  "ex_178": {
+   "equipment": "pullup_bar",
+   "pattern": "pull_vertical",
+   "primary": [
+    "back",
+    "chest",
+    "triceps"
+   ]
+  },
+  "ex_179": {
+   "equipment": "suspension",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "back"
+   ]
+  },
+  "ex_180": {
+   "equipment": "barbell",
+   "pattern": "push_horizontal",
+   "primary": [
+    "chest",
+    "shoulders"
+   ]
+  },
+  "ex_181": {
+   "equipment": "barbell",
+   "pattern": "push_horizontal",
+   "primary": [
+    "chest"
+   ]
+  },
+  "ex_182": {
+   "equipment": "barbell",
+   "pattern": "push_horizontal",
+   "primary": [
+    "triceps",
+    "chest"
+   ]
+  },
+  "ex_183": {
+   "equipment": "dumbbell",
+   "pattern": "push_horizontal",
+   "primary": [
+    "chest",
+    "shoulders"
+   ]
+  },
+  "ex_186": {
+   "equipment": "box",
+   "pattern": "push_horizontal",
+   "primary": [
+    "chest"
+   ]
+  },
+  "ex_187": {
+   "equipment": "box",
+   "pattern": "push_horizontal",
+   "primary": [
+    "chest",
+    "shoulders"
+   ]
+  },
+  "ex_188": {
+   "equipment": "none",
+   "pattern": "push_horizontal",
+   "primary": [
+    "chest"
+   ]
+  },
+  "ex_189": {
+   "equipment": "none",
+   "pattern": "push_horizontal",
+   "primary": [
+    "triceps",
+    "chest"
+   ]
+  },
+  "ex_190": {
+   "equipment": "none",
+   "pattern": "push_horizontal",
+   "primary": [
+    "chest"
+   ]
+  },
+  "ex_191": {
+   "equipment": "none",
+   "pattern": "cardio",
+   "primary": [
+    "chest"
+   ]
+  },
+  "ex_192": {
+   "equipment": "dumbbell",
+   "pattern": "push_horizontal",
+   "primary": [
+    "chest"
+   ]
+  },
+  "ex_193": {
+   "equipment": "dumbbell",
+   "pattern": "push_horizontal",
+   "primary": [
+    "chest"
+   ]
+  },
+  "ex_194": {
+   "equipment": "cable",
+   "pattern": "push_horizontal",
+   "primary": [
+    "chest"
+   ]
+  },
+  "ex_196": {
+   "equipment": "cable",
+   "pattern": "push_horizontal",
+   "primary": [
+    "chest"
+   ]
+  },
+  "ex_200": {
+   "equipment": "dumbbell",
+   "pattern": "push_horizontal",
+   "primary": [
+    "chest",
+    "triceps"
+   ]
+  },
+  "ex_201": {
+   "equipment": "suspension",
+   "pattern": "push_horizontal",
+   "primary": [
+    "chest"
+   ]
+  },
+  "ex_202": {
+   "equipment": "dumbbell",
+   "pattern": "push_vertical",
+   "primary": [
+    "shoulders"
+   ]
+  },
+  "ex_203": {
+   "equipment": "barbell",
+   "pattern": "push_vertical",
+   "primary": [
+    "shoulders"
+   ]
+  },
+  "ex_204": {
+   "equipment": "machine",
+   "pattern": "push_vertical",
+   "primary": [
+    "shoulders"
+   ]
+  },
+  "ex_205": {
+   "equipment": "none",
+   "pattern": "push_vertical",
+   "primary": [
+    "shoulders"
+   ]
+  },
+  "ex_206": {
+   "equipment": "none",
+   "pattern": "push_vertical",
+   "primary": [
+    "shoulders"
+   ]
+  },
+  "ex_207": {
+   "equipment": "dumbbell",
+   "pattern": "push_vertical",
+   "primary": [
+    "shoulders"
+   ]
+  },
+  "ex_208": {
+   "equipment": "cable",
+   "pattern": "push_vertical",
+   "primary": [
+    "shoulders"
+   ]
+  },
+  "ex_210": {
+   "equipment": "dumbbell",
+   "pattern": "push_vertical",
+   "primary": [
+    "shoulders"
+   ]
+  },
+  "ex_212": {
+   "equipment": "dumbbell",
+   "pattern": "push_vertical",
+   "primary": [
+    "rotators",
+    "shoulders"
+   ]
+  },
+  "ex_213": {
+   "equipment": "dumbbell",
+   "pattern": "pull_horizontal",
+   "primary": []
+  },
+  "ex_218": {
+   "equipment": "dumbbell",
+   "pattern": "push_vertical",
+   "primary": [
+    "shoulders"
+   ]
+  },
+  "ex_219": {
+   "equipment": "barbell",
+   "pattern": "push_vertical",
+   "primary": [
+    "shoulders"
+   ]
+  },
+  "ex_221": {
+   "equipment": "none",
+   "pattern": "push_horizontal",
+   "primary": [
+    "triceps",
+    "chest"
+   ]
+  },
+  "ex_222": {
+   "equipment": "barbell",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "biceps"
+   ]
+  },
+  "ex_224": {
+   "equipment": "dumbbell",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "biceps"
+   ]
+  },
+  "ex_225": {
+   "equipment": "dumbbell",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "biceps",
+    "grip"
+   ]
+  },
+  "ex_226": {
+   "equipment": "dumbbell",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "biceps"
+   ]
+  },
+  "ex_228": {
+   "equipment": "dumbbell",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "biceps"
+   ]
+  },
+  "ex_229": {
+   "equipment": "cable",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "biceps"
+   ]
+  },
+  "ex_230": {
+   "equipment": "cable",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "biceps"
+   ]
+  },
+  "ex_231": {
+   "equipment": "barbell",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "biceps"
+   ]
+  },
+  "ex_232": {
+   "equipment": "dumbbell",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "biceps",
+    "grip"
+   ]
+  },
+  "ex_234": {
+   "equipment": "cable",
+   "pattern": "push_vertical",
+   "primary": [
+    "triceps"
+   ]
+  },
+  "ex_236": {
+   "equipment": "dumbbell",
+   "pattern": "push_vertical",
+   "primary": [
+    "triceps"
+   ]
+  },
+  "ex_237": {
+   "equipment": "cable",
+   "pattern": "push_vertical",
+   "primary": [
+    "triceps"
+   ]
+  },
+  "ex_238": {
+   "equipment": "barbell",
+   "pattern": "push_vertical",
+   "primary": [
+    "triceps"
+   ]
+  },
+  "ex_239": {
+   "equipment": "dumbbell",
+   "pattern": "push_vertical",
+   "primary": [
+    "triceps"
+   ]
+  },
+  "ex_240": {
+   "equipment": "dip_bars",
+   "pattern": "push_vertical",
+   "primary": [
+    "triceps"
+   ]
+  },
+  "ex_241": {
+   "equipment": "bench",
+   "pattern": "push_vertical",
+   "primary": [
+    "triceps"
+   ]
+  },
+  "ex_242": {
+   "equipment": "barbell",
+   "pattern": "push_horizontal",
+   "primary": [
+    "triceps"
+   ]
+  },
+  "ex_248": {
+   "equipment": "cable",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "biceps",
+    "grip"
+   ]
+  },
+  "ex_249": {
+   "equipment": "barbell",
+   "pattern": "pull_horizontal",
+   "primary": [
+    "biceps"
+   ]
+  },
+  "ex_252": {
+   "equipment": "none",
+   "pattern": "core",
+   "primary": [
+    "abs"
+   ]
+  },
+  "ex_253": {
+   "equipment": "none",
+   "pattern": "core",
+   "primary": [
+    "abs"
+   ]
+  },
+  "ex_254": {
+   "equipment": "none",
+   "pattern": "core",
+   "primary": [
+    "abs"
+   ]
+  },
+  "ex_255": {
+   "equipment": "none",
+   "pattern": "core",
+   "primary": [
+    "abs"
+   ]
+  },
+  "ex_256": {
+   "equipment": "cable",
+   "pattern": "core",
+   "primary": [
+    "abs"
+   ]
+  },
+  "ex_258": {
+   "equipment": "none",
+   "pattern": "core",
+   "primary": [
+    "abs",
+    "core"
+   ]
+  },
+  "ex_259": {
+   "equipment": "none",
+   "pattern": "core",
+   "primary": [
+    "abs",
+    "hips"
+   ]
+  },
+  "ex_260": {
+   "equipment": "pullup_bar",
+   "pattern": "core",
+   "primary": [
+    "abs",
+    "hips"
+   ]
+  },
+  "ex_261": {
+   "equipment": "pullup_bar",
+   "pattern": "core",
+   "primary": [
+    "abs",
+    "hips"
+   ]
+  },
+  "ex_262": {
+   "equipment": "pullup_bar",
+   "pattern": "core",
+   "primary": [
+    "abs",
+    "hips"
+   ]
+  },
+  "ex_263": {
+   "equipment": "machine",
+   "pattern": "core",
+   "primary": [
+    "abs",
+    "hips"
+   ]
+  },
+  "ex_264": {
+   "equipment": "none",
+   "pattern": "core",
+   "primary": [
+    "abs",
+    "hips"
+   ]
+  },
+  "ex_265": {
+   "equipment": "none",
+   "pattern": "core",
+   "primary": [
+    "abs"
+   ]
+  },
+  "ex_267": {
+   "equipment": "none",
+   "pattern": "core",
+   "primary": [
+    "abs"
+   ]
+  },
+  "ex_268": {
+   "equipment": "cable",
+   "pattern": "core",
+   "primary": [
+    "core"
+   ]
+  },
+  "ex_270": {
+   "equipment": "medicine_ball",
+   "pattern": "core",
+   "primary": [
+    "abs",
+    "back"
+   ]
+  },
+  "ex_271": {
+   "equipment": "medicine_ball",
+   "pattern": "cardio",
+   "primary": [
+    "core"
+   ]
+  },
+  "ex_273": {
+   "equipment": "none",
+   "pattern": "core",
+   "primary": [
+    "abs",
+    "hips"
+   ]
+  },
+  "ex_275": {
+   "equipment": "none",
+   "pattern": "core",
+   "primary": [
+    "abs",
+    "hips"
+   ]
+  },
+  "ex_276": {
+   "equipment": "bench",
+   "pattern": "core",
+   "primary": [
+    "abs"
+   ]
+  },
+  "ex_278": {
+   "equipment": "bench",
+   "pattern": "core",
+   "primary": [
+    "adductors",
+    "core"
+   ]
+  },
+  "ex_279": {
+   "equipment": "none",
+   "pattern": "cardio",
+   "primary": [
+    "abs",
+    "shoulders"
+   ]
+  },
+  "ex_281": {
+   "equipment": "pullup_bar",
+   "pattern": "core",
+   "primary": [
+    "core",
+    "abs"
+   ]
+  },
+  "ex_283": {
+   "equipment": "cable",
+   "pattern": "core",
+   "primary": [
+    "core",
+    "abs"
+   ]
+  },
+  "ex_284": {
+   "equipment": "dumbbell",
+   "pattern": "hinge",
+   "primary": [
+    "core",
+    "glutes"
+   ]
+  },
+  "ex_285": {
+   "equipment": "dumbbell",
+   "pattern": "core",
+   "primary": [
+    "abs"
+   ]
+  },
+  "ex_286": {
+   "equipment": "none",
+   "pattern": "cardio",
+   "primary": [
+    "legs"
+   ]
+  },
+  "ex_287": {
+   "equipment": "none",
+   "pattern": "cardio",
+   "primary": [
+    "legs"
+   ]
+  },
+  "ex_289": {
+   "equipment": "none",
+   "pattern": "cardio",
+   "primary": [
+    "hips",
+    "quads"
+   ]
+  },
+  "ex_290": {
+   "equipment": "none",
+   "pattern": "cardio",
+   "primary": [
+    "hamstrings"
+   ]
+  },
+  "ex_292": {
+   "equipment": "none",
+   "pattern": "cardio",
+   "primary": [
+    "glutes",
+    "quads"
+   ]
+  },
+  "ex_293": {
+   "equipment": "none",
+   "pattern": "cardio",
+   "primary": [
+    "quads",
+    "glutes"
+   ]
+  },
+  "ex_294": {
+   "equipment": "none",
+   "pattern": "cardio",
+   "primary": [
+    "quads",
+    "glutes"
+   ]
+  },
+  "ex_295": {
+   "equipment": "none",
+   "pattern": "cardio",
+   "primary": [
+    "glutes",
+    "quads"
+   ]
+  },
+  "ex_296": {
+   "equipment": "none",
+   "pattern": "cardio",
+   "primary": [
+    "quads",
+    "hips"
+   ]
+  },
+  "ex_299": {
+   "equipment": "none",
+   "pattern": "cardio",
+   "primary": [
+    "glutes",
+    "hamstrings"
+   ]
+  },
+  "ex_302": {
+   "equipment": "machine",
+   "pattern": "cardio",
+   "primary": [
+    "legs"
+   ]
+  },
+  "ex_306": {
+   "equipment": "pool",
+   "pattern": "cardio",
+   "primary": [
+    "back",
+    "legs"
+   ]
+  },
+  "ex_307": {
+   "equipment": "machine",
+   "pattern": "cardio",
+   "primary": [
+    "quads",
+    "glutes"
+   ]
+  },
+  "ex_309": {
+   "equipment": "battle_rope",
+   "pattern": "cardio",
+   "primary": [
+    "shoulders",
+    "abs"
+   ]
+  },
+  "ex_312": {
+   "equipment": "barbell",
+   "pattern": "squat",
+   "primary": [
+    "quads",
+    "glutes",
+    "shoulders"
+   ]
+  },
+  "ex_315": {
+   "equipment": "dumbbell",
+   "pattern": "cardio",
+   "primary": [
+    "legs"
+   ]
+  },
+  "ex_317": {
+   "equipment": "none",
+   "pattern": "cardio",
+   "primary": [
+    "quads",
+    "glutes"
+   ]
+  },
+  "ex_318": {
+   "equipment": "machine",
+   "pattern": "cardio",
+   "primary": [
+    "quads",
+    "glutes"
+   ]
+  },
+  "ex_319": {
+   "equipment": "box",
+   "pattern": "cardio",
+   "primary": [
+    "quads",
+    "glutes"
+   ]
+  },
+  "ex_322": {
+   "equipment": "machine",
+   "pattern": "cardio",
+   "primary": [
+    "legs"
+   ]
+  },
+  "ex_323": {
+   "equipment": "machine",
+   "pattern": "cardio",
+   "primary": [
+    "legs"
+   ]
+  },
+  "ex_331": {
+   "equipment": "barbell",
+   "pattern": "squat",
+   "primary": [
+    "quads",
+    "glutes"
+   ]
+  },
+  "ex_334": {
+   "equipment": "none",
+   "pattern": "mobility",
+   "primary": [
+    "back",
+    "abs"
+   ]
+  },
+  "ex_336": {
+   "equipment": "none",
+   "pattern": "mobility",
+   "primary": [
+    "hips"
+   ]
+  },
+  "ex_337": {
+   "equipment": "none",
+   "pattern": "mobility",
+   "primary": [
+    "quads",
+    "hips"
+   ]
+  },
+  "ex_339": {
+   "equipment": "none",
+   "pattern": "mobility",
+   "primary": [
+    "adductors",
+    "glutes"
+   ]
+  },
+  "ex_343": {
+   "equipment": "none",
+   "pattern": "mobility",
+   "primary": [
+    "glutes",
+    "hips"
+   ]
+  },
+  "ex_344": {
+   "equipment": "none",
+   "pattern": "mobility",
+   "primary": [
+    "adductors"
+   ]
+  },
+  "ex_345": {
+   "equipment": "none",
+   "pattern": "mobility",
+   "primary": [
+    "adductors"
+   ]
+  },
+  "ex_349": {
+   "equipment": "foam_roller",
+   "pattern": "mobility",
+   "primary": [
+    "back"
+   ]
+  },
+  "ex_350": {
+   "equipment": "foam_roller",
+   "pattern": "mobility",
+   "primary": [
+    "quads"
+   ]
+  },
+  "ex_351": {
+   "equipment": "foam_roller",
+   "pattern": "mobility",
+   "primary": [
+    "glutes"
+   ]
+  },
+  "ex_352": {
+   "equipment": "foam_roller",
+   "pattern": "mobility",
+   "primary": [
+    "back"
+   ]
+  },
+  "ex_353": {
+   "equipment": "none",
+   "pattern": "mobility",
+   "primary": [
+    "chest",
+    "shoulders"
+   ]
+  },
+  "ex_355": {
+   "equipment": "pullup_bar",
+   "pattern": "mobility",
+   "primary": [
+    "back"
+   ]
+  },
+  "ex_356": {
+   "equipment": "none",
+   "pattern": "mobility",
+   "primary": [
+    "back"
+   ]
+  },
+  "ex_357": {
+   "equipment": "none",
+   "pattern": "mobility",
+   "primary": [
+    "hamstrings",
+    "calves"
+   ]
+  },
+  "ex_358": {
+   "equipment": "none",
+   "pattern": "mobility",
+   "primary": [
+    "traps"
+   ]
+  },
+  "ex_359": {
+   "equipment": "none",
+   "pattern": "mobility",
+   "primary": [
+    "calves"
+   ]
+  },
+  "ex_362": {
+   "equipment": "none",
+   "pattern": "mobility",
+   "primary": [
+    "shoulders"
+   ]
+  },
+  "ex_363": {
+   "equipment": "none",
+   "pattern": "mobility",
+   "primary": [
+    "hamstrings",
+    "abs"
+   ]
+  },
+  "ex_364": {
+   "equipment": "none",
+   "pattern": "mobility",
+   "primary": [
+    "hips",
+    "chest"
+   ]
+  },
+  "ex_365": {
+   "equipment": "none",
+   "pattern": "mobility",
+   "primary": [
+    "glutes",
+    "hips"
+   ]
+  },
+  "ex_366": {
+   "equipment": "dumbbell",
+   "pattern": "mobility",
+   "primary": [
+    "hamstrings",
+    "back"
+   ]
+  },
+  "ex_367": {
+   "equipment": "none",
+   "pattern": "mobility",
+   "primary": [
+    "adductors",
+    "hamstrings"
+   ]
+  }
+ }
+}

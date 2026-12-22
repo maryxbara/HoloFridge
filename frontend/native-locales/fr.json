@@ -1,0 +1,15 @@
+{
+  "ios": {
+    "CFBundleDisplayName": "Holo Fridge",
+    "NSCameraUsageDescription": "Holo Fridge utilise l'appareil photo pour scanner vos courses, codes-barres et tickets de caisse, afin d'ajouter les produits à votre frigo sans les saisir.",
+    "NSMicrophoneUsageDescription": "Holo Fridge utilise le micro pour que vous puissiez parler à Holo et suivre une recette sans les mains pendant que vous cuisinez.",
+    "NSHealthShareUsageDescription": "Holo lit l'énergie active, les pas et les entraînements pour afficher votre journée sur l'écran d'accueil.",
+    "NSUserTrackingUsageDescription": "Nous l'utilisons pour mesurer quelles publicités amènent des personnes sur HoloFridge. Cela ne change rien à ce que vous voyez dans l'app.",
+    "NSPhotoLibraryUsageDescription": "Holo Fridge utilise les photos que vous choisissez pour ajouter des courses, des tickets de caisse et des repas, ou pour définir votre photo de profil.",
+    "NSPhotoLibraryAddUsageDescription": "Holo Fridge enregistre dans votre photothèque l'image que vous avez choisi de partager.",
+    "NSHealthUpdateUsageDescription": "Holo n'écrit jamais dans Santé. Ce texte est exigé par le framework Santé auquel l'app est liée."
+  },
+  "android": {
+    "app_name": "Holo Fridge"
+  }
+}

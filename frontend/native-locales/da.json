@@ -1,0 +1,15 @@
+{
+  "ios": {
+    "CFBundleDisplayName": "Holo Fridge",
+    "NSCameraUsageDescription": "Holo Fridge bruger kameraet til at scanne dagligvarer, stregkoder og kvitteringer, så alt ryger i køleskabet, uden at du taster det ind.",
+    "NSMicrophoneUsageDescription": "Holo Fridge bruger mikrofonen, så du kan tale med Holo og følge en opskrift håndfrit, mens du laver mad.",
+    "NSHealthShareUsageDescription": "Holo læser aktiv energi, skridt og træning for at vise din dag på startskærmen.",
+    "NSUserTrackingUsageDescription": "Vi bruger dette til at måle, hvilke annoncer der bringer folk til HoloFridge. Det ændrer ikke, hvad du ser i appen.",
+    "NSPhotoLibraryUsageDescription": "Holo Fridge bruger de billeder, du vælger, til at tilføje dagligvarer, kvitteringer og måltider eller til at vælge dit profilbillede.",
+    "NSPhotoLibraryAddUsageDescription": "Holo Fridge gemmer det billede, du valgte at dele, i dit fotobibliotek.",
+    "NSHealthUpdateUsageDescription": "Holo skriver aldrig til Sundhed. Teksten kræves af Sundhed-frameworket, som appen bruger."
+  },
+  "android": {
+    "app_name": "Holo Fridge"
+  }
+}

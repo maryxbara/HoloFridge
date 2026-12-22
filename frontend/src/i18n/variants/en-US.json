@@ -1,0 +1,152 @@
+{
+  "onboarding": {
+    "setup": {
+      "household": {
+        "family": {
+          "subtitle": "Kids' favorites too"
+        }
+      },
+      "goals": {
+        "subtitle": "Choose what matters to you. Holo will prioritize it."
+      }
+    }
+  },
+  "trainer": {
+    "plan": {
+      "reasonPlaceholder": "Traveling next week…"
+    }
+  },
+  "products": {
+    "aubergine": "Eggplant",
+    "courgette": "Zucchini",
+    "yoghurt": "Yogurt",
+    "crisps": "Chips",
+    "coriander": "Cilantro",
+    "springonion": "Green onion"
+  },
+  "pricing": {
+    "autoRenewNotice": "Subscriptions renew automatically until canceled. Cancel anytime in your Apple ID settings, at least 24 hours before the current period ends."
+  },
+  "photo": {
+    "recognised": "Recognized items"
+  },
+  "achievementsV2": {
+    "badges": {
+      "holos_favourite": {
+        "title": "Holo's Favorite"
+      }
+    }
+  },
+  "shoppingV2": {
+    "filters": {
+      "favourites": "Favorites"
+    },
+    "mark": {
+      "favourite": "Favorite"
+    },
+    "empty": {
+      "favourites": "No favorites on the list yet, they appear once you cook with something a couple of times."
+    }
+  },
+  "shoppingV3": {
+    "bubbles": {
+      "label": {
+        "favourites": "Favorites"
+      }
+    }
+  },
+  "academy": {
+    "order": {
+      "onion_base": {
+        "s4": "Cook until translucent and sweet, without color."
+      },
+      "sauce": {
+        "why": "The brown bits in the pan are the flavor; butter at the end makes it shine."
+      }
+    },
+    "card": {
+      "n_fibre": "Fiber"
+    },
+    "nutrient": {
+      "fibre": "fiber"
+    },
+    "ripe": {
+      "tomato": {
+        "ripe": "deep color, gives a little"
+      }
+    },
+    "learn": {
+      "poultry_temp": {
+        "q": "What is the safe center temperature for chicken?",
+        "why": "Cook all poultry to 74 °C in the center."
+      },
+      "ground_temp": {
+        "q": "What is the safe center temperature for ground meat?",
+        "why": "Cook ground meat to 71 °C in the center."
+      },
+      "steak_temp": {
+        "q": "What is the safe center temperature for a steak, then rest?"
+      },
+      "fish_temp": {
+        "q": "What is the safe center temperature for fish?",
+        "why": "Cook fish and shellfish to 63 °C in the center."
+      },
+      "leftover_reheat": {
+        "q": "To what center temperature do leftovers go?",
+        "why": "Reheat leftovers to 74 °C in the center."
+      },
+      "no_counter_thaw": {
+        "a1": "Yes, if the center stays icy",
+        "why": "The outside enters the danger zone while the center is still frozen."
+      },
+      "marinate_fridge": {
+        "a2": "On the counter, so it takes the flavor faster"
+      },
+      "pink_chicken": {
+        "a2": "No, only a thermometer in the center tells you",
+        "why": "Color is not a sign of safety; 74 °C in the center is."
+      },
+      "ground_days": {
+        "q": "How long does raw ground meat keep in the fridge?",
+        "why": "Raw ground meat keeps 1 to 2 days in the fridge."
+      }
+    },
+    "mission": {
+      "sauce": {
+        "s2": "Soften them in the oil on low heat, without color."
+      },
+      "prep_two_days": {
+        "i2": "1 zucchini",
+        "s6": "Reheat a portion until steaming, 74 °C in the center, and eat it within 3 to 4 days."
+      }
+    },
+    "task": {
+      "photo": {
+        "holo": "Look at the color, not the clock."
+      }
+    }
+  },
+  "fridgeV2": {
+    "add": {
+      "say_d": "“Two liters of milk and six eggs”"
+    }
+  },
+  "savedV2": {
+    "favourites": "Favorites",
+    "empty_fav": "No favorites yet"
+  },
+  "collections": {
+    "local": {
+      "title": "Local favorites"
+    },
+    "steamer": {
+      "line": "Gentle cooking that keeps color and taste."
+    },
+    "easter": {
+      "line": "Paska, spring lamb and eggs colored from the kitchen."
+    },
+    "waffle": {
+      "line": "Sweet mornings and crispy savory ideas."
+    }
+  }
+}

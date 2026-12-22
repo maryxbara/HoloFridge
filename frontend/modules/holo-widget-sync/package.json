@@ -1,0 +1,13 @@
+{
+  "name": "holo-widget-sync",
+  "version": "1.0.0",
+  "description": "Reads pending shopping toggles from the Holo widget App Group.",
+  "main": "index.ts",
+  "license": "UNLICENSED",
+  "author": "Holo",
+  "homepage": "https://holofridge.app",
+  "peerDependencies": {
+    "expo": "*",
+    "react-native": "*"
+  }
+}

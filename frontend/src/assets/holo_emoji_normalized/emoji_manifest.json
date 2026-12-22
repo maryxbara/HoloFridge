@@ -1,0 +1,4578 @@
+[
+  {
+    "id": "emoji_0001",
+    "filename": "emoji_0001.png",
+    "sourceFilename": "01EE5A8C-9686-4301-A60F-80CFEFFD811A.PNG",
+    "label": "spoon",
+    "aliases": [
+      "cake",
+      "fork"
+    ],
+    "category": "kitchen_icons",
+    "bbox": {
+      "x": 82,
+      "y": 197,
+      "w": 860,
+      "h": 631
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0002",
+    "filename": "emoji_0002.png",
+    "sourceFilename": "04853EFA-E31F-4819-8873-68213D44081D.PNG",
+    "label": "chocolate",
+    "aliases": [
+      "cake",
+      "frosting"
+    ],
+    "category": "sweets",
+    "bbox": {
+      "x": 82,
+      "y": 101,
+      "w": 860,
+      "h": 823
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0003",
+    "filename": "emoji_0003.png",
+    "sourceFilename": "06130641-AC00-4EF9-A01E-A3D0AA0DE031.PNG",
+    "label": "green",
+    "aliases": [
+      "plant",
+      "bunch",
+      "leaves"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 370,
+      "y": 82,
+      "w": 284,
+      "h": 860
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0004",
+    "filename": "emoji_0004.png",
+    "sourceFilename": "07DD2290-5E81-40C0-9EDE-F9704A3BE0A2.PNG",
+    "label": "plate",
+    "aliases": [
+      "food",
+      "cake"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 83,
+      "y": 223,
+      "w": 859,
+      "h": 578
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0005",
+    "filename": "emoji_0005.png",
+    "sourceFilename": "08179FC7-CB0D-48AB-9A2B-D3114197073B.PNG",
+    "label": "doughnut",
+    "aliases": [
+      "frosted"
+    ],
+    "category": "desserts",
+    "bbox": {
+      "x": 314,
+      "y": 83,
+      "w": 397,
+      "h": 859
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0006",
+    "filename": "emoji_0006.png",
+    "sourceFilename": "0884F09A-42B1-4172-858D-CDCE7DAFAFD1.PNG",
+    "label": "broccoli",
+    "aliases": [
+      "meat",
+      "side"
+    ],
+    "category": "vegetables",
+    "bbox": {
+      "x": 82,
+      "y": 223,
+      "w": 860,
+      "h": 578
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0007",
+    "filename": "emoji_0007.png",
+    "sourceFilename": "0ADD4783-E0AE-4961-B4BA-FA320AFD2C08.PNG",
+    "label": "cake",
+    "aliases": [
+      "blue",
+      "frosting"
+    ],
+    "category": "desserts",
+    "bbox": {
+      "x": 82,
+      "y": 159,
+      "w": 860,
+      "h": 707
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0008",
+    "filename": "emoji_0008.png",
+    "sourceFilename": "0BCABF9B-E0A0-4574-BA81-BCA12D4B32ED.PNG",
+    "label": "green",
+    "aliases": [
+      "yellow",
+      "plant",
+      "stripe"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 82,
+      "y": 237,
+      "w": 860,
+      "h": 551
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0009",
+    "filename": "emoji_0009.png",
+    "sourceFilename": "0C55B118-FF7B-452D-843F-5F3E76646CB9.PNG",
+    "label": "pot",
+    "aliases": [
+      "flower",
+      "green"
+    ],
+    "category": "kitchen_icons",
+    "bbox": {
+      "x": 82,
+      "y": 127,
+      "w": 860,
+      "h": 770
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0010",
+    "filename": "emoji_0010.png",
+    "sourceFilename": "0D6512E9-3F07-48FD-8515-2EED2C8BD801.PNG",
+    "label": "bread",
+    "aliases": [
+      "plate",
+      "food",
+      "carrots"
+    ],
+    "category": "grains",
+    "bbox": {
+      "x": 109,
+      "y": 82,
+      "w": 806,
+      "h": 860
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0011",
+    "filename": "emoji_0011.png",
+    "sourceFilename": "0D97786B-1BFF-4245-B821-0C1ED20BC8E1.PNG",
+    "label": "plate",
+    "aliases": [
+      "food",
+      "cake"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 82,
+      "y": 240,
+      "w": 860,
+      "h": 544
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0012",
+    "filename": "emoji_0012.png",
+    "sourceFilename": "0FE3309E-9B72-49D8-8D50-46D8F89C9F40.PNG",
+    "label": "food",
+    "aliases": [
+      "pile",
+      "table"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 82,
+      "y": 156,
+      "w": 860,
+      "h": 712
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0013",
+    "filename": "emoji_0013.png",
+    "sourceFilename": "101A9253-AB03-420A-939B-3295D50F90C4.PNG",
+    "label": "plate",
+    "aliases": [
+      "substance"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 207,
+      "y": 82,
+      "w": 610,
+      "h": 860
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0014",
+    "filename": "emoji_0014.png",
+    "sourceFilename": "10B1C143-7660-43D0-A8B8-EF8711D151D6.PNG",
+    "label": "plate",
+    "aliases": [
+      "food",
+      "fish"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 82,
+      "y": 247,
+      "w": 860,
+      "h": 530
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0015",
+    "filename": "emoji_0015.png",
+    "sourceFilename": "1141F680-56FA-4DD5-A825-93CA32970A32.PNG",
+    "label": "cupcake",
+    "aliases": [
+      "frosting",
+      "top"
+    ],
+    "category": "desserts",
+    "bbox": {
+      "x": 302,
+      "y": 82,
+      "w": 420,
+      "h": 860
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0016",
+    "filename": "emoji_0016.png",
+    "sourceFilename": "12125132-5186-4ABF-AF99-222F383F0D6E.PNG",
+    "label": "house",
+    "aliases": [
+      "blue"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 82,
+      "y": 113,
+      "w": 860,
+      "h": 799
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0017",
+    "filename": "emoji_0017.png",
+    "sourceFilename": "1327F455-6C7B-41E4-94C3-3DEBFC772B91.PNG",
+    "label": "orange",
+    "aliases": [
+      "wood"
+    ],
+    "category": "fruits",
+    "bbox": {
+      "x": 82,
+      "y": 134,
+      "w": 860,
+      "h": 756
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0018",
+    "filename": "emoji_0018.png",
+    "sourceFilename": "13E8E2F7-2599-45CE-95C1-95B11621B4AB.PNG",
+    "label": "plate",
+    "aliases": [
+      "food",
+      "meat",
+      "vegetables"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 83,
+      "y": 247,
+      "w": 859,
+      "h": 531
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0019",
+    "filename": "emoji_0019.png",
+    "sourceFilename": "1445B42C-4713-40DB-8573-178850A9FE97.PNG",
+    "label": "chocolate",
+    "aliases": [
+      "wooden",
+      "table",
+      "topped",
+      "frosted",
+      "frosting"
+    ],
+    "category": "sweets",
+    "bbox": {
+      "x": 82,
+      "y": 227,
+      "w": 860,
+      "h": 570
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0020",
+    "filename": "emoji_0020.png",
+    "sourceFilename": "145D60A8-1733-4301-95EE-66B120BC2EB0.PNG",
+    "label": "plate",
+    "aliases": [
+      "topped",
+      "bunch",
+      "different",
+      "food"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 82,
+      "y": 237,
+      "w": 860,
+      "h": 551
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0021",
+    "filename": "emoji_0021.png",
+    "sourceFilename": "185F5E09-600C-4C69-BBF5-3B2C7053A4E7.PNG",
+    "label": "green",
+    "aliases": [
+      "plant",
+      "vase"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 334,
+      "y": 82,
+      "w": 356,
+      "h": 860
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0022",
+    "filename": "emoji_0022.png",
+    "sourceFilename": "18AC0B6A-8B3B-4725-B997-EAE3A25BF88B.PNG",
+    "label": "food",
+    "aliases": [
+      "hanging",
+      "rope"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 82,
+      "y": 263,
+      "w": 860,
+      "h": 498
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0023",
+    "filename": "emoji_0023.png",
+    "sourceFilename": "1A787C24-558F-443E-A030-46FC538CC61B.PNG",
+    "label": "cake",
+    "aliases": [
+      "red",
+      "frosting"
+    ],
+    "category": "desserts",
+    "bbox": {
+      "x": 222,
+      "y": 83,
+      "w": 581,
+      "h": 859
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0024",
+    "filename": "emoji_0024.png",
+    "sourceFilename": "1C44A727-E2F4-4823-BEC1-5639D71A8921.PNG",
+    "label": "hot dog",
+    "aliases": [
+      "hot",
+      "dog",
+      "mustard",
+      "ketchup",
+      "bun"
+    ],
+    "category": "meat",
+    "bbox": {
+      "x": 83,
+      "y": 210,
+      "w": 859,
+      "h": 605
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0025",
+    "filename": "emoji_0025.png",
+    "sourceFilename": "1D879BCA-6BD7-4215-9BBA-46C8AF9333CC.PNG",
+    "label": "green",
+    "aliases": [
+      "plant",
+      "flower"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 82,
+      "y": 177,
+      "w": 860,
+      "h": 671
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0026",
+    "filename": "emoji_0026.png",
+    "sourceFilename": "1D9BD529-26D0-4D41-B035-B5E7F25D180C.PNG",
+    "label": "plate",
+    "aliases": [
+      "topped",
+      "fish",
+      "vegetables"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 82,
+      "y": 256,
+      "w": 860,
+      "h": 512
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0027",
+    "filename": "emoji_0027.png",
+    "sourceFilename": "1E0E7A19-2458-4FEB-AFF2-B0406C257476.PNG",
+    "label": "glass",
+    "aliases": [
+      "object",
+      "jar"
+    ],
+    "category": "drinks",
+    "bbox": {
+      "x": 110,
+      "y": 82,
+      "w": 805,
+      "h": 860
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0028",
+    "filename": "emoji_0028.png",
+    "sourceFilename": "1E1116CE-F881-4412-9CBA-C2F4521E48EC.PNG",
+    "label": "broccoli",
+    "aliases": [
+      "cake",
+      "cheese"
+    ],
+    "category": "vegetables",
+    "bbox": {
+      "x": 82,
+      "y": 175,
+      "w": 860,
+      "h": 674
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0029",
+    "filename": "emoji_0029.png",
+    "sourceFilename": "1EC28AFF-97F5-4133-9E0D-E2542429D38B.PNG",
+    "label": "banana",
+    "aliases": [
+      "jar",
+      "food",
+      "spoon"
+    ],
+    "category": "fruits",
+    "bbox": {
+      "x": 82,
+      "y": 115,
+      "w": 860,
+      "h": 794
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0030",
+    "filename": "emoji_0030.png",
+    "sourceFilename": "1FAD1F4C-2256-426A-81D4-F57595C8343B.PNG",
+    "label": "broccoli",
+    "aliases": [
+      "pile",
+      "green",
+      "table"
+    ],
+    "category": "vegetables",
+    "bbox": {
+      "x": 219,
+      "y": 82,
+      "w": 587,
+      "h": 860
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0031",
+    "filename": "emoji_0031.png",
+    "sourceFilename": "203124EC-D31F-42E7-A804-1B85CB1CF7F3.PNG",
+    "label": "bottle",
+    "aliases": [],
+    "category": "drinks",
+    "bbox": {
+      "x": 286,
+      "y": 82,
+      "w": 453,
+      "h": 860
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0032",
+    "filename": "emoji_0032.png",
+    "sourceFilename": "209616FF-3FCA-4063-918C-4A68679D4DCF.PNG",
+    "label": "food",
+    "aliases": [
+      "item",
+      "sitting",
+      "paper"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 82,
+      "y": 123,
+      "w": 860,
+      "h": 778
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0033",
+    "filename": "emoji_0033.png",
+    "sourceFilename": "21939731-57B0-487D-AED8-046EE4E7DB69.PNG",
+    "label": "green",
+    "aliases": [
+      "plant",
+      "stem"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 214,
+      "y": 82,
+      "w": 597,
+      "h": 860
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0034",
+    "filename": "emoji_0034.png",
+    "sourceFilename": "21C83904-72C0-427C-A661-BA32005B2EC2.PNG",
+    "label": "green",
+    "aliases": [
+      "plant",
+      "stem"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 145,
+      "y": 82,
+      "w": 735,
+      "h": 860
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0035",
+    "filename": "emoji_0035.png",
+    "sourceFilename": "21C8544E-CF07-4DA7-92AD-F7F9270CB963.PNG",
+    "label": "box",
+    "aliases": [
+      "top"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 82,
+      "y": 93,
+      "w": 860,
+      "h": 839
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0036",
+    "filename": "emoji_0036.png",
+    "sourceFilename": "222AE36A-0A51-4667-9F89-3470B269A0EF.PNG",
+    "label": "green",
+    "aliases": [
+      "plant",
+      "flower"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 124,
+      "y": 82,
+      "w": 776,
+      "h": 860
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0037",
+    "filename": "emoji_0037.png",
+    "sourceFilename": "22C12397-B6C9-4F29-9A00-AF6EE3766CF1.PNG",
+    "label": "bowl",
+    "aliases": [
+      "food"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 83,
+      "y": 204,
+      "w": 859,
+      "h": 617
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0038",
+    "filename": "emoji_0038.png",
+    "sourceFilename": "251339FD-F53C-416A-AC67-410A032F687F.PNG",
+    "label": "hat",
+    "aliases": [
+      "surface"
+    ],
+    "category": "kitchen_icons",
+    "bbox": {
+      "x": 82,
+      "y": 222,
+      "w": 860,
+      "h": 580
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0039",
+    "filename": "emoji_0039.png",
+    "sourceFilename": "25D13151-7E89-4DA2-9A7D-6D4EC784788E.PNG",
+    "label": "broccoli",
+    "aliases": [
+      "cheese",
+      "plate"
+    ],
+    "category": "vegetables",
+    "bbox": {
+      "x": 82,
+      "y": 165,
+      "w": 860,
+      "h": 694
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0040",
+    "filename": "emoji_0040.png",
+    "sourceFilename": "299380A8-E1A3-4620-88F8-06ED30BB956B.PNG",
+    "label": "honey",
+    "aliases": [
+      "jar",
+      "table",
+      "top"
+    ],
+    "category": "sweets",
+    "bbox": {
+      "x": 82,
+      "y": 135,
+      "w": 860,
+      "h": 754
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0041",
+    "filename": "emoji_0041.png",
+    "sourceFilename": "2BCB127F-F667-4D1D-85C2-B4B5C97B4EBA.PNG",
+    "label": "vegetable",
+    "aliases": [
+      "fruit",
+      "table"
+    ],
+    "category": "vegetables",
+    "bbox": {
+      "x": 82,
+      "y": 164,
+      "w": 860,
+      "h": 697
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0042",
+    "filename": "emoji_0042.png",
+    "sourceFilename": "2F2C7544-9FC8-4C9F-B392-DB3A1682753F.PNG",
+    "label": "fruit",
+    "aliases": [
+      "bowl",
+      "dried",
+      "sitting",
+      "table"
+    ],
+    "category": "fruits",
+    "bbox": {
+      "x": 82,
+      "y": 117,
+      "w": 860,
+      "h": 790
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0043",
+    "filename": "emoji_0043.png",
+    "sourceFilename": "2FB4BEC4-098D-4F51-B589-60D5013958BD.PNG",
+    "label": "plate",
+    "aliases": [
+      "green",
+      "bunch",
+      "yellow",
+      "plants"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 82,
+      "y": 249,
+      "w": 860,
+      "h": 526
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0044",
+    "filename": "emoji_0044.png",
+    "sourceFilename": "348A32AF-D10B-4148-8DF0-CDF5219BCC2F.PNG",
+    "label": "fire",
+    "aliases": [
+      "hydrant"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 217,
+      "y": 82,
+      "w": 590,
+      "h": 860
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0045",
+    "filename": "emoji_0045.png",
+    "sourceFilename": "35B1D938-4C11-4509-9CF8-80C837561663.PNG",
+    "label": "plant",
+    "aliases": [
+      "green",
+      "leaf"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 83,
+      "y": 212,
+      "w": 859,
+      "h": 600
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0046",
+    "filename": "emoji_0046.png",
+    "sourceFilename": "3611E2B1-AC63-4A91-9E3E-BBED7DB78053.PNG",
+    "label": "orange",
+    "aliases": [
+      "glass",
+      "juice",
+      "slice",
+      "lemon"
+    ],
+    "category": "fruits",
+    "bbox": {
+      "x": 107,
+      "y": 82,
+      "w": 810,
+      "h": 860
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0047",
+    "filename": "emoji_0047.png",
+    "sourceFilename": "36DDB28F-DCBC-4E7C-A8D4-37869E20AB77.PNG",
+    "label": "kite",
+    "aliases": [
+      "air"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 304,
+      "y": 82,
+      "w": 417,
+      "h": 860
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0048",
+    "filename": "emoji_0048.png",
+    "sourceFilename": "37ABA24F-D0EC-41AA-8838-DD0072A1C6C8.PNG",
+    "label": "chocolate",
+    "aliases": [
+      "cake",
+      "frosting",
+      "top"
+    ],
+    "category": "sweets",
+    "bbox": {
+      "x": 82,
+      "y": 153,
+      "w": 860,
+      "h": 719
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0049",
+    "filename": "emoji_0049.png",
+    "sourceFilename": "389CAA6F-4A0C-4B2F-80CA-7049CEC8A653.PNG",
+    "label": "green",
+    "aliases": [
+      "plant",
+      "flower"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 83,
+      "y": 142,
+      "w": 859,
+      "h": 741
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0050",
+    "filename": "emoji_0050.png",
+    "sourceFilename": "3CD2E545-26F2-4460-BD10-6993D3E1736B.PNG",
+    "label": "strawberry",
+    "aliases": [
+      "cake",
+      "pink",
+      "frosting",
+      "top"
+    ],
+    "category": "fruits",
+    "bbox": {
+      "x": 248,
+      "y": 82,
+      "w": 529,
+      "h": 860
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0051",
+    "filename": "emoji_0051.png",
+    "sourceFilename": "3D2F295C-30A7-4E06-9B73-FE07E9C33C37.PNG",
+    "label": "fruit",
+    "aliases": [
+      "cut",
+      "red",
+      "flower"
+    ],
+    "category": "fruits",
+    "bbox": {
+      "x": 152,
+      "y": 83,
+      "w": 721,
+      "h": 859
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0052",
+    "filename": "emoji_0052.png",
+    "sourceFilename": "3FE59757-96FC-4503-871C-07169FA587DE.PNG",
+    "label": "water",
+    "aliases": [
+      "cake",
+      "amount"
+    ],
+    "category": "drinks",
+    "bbox": {
+      "x": 86,
+      "y": 82,
+      "w": 853,
+      "h": 860
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0053",
+    "filename": "emoji_0053.png",
+    "sourceFilename": "45A8666C-770A-408F-800C-4F90C7B08CAC.PNG",
+    "label": "bowl",
+    "aliases": [
+      "plant",
+      "top"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 82,
+      "y": 178,
+      "w": 860,
+      "h": 669
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0054",
+    "filename": "emoji_0054.png",
+    "sourceFilename": "46081C62-89AA-496F-808B-8FBF5288E01F.PNG",
+    "label": "green",
+    "aliases": [
+      "plant",
+      "stem"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 82,
+      "y": 149,
+      "w": 860,
+      "h": 727
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0055",
+    "filename": "emoji_0055.png",
+    "sourceFilename": "46AC9E1F-D212-43DA-9538-014CD92CBA28.PNG",
+    "label": "bread",
+    "aliases": [
+      "plate",
+      "food",
+      "carrots"
+    ],
+    "category": "grains",
+    "bbox": {
+      "x": 82,
+      "y": 211,
+      "w": 860,
+      "h": 602
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0056",
+    "filename": "emoji_0056.png",
+    "sourceFilename": "46E06083-966A-497F-933C-F486490F4FB2.PNG",
+    "label": "bread",
+    "aliases": [
+      "loaf",
+      "plate"
+    ],
+    "category": "grains",
+    "bbox": {
+      "x": 83,
+      "y": 197,
+      "w": 859,
+      "h": 630
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0057",
+    "filename": "emoji_0057.png",
+    "sourceFilename": "46EC4D69-B5BC-4BDE-9351-059DB27F3C0F.PNG",
+    "label": "green",
+    "aliases": [
+      "plant",
+      "bunch",
+      "leaves"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 93,
+      "y": 82,
+      "w": 839,
+      "h": 860
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0058",
+    "filename": "emoji_0058.png",
+    "sourceFilename": "473AB714-1822-49D9-A6D1-832DB308AD1B.PNG",
+    "label": "banana",
+    "aliases": [
+      "fruit",
+      "table"
+    ],
+    "category": "fruits",
+    "bbox": {
+      "x": 82,
+      "y": 217,
+      "w": 860,
+      "h": 591
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0059",
+    "filename": "emoji_0059.png",
+    "sourceFilename": "485BFA6F-8ECC-493B-8562-3E89374A9EF0.PNG",
+    "label": "cake",
+    "aliases": [
+      "bird"
+    ],
+    "category": "desserts",
+    "bbox": {
+      "x": 82,
+      "y": 159,
+      "w": 860,
+      "h": 707
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0060",
+    "filename": "emoji_0060.png",
+    "sourceFilename": "4A3933A9-EF9B-4CE1-B60E-CC89DE1CD88C.PNG",
+    "label": "plate",
+    "aliases": [
+      "topped",
+      "cow"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 204,
+      "y": 82,
+      "w": 617,
+      "h": 860
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0061",
+    "filename": "emoji_0061.png",
+    "sourceFilename": "4B6BC89A-7736-4D96-9147-BB45674D4DF3.PNG",
+    "label": "fruit",
+    "aliases": [
+      "fish"
+    ],
+    "category": "fruits",
+    "bbox": {
+      "x": 82,
+      "y": 253,
+      "w": 860,
+      "h": 519
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0062",
+    "filename": "emoji_0062.png",
+    "sourceFilename": "4B762898-26E0-4306-870D-5C347B63169E.PNG",
+    "label": "plate",
+    "aliases": [
+      "pair",
+      "donuts"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 147,
+      "y": 82,
+      "w": 731,
+      "h": 860
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0063",
+    "filename": "emoji_0063.png",
+    "sourceFilename": "4C6F158F-9E4A-466F-BC08-0F7FE70FB02B.PNG",
+    "label": "bird",
+    "aliases": [
+      "sitting",
+      "table"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 131,
+      "y": 82,
+      "w": 763,
+      "h": 860
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0064",
+    "filename": "emoji_0064.png",
+    "sourceFilename": "4D15A6A8-A5BC-4E6F-BEAA-D96B970CBB9F.PNG",
+    "label": "cake",
+    "aliases": [
+      "bunch",
+      "frosting"
+    ],
+    "category": "desserts",
+    "bbox": {
+      "x": 82,
+      "y": 90,
+      "w": 860,
+      "h": 845
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0065",
+    "filename": "emoji_0065.png",
+    "sourceFilename": "4DE4BB82-E981-4298-8C57-46E92CB5EC4C.PNG",
+    "label": "broccoli",
+    "aliases": [
+      "green",
+      "plant",
+      "frosting"
+    ],
+    "category": "vegetables",
+    "bbox": {
+      "x": 82,
+      "y": 161,
+      "w": 860,
+      "h": 703
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0066",
+    "filename": "emoji_0066.png",
+    "sourceFilename": "4F7E0258-D8EB-4BB0-B5B0-C90AD748BD09.PNG",
+    "label": "pot",
+    "aliases": [
+      "red",
+      "flower",
+      "blue"
+    ],
+    "category": "kitchen_icons",
+    "bbox": {
+      "x": 209,
+      "y": 82,
+      "w": 607,
+      "h": 860
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0067",
+    "filename": "emoji_0067.png",
+    "sourceFilename": "4FD69FCE-F03C-4706-8D89-7B69578D78BA.PNG",
+    "label": "sandwich",
+    "aliases": [
+      "pickle"
+    ],
+    "category": "fast_food",
+    "bbox": {
+      "x": 82,
+      "y": 248,
+      "w": 860,
+      "h": 529
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0068",
+    "filename": "emoji_0068.png",
+    "sourceFilename": "50FE2817-D21C-4148-B433-BEDF8798AFA2.PNG",
+    "label": "yellow",
+    "aliases": [
+      "cloth",
+      "bunch",
+      "stuff"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 83,
+      "y": 247,
+      "w": 859,
+      "h": 531
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0069",
+    "filename": "emoji_0069.png",
+    "sourceFilename": "5136AF02-1F25-4C1D-BE53-2A4BEC1E835E.PNG",
+    "label": "plate",
+    "aliases": [
+      "meat"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 82,
+      "y": 184,
+      "w": 860,
+      "h": 657
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0070",
+    "filename": "emoji_0070.png",
+    "sourceFilename": "529D2821-B13D-4970-9A9C-1A188E78FC04.PNG",
+    "label": "plate",
+    "aliases": [
+      "food",
+      "table"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 82,
+      "y": 301,
+      "w": 860,
+      "h": 423
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0071",
+    "filename": "emoji_0071.png",
+    "sourceFilename": "53131689-C614-4D9E-B956-52C245FE1EB7.PNG",
+    "label": "bread",
+    "aliases": [
+      "slice",
+      "cut",
+      "out"
+    ],
+    "category": "grains",
+    "bbox": {
+      "x": 82,
+      "y": 133,
+      "w": 860,
+      "h": 759
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0072",
+    "filename": "emoji_0072.png",
+    "sourceFilename": "54990836-DCB8-4DEC-82E7-1831880EAD29.PNG",
+    "label": "plate",
+    "aliases": [
+      "topped",
+      "bunch",
+      "different",
+      "types",
+      "vegetables"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 82,
+      "y": 169,
+      "w": 860,
+      "h": 686
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0073",
+    "filename": "emoji_0073.png",
+    "sourceFilename": "557B89B4-5B23-44CC-8412-B72D0FE4C667.PNG",
+    "label": "bread",
+    "aliases": [
+      "loaf",
+      "cake",
+      "top"
+    ],
+    "category": "grains",
+    "bbox": {
+      "x": 82,
+      "y": 189,
+      "w": 860,
+      "h": 647
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0074",
+    "filename": "emoji_0074.png",
+    "sourceFilename": "5626F0B6-27B7-4649-82E0-8F64098C3D50.PNG",
+    "label": "broccoli",
+    "aliases": [
+      "pile",
+      "table"
+    ],
+    "category": "vegetables",
+    "bbox": {
+      "x": 82,
+      "y": 165,
+      "w": 860,
+      "h": 695
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0075",
+    "filename": "emoji_0075.png",
+    "sourceFilename": "56B1D065-B89E-4BFA-A80D-80226FF688B7.PNG",
+    "label": "red",
+    "aliases": [
+      "suitcase",
+      "sitting",
+      "top",
+      "wall"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 173,
+      "y": 82,
+      "w": 678,
+      "h": 860
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0076",
+    "filename": "emoji_0076.png",
+    "sourceFilename": "5969EC77-3859-4CF2-AC6C-4A658B05F61C.PNG",
+    "label": "plate",
+    "aliases": [
+      "food",
+      "fish"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 82,
+      "y": 186,
+      "w": 860,
+      "h": 653
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0077",
+    "filename": "emoji_0077.png",
+    "sourceFilename": "59D3A025-E85C-4B63-9F94-2810FCFB4D82.PNG",
+    "label": "sandwich",
+    "aliases": [
+      "plate",
+      "food",
+      "cut"
+    ],
+    "category": "fast_food",
+    "bbox": {
+      "x": 82,
+      "y": 234,
+      "w": 860,
+      "h": 556
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0078",
+    "filename": "emoji_0078.png",
+    "sourceFilename": "5DB60051-C396-4787-9FDF-500672D35F99.PNG",
+    "label": "cloth",
+    "aliases": [
+      "bunch",
+      "yarn"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 82,
+      "y": 142,
+      "w": 860,
+      "h": 741
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0079",
+    "filename": "emoji_0079.png",
+    "sourceFilename": "5E63AA0D-76DC-49B9-97DD-F1C41563C378.PNG",
+    "label": "plate",
+    "aliases": [
+      "meat",
+      "vegetables"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 82,
+      "y": 185,
+      "w": 860,
+      "h": 655
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0080",
+    "filename": "emoji_0080.png",
+    "sourceFilename": "60307F87-5F2A-4214-95BF-279D9B08DE5B.PNG",
+    "label": "pizza",
+    "aliases": [
+      "lot",
+      "toppings"
+    ],
+    "category": "fast_food",
+    "bbox": {
+      "x": 82,
+      "y": 117,
+      "w": 860,
+      "h": 790
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0081",
+    "filename": "emoji_0081.png",
+    "sourceFilename": "60A0EE67-6FD3-48DA-B85D-90A0025385AB.PNG",
+    "label": "honey",
+    "aliases": [
+      "jar",
+      "cake"
+    ],
+    "category": "sweets",
+    "bbox": {
+      "x": 82,
+      "y": 114,
+      "w": 860,
+      "h": 797
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0082",
+    "filename": "emoji_0082.png",
+    "sourceFilename": "60DA3DB9-1FFF-4D7A-B09D-6F4E784A4024.PNG",
+    "label": "plate",
+    "aliases": [
+      "meat",
+      "fork"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 82,
+      "y": 205,
+      "w": 860,
+      "h": 615
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0083",
+    "filename": "emoji_0083.png",
+    "sourceFilename": "62E5F593-7AB6-4981-B4A0-F9A87C4868B7.PNG",
+    "label": "chocolate",
+    "aliases": [
+      "frosted",
+      "doughnut",
+      "frosting"
+    ],
+    "category": "sweets",
+    "bbox": {
+      "x": 300,
+      "y": 83,
+      "w": 424,
+      "h": 859
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0084",
+    "filename": "emoji_0084.png",
+    "sourceFilename": "65231220-7E9F-497F-A1BD-E735268B4433.PNG",
+    "label": "cake",
+    "aliases": [
+      "flower"
+    ],
+    "category": "desserts",
+    "bbox": {
+      "x": 180,
+      "y": 82,
+      "w": 665,
+      "h": 860
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0085",
+    "filename": "emoji_0085.png",
+    "sourceFilename": "65FFF765-0DD7-42D2-B855-A22D106F5901.PNG",
+    "label": "fruit",
+    "aliases": [
+      "bowl"
+    ],
+    "category": "fruits",
+    "bbox": {
+      "x": 82,
+      "y": 194,
+      "w": 860,
+      "h": 636
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0086",
+    "filename": "emoji_0086.png",
+    "sourceFilename": "69255948-AF7B-4481-9744-638131EC7B98.PNG",
+    "label": "cake",
+    "aliases": [
+      "frosted"
+    ],
+    "category": "desserts",
+    "bbox": {
+      "x": 82,
+      "y": 225,
+      "w": 860,
+      "h": 574
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0087",
+    "filename": "emoji_0087.png",
+    "sourceFilename": "6A9AE7B7-F9F7-4E27-A348-18C2AB1E6FF0.PNG",
+    "label": "apple",
+    "aliases": [
+      "red"
+    ],
+    "category": "fruits",
+    "bbox": {
+      "x": 146,
+      "y": 82,
+      "w": 732,
+      "h": 860
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0088",
+    "filename": "emoji_0088.png",
+    "sourceFilename": "6BA03A26-59F7-4B80-94FD-BCC71FA2615E.PNG",
+    "label": "fruit",
+    "aliases": [
+      "glass",
+      "jar"
+    ],
+    "category": "fruits",
+    "bbox": {
+      "x": 220,
+      "y": 82,
+      "w": 584,
+      "h": 860
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0089",
+    "filename": "emoji_0089.png",
+    "sourceFilename": "6BA1F7AB-61E9-4A32-8963-57C128A7B321.PNG",
+    "label": "coffee",
+    "aliases": [
+      "plate",
+      "food",
+      "cup",
+      "spoon"
+    ],
+    "category": "drinks",
+    "bbox": {
+      "x": 82,
+      "y": 144,
+      "w": 860,
+      "h": 737
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0090",
+    "filename": "emoji_0090.png",
+    "sourceFilename": "6BAC7E7C-D402-4D33-99F3-5C261DB4D181.PNG",
+    "label": "food",
+    "aliases": [
+      "table"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 82,
+      "y": 269,
+      "w": 860,
+      "h": 486
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0091",
+    "filename": "emoji_0091.png",
+    "sourceFilename": "6C469DC7-DC87-49F6-8ED2-D2E0B111B31A.PNG",
+    "label": "yellow",
+    "aliases": [
+      "frisbee",
+      "sticking",
+      "out",
+      "cloth"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 82,
+      "y": 207,
+      "w": 860,
+      "h": 611
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0092",
+    "filename": "emoji_0092.png",
+    "sourceFilename": "6D227B9B-ECFE-45A7-8236-C70517BC7478.PNG",
+    "label": "orange",
+    "aliases": [
+      "striped",
+      "fish",
+      "beach"
+    ],
+    "category": "fruits",
+    "bbox": {
+      "x": 82,
+      "y": 246,
+      "w": 860,
+      "h": 533
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0093",
+    "filename": "emoji_0093.png",
+    "sourceFilename": "6D701C4E-9565-4FDD-B5B5-71A106D1843C.PNG",
+    "label": "close",
+    "aliases": [
+      "up",
+      "plant",
+      "green",
+      "leaves"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 82,
+      "y": 96,
+      "w": 860,
+      "h": 833
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0094",
+    "filename": "emoji_0094.png",
+    "sourceFilename": "700468A8-3619-4F0C-BA65-A876EA9A7D92.PNG",
+    "label": "object",
+    "aliases": [
+      "sitting",
+      "table"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 254,
+      "y": 83,
+      "w": 517,
+      "h": 859
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0095",
+    "filename": "emoji_0095.png",
+    "sourceFilename": "70AD042E-F88C-4DB2-AECB-276BBCFD7F48.PNG",
+    "label": "spoon",
+    "aliases": [
+      "frying",
+      "pan"
+    ],
+    "category": "kitchen_icons",
+    "bbox": {
+      "x": 82,
+      "y": 181,
+      "w": 860,
+      "h": 663
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0096",
+    "filename": "emoji_0096.png",
+    "sourceFilename": "7244404C-4DB2-46BB-A173-E76241792229.PNG",
+    "label": "fish",
+    "aliases": [
+      "mouth"
+    ],
+    "category": "fish",
+    "bbox": {
+      "x": 83,
+      "y": 244,
+      "w": 859,
+      "h": 536
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0097",
+    "filename": "emoji_0097.png",
+    "sourceFilename": "74B89246-74B0-4D2C-A31C-CD77951A42BE.PNG",
+    "label": "broccoli",
+    "aliases": [
+      "close",
+      "up",
+      "plant"
+    ],
+    "category": "vegetables",
+    "bbox": {
+      "x": 104,
+      "y": 82,
+      "w": 816,
+      "h": 860
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0098",
+    "filename": "emoji_0098.png",
+    "sourceFilename": "786B6F6F-726D-4B81-BBE4-451CE146F4DB.PNG",
+    "label": "blue",
+    "aliases": [
+      "striped",
+      "green",
+      "plants"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 82,
+      "y": 137,
+      "w": 860,
+      "h": 750
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0099",
+    "filename": "emoji_0099.png",
+    "sourceFilename": "7962F9B1-D8D2-4E68-9999-F6913DF173B8.PNG",
+    "label": "broccoli",
+    "aliases": [
+      "cake",
+      "slice"
+    ],
+    "category": "vegetables",
+    "bbox": {
+      "x": 82,
+      "y": 155,
+      "w": 860,
+      "h": 715
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0100",
+    "filename": "emoji_0100.png",
+    "sourceFilename": "7B181BA1-1519-4211-919B-467C092A6785.PNG",
+    "label": "food",
+    "aliases": [
+      "pile",
+      "table"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 82,
+      "y": 216,
+      "w": 860,
+      "h": 593
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0101",
+    "filename": "emoji_0101.png",
+    "sourceFilename": "800F3967-E4F6-4148-B0C9-64633E23BD52.PNG",
+    "label": "bottle",
+    "aliases": [
+      "bowl",
+      "fruit",
+      "water"
+    ],
+    "category": "drinks",
+    "bbox": {
+      "x": 194,
+      "y": 82,
+      "w": 637,
+      "h": 860
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0102",
+    "filename": "emoji_0102.png",
+    "sourceFilename": "808ACB18-6EC2-4892-8177-1608664DC97F.PNG",
+    "label": "plate",
+    "aliases": [
+      "food"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 82,
+      "y": 227,
+      "w": 860,
+      "h": 570
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0103",
+    "filename": "emoji_0103.png",
+    "sourceFilename": "81153D62-781B-463E-9F84-D998F71CD26A.PNG",
+    "label": "plate",
+    "aliases": [
+      "meat"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 82,
+      "y": 177,
+      "w": 860,
+      "h": 671
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0104",
+    "filename": "emoji_0104.png",
+    "sourceFilename": "814B3E68-252E-44C1-B765-CD5BB3048D52.PNG",
+    "label": "orange",
+    "aliases": [
+      "glass",
+      "juice",
+      "slice"
+    ],
+    "category": "fruits",
+    "bbox": {
+      "x": 82,
+      "y": 126,
+      "w": 860,
+      "h": 772
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0105",
+    "filename": "emoji_0105.png",
+    "sourceFilename": "81744393-A8FB-4E85-884C-B9504B9EE543.PNG",
+    "label": "close",
+    "aliases": [
+      "up",
+      "green",
+      "plant"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 119,
+      "y": 82,
+      "w": 786,
+      "h": 860
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0106",
+    "filename": "emoji_0106.png",
+    "sourceFilename": "82501772-10AE-4792-AC2C-E5370DF21BBD.PNG",
+    "label": "food",
+    "aliases": [
+      "sitting",
+      "table"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 139,
+      "y": 82,
+      "w": 746,
+      "h": 860
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0107",
+    "filename": "emoji_0107.png",
+    "sourceFilename": "8316A351-597A-40D1-97E6-A2D13595219C.PNG",
+    "label": "object",
+    "aliases": [
+      "middle",
+      "blue"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 127,
+      "y": 82,
+      "w": 771,
+      "h": 860
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0108",
+    "filename": "emoji_0108.png",
+    "sourceFilename": "833FDE39-FEDF-43EC-8FD1-D2D09ADF31C8.PNG",
+    "label": "orange",
+    "aliases": [
+      "sitting",
+      "top",
+      "green",
+      "plant"
+    ],
+    "category": "fruits",
+    "bbox": {
+      "x": 107,
+      "y": 82,
+      "w": 811,
+      "h": 860
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0109",
+    "filename": "emoji_0109.png",
+    "sourceFilename": "83635D45-E826-434C-BCF3-3A007518296C.PNG",
+    "label": "pile",
+    "aliases": [
+      "different",
+      "donuts",
+      "surface"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 83,
+      "y": 229,
+      "w": 859,
+      "h": 567
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0110",
+    "filename": "emoji_0110.png",
+    "sourceFilename": "83B4BEDC-1746-4E0A-9042-0753782B5D62.PNG",
+    "label": "bowl",
+    "aliases": [
+      "pot",
+      "plant",
+      "food"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 90,
+      "y": 82,
+      "w": 845,
+      "h": 860
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0111",
+    "filename": "emoji_0111.png",
+    "sourceFilename": "851B3594-7B88-4A06-8431-FBAD61724EC5.PNG",
+    "label": "green",
+    "aliases": [],
+    "category": "other",
+    "bbox": {
+      "x": 82,
+      "y": 113,
+      "w": 860,
+      "h": 798
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0112",
+    "filename": "emoji_0112.png",
+    "sourceFilename": "862C51DF-F7CB-4791-BA6D-3CBEEAB12CCF.PNG",
+    "label": "pile",
+    "aliases": [
+      "doughnuts",
+      "table"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 83,
+      "y": 228,
+      "w": 859,
+      "h": 568
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0113",
+    "filename": "emoji_0113.png",
+    "sourceFilename": "868ECD5B-BBDB-4190-B64D-CD71F8BD2D7F.PNG",
+    "label": "bowl",
+    "aliases": [
+      "green",
+      "flower"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 82,
+      "y": 136,
+      "w": 860,
+      "h": 752
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0114",
+    "filename": "emoji_0114.png",
+    "sourceFilename": "86DA7F35-DFF9-446D-A48F-AA9E77B234C4.PNG",
+    "label": "plate",
+    "aliases": [
+      "red",
+      "cake",
+      "sitting",
+      "top"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 183,
+      "y": 83,
+      "w": 658,
+      "h": 859
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0115",
+    "filename": "emoji_0115.png",
+    "sourceFilename": "87E14B17-E0A8-48B7-A7E2-A96CA4C97458.PNG",
+    "label": "jewelry",
+    "aliases": [
+      "wood"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 171,
+      "y": 82,
+      "w": 682,
+      "h": 860
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0116",
+    "filename": "emoji_0116.png",
+    "sourceFilename": "88D92982-B7E8-4512-8560-68F8F6927B12.PNG",
+    "label": "plate",
+    "aliases": [
+      "stuffed",
+      "animal"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 83,
+      "y": 231,
+      "w": 859,
+      "h": 563
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0117",
+    "filename": "emoji_0117.png",
+    "sourceFilename": "89ABC4CA-5452-4072-A442-A24556425410.PNG",
+    "label": "meat",
+    "aliases": [
+      "side",
+      "vegetables"
+    ],
+    "category": "meat",
+    "bbox": {
+      "x": 82,
+      "y": 199,
+      "w": 860,
+      "h": 627
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0118",
+    "filename": "emoji_0118.png",
+    "sourceFilename": "89C0C2A4-3311-4E10-93B9-AD179958B01B.PNG",
+    "label": "plate",
+    "aliases": [
+      "topped",
+      "green",
+      "looking",
+      "food"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 159,
+      "y": 82,
+      "w": 706,
+      "h": 860
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0119",
+    "filename": "emoji_0119.png",
+    "sourceFilename": "8B5C2125-5205-4CE2-864E-9F285E967E85.PNG",
+    "label": "bowl",
+    "aliases": [
+      "green",
+      "plants"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 132,
+      "y": 82,
+      "w": 760,
+      "h": 860
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0120",
+    "filename": "emoji_0120.png",
+    "sourceFilename": "8C4C31B9-8E4A-44C3-BEAA-9B6015B47DAD.PNG",
+    "label": "pile",
+    "aliases": [
+      "dried",
+      "up",
+      "plants",
+      "table"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 82,
+      "y": 206,
+      "w": 860,
+      "h": 612
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0121",
+    "filename": "emoji_0121.png",
+    "sourceFilename": "8CAE71B1-BB5C-4EB5-B07E-0C6D2570F3B3.PNG",
+    "label": "plate",
+    "aliases": [
+      "bunch",
+      "different",
+      "types",
+      "food"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 114,
+      "y": 82,
+      "w": 796,
+      "h": 860
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0122",
+    "filename": "emoji_0122.png",
+    "sourceFilename": "8CE7B202-0481-40E9-B7A7-1E2FED26AE3F.PNG",
+    "label": "french fries",
+    "aliases": [
+      "hamburger",
+      "side",
+      "french",
+      "fries"
+    ],
+    "category": "fast_food",
+    "bbox": {
+      "x": 82,
+      "y": 135,
+      "w": 860,
+      "h": 755
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0123",
+    "filename": "emoji_0123.png",
+    "sourceFilename": "8E035BBA-C3CB-4D9D-AB08-A487E3D76F97.PNG",
+    "label": "cake",
+    "aliases": [
+      "red",
+      "frosting",
+      "top"
+    ],
+    "category": "desserts",
+    "bbox": {
+      "x": 187,
+      "y": 83,
+      "w": 651,
+      "h": 859
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0124",
+    "filename": "emoji_0124.png",
+    "sourceFilename": "8E92FBF5-CD6A-4E89-955A-CBC822CAFD60.PNG",
+    "label": "food",
+    "aliases": [
+      "sitting",
+      "table"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 82,
+      "y": 132,
+      "w": 860,
+      "h": 761
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0125",
+    "filename": "emoji_0125.png",
+    "sourceFilename": "907B6A2F-7372-475D-88B8-2138B9BC9ECF.PNG",
+    "label": "towel",
+    "aliases": [
+      "sitting",
+      "surface"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 82,
+      "y": 207,
+      "w": 860,
+      "h": 610
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0126",
+    "filename": "emoji_0126.png",
+    "sourceFilename": "92BF6414-B2D8-41D8-9BC1-D32F4C42EC8A.PNG",
+    "label": "fish",
+    "aliases": [
+      "side",
+      "vegetables"
+    ],
+    "category": "fish",
+    "bbox": {
+      "x": 82,
+      "y": 210,
+      "w": 860,
+      "h": 605
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0127",
+    "filename": "emoji_0127.png",
+    "sourceFilename": "94ADA43C-9E2F-43CA-9CA3-27A3499CDB50.PNG",
+    "label": "pile",
+    "aliases": [
+      "green",
+      "vegetables",
+      "table"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 82,
+      "y": 109,
+      "w": 860,
+      "h": 807
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0128",
+    "filename": "emoji_0128.png",
+    "sourceFilename": "953B356A-1F94-48B6-896A-FDAD6BCB2C5F.PNG",
+    "label": "honey",
+    "aliases": [
+      "jar",
+      "coca",
+      "cola"
+    ],
+    "category": "sweets",
+    "bbox": {
+      "x": 82,
+      "y": 108,
+      "w": 860,
+      "h": 809
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0129",
+    "filename": "emoji_0129.png",
+    "sourceFilename": "953DA9AD-5C8C-4210-A33E-EE98E0DCDEAB.PNG",
+    "label": "food",
+    "aliases": [
+      "pile",
+      "table"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 82,
+      "y": 139,
+      "w": 860,
+      "h": 747
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0130",
+    "filename": "emoji_0130.png",
+    "sourceFilename": "956EDA9A-7316-4F11-913B-9FE23CE10BD6.PNG",
+    "label": "orange",
+    "aliases": [
+      "red",
+      "fruit",
+      "top"
+    ],
+    "category": "fruits",
+    "bbox": {
+      "x": 82,
+      "y": 103,
+      "w": 860,
+      "h": 818
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0131",
+    "filename": "emoji_0131.png",
+    "sourceFilename": "958F608E-1498-4FA8-9005-F0C62B45A72B.PNG",
+    "label": "plate",
+    "aliases": [
+      "red",
+      "flower"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 82,
+      "y": 252,
+      "w": 860,
+      "h": 520
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0132",
+    "filename": "emoji_0132.png",
+    "sourceFilename": "9624608D-4AC9-4D49-A6F0-95A654D80260.PNG",
+    "label": "plate",
+    "aliases": [
+      "food",
+      "flower"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 83,
+      "y": 207,
+      "w": 859,
+      "h": 611
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0133",
+    "filename": "emoji_0133.png",
+    "sourceFilename": "96CF0510-F473-420C-B51A-982552B13966.PNG",
+    "label": "pot",
+    "aliases": [
+      "green",
+      "flower"
+    ],
+    "category": "kitchen_icons",
+    "bbox": {
+      "x": 160,
+      "y": 82,
+      "w": 704,
+      "h": 860
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0134",
+    "filename": "emoji_0134.png",
+    "sourceFilename": "971AD8A8-817A-4AC4-A809-67259EEF84EB.PNG",
+    "label": "plate",
+    "aliases": [
+      "meat"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 82,
+      "y": 181,
+      "w": 860,
+      "h": 663
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0135",
+    "filename": "emoji_0135.png",
+    "sourceFilename": "971E30F1-5C29-404A-9C9F-8406ED725546.PNG",
+    "label": "painting",
+    "aliases": [
+      "dragon",
+      "clock"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 82,
+      "y": 123,
+      "w": 860,
+      "h": 778
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0136",
+    "filename": "emoji_0136.png",
+    "sourceFilename": "986F0FA8-19FE-41AC-9E55-1E6D8CA8B372.PNG",
+    "label": "ice cream",
+    "aliases": [
+      "plate",
+      "topped",
+      "strawberry",
+      "ice",
+      "cream"
+    ],
+    "category": "dairy",
+    "bbox": {
+      "x": 200,
+      "y": 82,
+      "w": 624,
+      "h": 860
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0137",
+    "filename": "emoji_0137.png",
+    "sourceFilename": "9A95CE6F-6D8B-485F-893D-5697ABDC81EA.PNG",
+    "label": "plate",
+    "aliases": [
+      "food"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 82,
+      "y": 96,
+      "w": 860,
+      "h": 832
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0138",
+    "filename": "emoji_0138.png",
+    "sourceFilename": "9A95ED37-C6B9-483B-88CF-81BD4CC44139.PNG",
+    "label": "banana",
+    "aliases": [
+      "plate",
+      "food",
+      "fruit"
+    ],
+    "category": "fruits",
+    "bbox": {
+      "x": 82,
+      "y": 132,
+      "w": 860,
+      "h": 760
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0139",
+    "filename": "emoji_0139.png",
+    "sourceFilename": "9AA06213-8B51-4DDD-9B8F-8B965C5B68BD.PNG",
+    "label": "strawberry",
+    "aliases": [
+      "plate",
+      "topped",
+      "banana"
+    ],
+    "category": "fruits",
+    "bbox": {
+      "x": 82,
+      "y": 205,
+      "w": 860,
+      "h": 614
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0140",
+    "filename": "emoji_0140.png",
+    "sourceFilename": "9CB9E9AC-89B1-4537-86C6-BD0F5169E607.PNG",
+    "label": "broccoli",
+    "aliases": [
+      "pile",
+      "green",
+      "table"
+    ],
+    "category": "vegetables",
+    "bbox": {
+      "x": 133,
+      "y": 82,
+      "w": 758,
+      "h": 860
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0141",
+    "filename": "emoji_0141.png",
+    "sourceFilename": "9D449665-ADE9-48B4-8885-C2BB2860BBEB.PNG",
+    "label": "green",
+    "aliases": [
+      "bird",
+      "standing",
+      "middle",
+      "tree"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 336,
+      "y": 82,
+      "w": 352,
+      "h": 860
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0142",
+    "filename": "emoji_0142.png",
+    "sourceFilename": "9E21B5EF-CA00-4442-BDB1-2824C5627C18.PNG",
+    "label": "fish",
+    "aliases": [
+      "bunch",
+      "vegetables"
+    ],
+    "category": "fish",
+    "bbox": {
+      "x": 82,
+      "y": 241,
+      "w": 860,
+      "h": 543
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0143",
+    "filename": "emoji_0143.png",
+    "sourceFilename": "9F3249A2-1CE4-405A-89B5-FD4FFAEB8696.PNG",
+    "label": "hot dog",
+    "aliases": [
+      "plate",
+      "food",
+      "hot",
+      "dog",
+      "vegetables"
+    ],
+    "category": "meat",
+    "bbox": {
+      "x": 82,
+      "y": 181,
+      "w": 860,
+      "h": 662
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0144",
+    "filename": "emoji_0144.png",
+    "sourceFilename": "A92A41B9-2ECF-4E04-AFB6-365A5B8D2DE4.PNG",
+    "label": "cake",
+    "aliases": [
+      "frosting"
+    ],
+    "category": "desserts",
+    "bbox": {
+      "x": 82,
+      "y": 229,
+      "w": 860,
+      "h": 566
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0145",
+    "filename": "emoji_0145.png",
+    "sourceFilename": "AC11E596-C3AC-413D-8CFC-A826006A40DB.PNG",
+    "label": "apple",
+    "aliases": [
+      "fruit",
+      "cut"
+    ],
+    "category": "fruits",
+    "bbox": {
+      "x": 82,
+      "y": 146,
+      "w": 860,
+      "h": 733
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0146",
+    "filename": "emoji_0146.png",
+    "sourceFilename": "AE46AA0A-6643-40B7-86C3-5235C7A623D6.PNG",
+    "label": "food",
+    "aliases": [],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 82,
+      "y": 155,
+      "w": 860,
+      "h": 715
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0147",
+    "filename": "emoji_0147.png",
+    "sourceFilename": "AF662AC8-8F65-479B-85D3-524C5213E350.PNG",
+    "label": "food",
+    "aliases": [
+      "surface"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 82,
+      "y": 244,
+      "w": 860,
+      "h": 537
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0148",
+    "filename": "emoji_0148.png",
+    "sourceFilename": "AF9E043D-668A-429E-93EB-0A73572E9302.PNG",
+    "label": "plate",
+    "aliases": [
+      "food"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 82,
+      "y": 210,
+      "w": 860,
+      "h": 605
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0149",
+    "filename": "emoji_0149.png",
+    "sourceFilename": "B0734C52-011F-4A97-8C9B-964D5F0DDCF1.PNG",
+    "label": "green",
+    "aliases": [
+      "plant",
+      "leaf"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 154,
+      "y": 82,
+      "w": 716,
+      "h": 860
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0150",
+    "filename": "emoji_0150.png",
+    "sourceFilename": "B1AD039E-87BE-43B4-BD96-0EBB687AE947.PNG",
+    "label": "cake",
+    "aliases": [
+      "bowl",
+      "filled"
+    ],
+    "category": "desserts",
+    "bbox": {
+      "x": 82,
+      "y": 159,
+      "w": 860,
+      "h": 707
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0151",
+    "filename": "emoji_0151.png",
+    "sourceFilename": "B28A4467-EAB8-480C-8403-742E46C1D822.PNG",
+    "label": "pizza",
+    "aliases": [
+      "slices",
+      "paper",
+      "plate"
+    ],
+    "category": "fast_food",
+    "bbox": {
+      "x": 83,
+      "y": 268,
+      "w": 859,
+      "h": 488
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0152",
+    "filename": "emoji_0152.png",
+    "sourceFilename": "B4248052-A423-4FEB-9D5F-0393C85973DB.PNG",
+    "label": "banana",
+    "aliases": [
+      "sitting",
+      "peel"
+    ],
+    "category": "fruits",
+    "bbox": {
+      "x": 91,
+      "y": 82,
+      "w": 843,
+      "h": 860
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0153",
+    "filename": "emoji_0153.png",
+    "sourceFilename": "B924B5A8-DA07-4F60-A900-3FBBC3F60B28.PNG",
+    "label": "object",
+    "aliases": [
+      "top"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 82,
+      "y": 155,
+      "w": 860,
+      "h": 714
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0154",
+    "filename": "emoji_0154.png",
+    "sourceFilename": "B9D0DA03-E2C7-4F00-9CDF-F3B00F14B1EE.PNG",
+    "label": "coffee",
+    "aliases": [
+      "cup",
+      "green",
+      "flower"
+    ],
+    "category": "drinks",
+    "bbox": {
+      "x": 82,
+      "y": 93,
+      "w": 860,
+      "h": 839
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0155",
+    "filename": "emoji_0155.png",
+    "sourceFilename": "BC69DE68-EFB3-411E-B061-C51CB6C4BE6B.PNG",
+    "label": "green",
+    "aliases": [
+      "plant",
+      "top"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 82,
+      "y": 138,
+      "w": 860,
+      "h": 748
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0156",
+    "filename": "emoji_0156.png",
+    "sourceFilename": "BFC5CEAD-6656-4A14-AF3B-930E1975C82D.PNG",
+    "label": "cheese",
+    "aliases": [
+      "covered"
+    ],
+    "category": "dairy",
+    "bbox": {
+      "x": 82,
+      "y": 155,
+      "w": 860,
+      "h": 715
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0157",
+    "filename": "emoji_0157.png",
+    "sourceFilename": "C1BAB108-A4DA-4D5B-8237-0E96CDDBB623.PNG",
+    "label": "cake",
+    "aliases": [
+      "flower"
+    ],
+    "category": "desserts",
+    "bbox": {
+      "x": 82,
+      "y": 98,
+      "w": 860,
+      "h": 829
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0158",
+    "filename": "emoji_0158.png",
+    "sourceFilename": "C2A16D7C-66AF-4261-9A71-A6C656313B6F.PNG",
+    "label": "object",
+    "aliases": [
+      "air"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 82,
+      "y": 263,
+      "w": 860,
+      "h": 498
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0159",
+    "filename": "emoji_0159.png",
+    "sourceFilename": "C3F0ED9C-FC14-4F4E-9CD0-9190DDBE4FD6.PNG",
+    "label": "plant",
+    "aliases": [
+      "bunch",
+      "leaves"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 214,
+      "y": 82,
+      "w": 597,
+      "h": 860
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0160",
+    "filename": "emoji_0160.png",
+    "sourceFilename": "C5216193-C516-4E03-A717-44E4503FD9B2.PNG",
+    "label": "sandwich",
+    "aliases": [
+      "side",
+      "lettuce",
+      "cheese"
+    ],
+    "category": "fast_food",
+    "bbox": {
+      "x": 160,
+      "y": 82,
+      "w": 705,
+      "h": 860
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0161",
+    "filename": "emoji_0161.png",
+    "sourceFilename": "C5F5C720-D4E5-4D76-A7AC-5C23882AE7B6.PNG",
+    "label": "coffee",
+    "aliases": [
+      "cup",
+      "green",
+      "flower"
+    ],
+    "category": "drinks",
+    "bbox": {
+      "x": 82,
+      "y": 87,
+      "w": 860,
+      "h": 850
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0162",
+    "filename": "emoji_0162.png",
+    "sourceFilename": "C7663A0F-A067-48E8-8DC1-FE0954405C58.PNG",
+    "label": "green",
+    "aliases": [
+      "yellow"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 124,
+      "y": 82,
+      "w": 777,
+      "h": 860
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0163",
+    "filename": "emoji_0163.png",
+    "sourceFilename": "C89BA2AF-73BD-4EDC-B97B-25618F674DE0.PNG",
+    "label": "food",
+    "aliases": [
+      "surface"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 82,
+      "y": 271,
+      "w": 860,
+      "h": 483
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0164",
+    "filename": "emoji_0164.png",
+    "sourceFilename": "C93AE5C5-1707-4D1C-B8C0-E7E2C95297A5.PNG",
+    "label": "fish",
+    "aliases": [],
+    "category": "fish",
+    "bbox": {
+      "x": 82,
+      "y": 248,
+      "w": 860,
+      "h": 529
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0165",
+    "filename": "emoji_0165.png",
+    "sourceFilename": "C98E48DE-3775-436D-83C9-798F1FBA6DF7.PNG",
+    "label": "hot dog",
+    "aliases": [
+      "plate",
+      "food",
+      "hot",
+      "dog"
+    ],
+    "category": "meat",
+    "bbox": {
+      "x": 84,
+      "y": 82,
+      "w": 856,
+      "h": 860
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0166",
+    "filename": "emoji_0166.png",
+    "sourceFilename": "C995FC98-CB0F-4551-9B33-B2242B1D5232.PNG",
+    "label": "pile",
+    "aliases": [
+      "green",
+      "yellow",
+      "vegetables",
+      "table"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 179,
+      "y": 82,
+      "w": 667,
+      "h": 860
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0167",
+    "filename": "emoji_0167.png",
+    "sourceFilename": "C9A09B2E-317D-4A50-8AE0-177B34FAF9AE.PNG",
+    "label": "object",
+    "aliases": [
+      "being",
+      "held"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 197,
+      "y": 82,
+      "w": 630,
+      "h": 860
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0168",
+    "filename": "emoji_0168.png",
+    "sourceFilename": "CDCDBDE1-0CC7-4602-A72F-096B56969B6A.PNG",
+    "label": "fish",
+    "aliases": [
+      "food"
+    ],
+    "category": "fish",
+    "bbox": {
+      "x": 82,
+      "y": 184,
+      "w": 860,
+      "h": 656
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0169",
+    "filename": "emoji_0169.png",
+    "sourceFilename": "CE2EC863-1E35-4656-BFBB-4BE1700B12B9.PNG",
+    "label": "cloth",
+    "aliases": [
+      "bunch",
+      "yarn"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 82,
+      "y": 119,
+      "w": 860,
+      "h": 787
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0170",
+    "filename": "emoji_0170.png",
+    "sourceFilename": "CE76EA65-EA1E-40B2-A4EC-CE9B11D83D79.PNG",
+    "label": "chocolate",
+    "aliases": [
+      "pair",
+      "cake",
+      "couple",
+      "frosting"
+    ],
+    "category": "sweets",
+    "bbox": {
+      "x": 82,
+      "y": 227,
+      "w": 860,
+      "h": 570
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0171",
+    "filename": "emoji_0171.png",
+    "sourceFilename": "CE8A42EA-03B9-4152-991A-16F78D8B1ADA.PNG",
+    "label": "bottle",
+    "aliases": [
+      "jar",
+      "plant"
+    ],
+    "category": "drinks",
+    "bbox": {
+      "x": 133,
+      "y": 83,
+      "w": 758,
+      "h": 859
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0172",
+    "filename": "emoji_0172.png",
+    "sourceFilename": "CED3F21B-71EA-421C-8FAB-1CDEC39543F3.PNG",
+    "label": "row",
+    "aliases": [
+      "pink",
+      "cupcakes",
+      "table"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 83,
+      "y": 144,
+      "w": 859,
+      "h": 737
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0173",
+    "filename": "emoji_0173.png",
+    "sourceFilename": "D39221F2-F549-467D-8C8D-9B58E25ECA6E.PNG",
+    "label": "apple",
+    "aliases": [
+      "red",
+      "green",
+      "flower"
+    ],
+    "category": "fruits",
+    "bbox": {
+      "x": 139,
+      "y": 82,
+      "w": 746,
+      "h": 860
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0174",
+    "filename": "emoji_0174.png",
+    "sourceFilename": "D46EDD96-CE0A-4CE5-A07C-B542CCBA9482.PNG",
+    "label": "plate",
+    "aliases": [
+      "cake"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 82,
+      "y": 160,
+      "w": 860,
+      "h": 705
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0175",
+    "filename": "emoji_0175.png",
+    "sourceFilename": "D4B28A4C-F568-4202-83CD-A427D36CCEA3.PNG",
+    "label": "chocolate",
+    "aliases": [
+      "cake",
+      "frosting",
+      "top"
+    ],
+    "category": "sweets",
+    "bbox": {
+      "x": 241,
+      "y": 82,
+      "w": 543,
+      "h": 860
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0176",
+    "filename": "emoji_0176.png",
+    "sourceFilename": "D5004F96-B609-4AAE-B909-66EF9161053C.PNG",
+    "label": "red",
+    "aliases": [
+      "vase",
+      "flower",
+      "inside"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 129,
+      "y": 82,
+      "w": 767,
+      "h": 860
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0177",
+    "filename": "emoji_0177.png",
+    "sourceFilename": "D66055B0-BD93-4EB1-A49D-3E07766FE046.PNG",
+    "label": "sandwich",
+    "aliases": [
+      "pickle",
+      "top"
+    ],
+    "category": "fast_food",
+    "bbox": {
+      "x": 83,
+      "y": 140,
+      "w": 859,
+      "h": 745
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0178",
+    "filename": "emoji_0178.png",
+    "sourceFilename": "D6F31663-4EAA-48F2-86B7-B4BF7EE0D1F8.PNG",
+    "label": "bottle",
+    "aliases": [
+      "red",
+      "liquid"
+    ],
+    "category": "drinks",
+    "bbox": {
+      "x": 306,
+      "y": 82,
+      "w": 413,
+      "h": 860
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0179",
+    "filename": "emoji_0179.png",
+    "sourceFilename": "D79D659A-FF82-43E1-A6E6-C673D0707C49.PNG",
+    "label": "chocolate",
+    "aliases": [
+      "cake",
+      "knife",
+      "sticking",
+      "out"
+    ],
+    "category": "sweets",
+    "bbox": {
+      "x": 82,
+      "y": 274,
+      "w": 860,
+      "h": 476
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0180",
+    "filename": "emoji_0180.png",
+    "sourceFilename": "D975B503-D005-4B9A-AB3B-A9420E113EA7.PNG",
+    "label": "wooden",
+    "aliases": [
+      "object",
+      "handle",
+      "flower"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 116,
+      "y": 82,
+      "w": 792,
+      "h": 860
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0181",
+    "filename": "emoji_0181.png",
+    "sourceFilename": "D9B3CC16-0718-4FCE-AE90-7EA1DEDC87D3.PNG",
+    "label": "spoon",
+    "aliases": [
+      "cup",
+      "frosting"
+    ],
+    "category": "kitchen_icons",
+    "bbox": {
+      "x": 188,
+      "y": 82,
+      "w": 649,
+      "h": 860
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0182",
+    "filename": "emoji_0182.png",
+    "sourceFilename": "DA211D0D-8FFF-4B80-B5D7-0A45A8619934.PNG",
+    "label": "substance",
+    "aliases": [
+      "surface"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 82,
+      "y": 266,
+      "w": 860,
+      "h": 493
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0183",
+    "filename": "emoji_0183.png",
+    "sourceFilename": "DAC4D32C-7B6A-4853-85D6-4806F8F6EC7A.PNG",
+    "label": "fish",
+    "aliases": [
+      "lot"
+    ],
+    "category": "fish",
+    "bbox": {
+      "x": 82,
+      "y": 225,
+      "w": 860,
+      "h": 574
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0184",
+    "filename": "emoji_0184.png",
+    "sourceFilename": "DC0212FC-BFB9-4446-A633-8A8DC15AC10A.PNG",
+    "label": "plant",
+    "aliases": [
+      "green",
+      "flower"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 170,
+      "y": 82,
+      "w": 684,
+      "h": 860
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0185",
+    "filename": "emoji_0185.png",
+    "sourceFilename": "DCC4CC5D-4C63-49A0-828D-2BEAC026074B.PNG",
+    "label": "dessert",
+    "aliases": [
+      "frosted",
+      "frosting"
+    ],
+    "category": "desserts",
+    "bbox": {
+      "x": 82,
+      "y": 151,
+      "w": 860,
+      "h": 723
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0186",
+    "filename": "emoji_0186.png",
+    "sourceFilename": "DCEFFC6B-DE79-4F81-AFE6-65F522B606B2.PNG",
+    "label": "food",
+    "aliases": [
+      "flower"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 82,
+      "y": 194,
+      "w": 860,
+      "h": 636
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0187",
+    "filename": "emoji_0187.png",
+    "sourceFilename": "DDA89D21-E6D1-4929-9A43-12FA44EA8101.PNG",
+    "label": "bowl",
+    "aliases": [
+      "filled",
+      "mixture",
+      "food"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 164,
+      "y": 82,
+      "w": 697,
+      "h": 860
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0188",
+    "filename": "emoji_0188.png",
+    "sourceFilename": "DEAB2027-A442-44C9-80B0-9EACD5B3799F.PNG",
+    "label": "green",
+    "aliases": [
+      "plant",
+      "bunch",
+      "leaves"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 306,
+      "y": 82,
+      "w": 413,
+      "h": 860
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0189",
+    "filename": "emoji_0189.png",
+    "sourceFilename": "E1677096-6AA5-4A90-AC15-95DF3799517B.PNG",
+    "label": "food",
+    "aliases": [
+      "slice",
+      "cut",
+      "out"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 82,
+      "y": 149,
+      "w": 860,
+      "h": 727
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0190",
+    "filename": "emoji_0190.png",
+    "sourceFilename": "E1D9F8A7-E86A-474F-953E-8CA12518C44A.PNG",
+    "label": "red",
+    "aliases": [
+      "striped",
+      "pepperoni"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 205,
+      "y": 82,
+      "w": 614,
+      "h": 860
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0191",
+    "filename": "emoji_0191.png",
+    "sourceFilename": "E2A848C0-1214-4BC2-86B5-CAC0EB7E5075.PNG",
+    "label": "object",
+    "aliases": [],
+    "category": "other",
+    "bbox": {
+      "x": 208,
+      "y": 83,
+      "w": 609,
+      "h": 859
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0192",
+    "filename": "emoji_0192.png",
+    "sourceFilename": "E2F6E938-C8D1-4C8C-A362-A4C004D5E718.PNG",
+    "label": "red",
+    "aliases": [
+      "flower",
+      "top"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 163,
+      "y": 82,
+      "w": 699,
+      "h": 860
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0193",
+    "filename": "emoji_0193.png",
+    "sourceFilename": "E42642BA-8DDB-4B0B-BC8E-5B5FCD01F0AC.PNG",
+    "label": "tree",
+    "aliases": [
+      "bunch",
+      "leaves"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 254,
+      "y": 82,
+      "w": 517,
+      "h": 860
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0194",
+    "filename": "emoji_0194.png",
+    "sourceFilename": "E5192A40-67AD-443A-AA2E-C1BFF1A55597.PNG",
+    "label": "bananas",
+    "aliases": [
+      "pair",
+      "apples"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 82,
+      "y": 231,
+      "w": 860,
+      "h": 562
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0195",
+    "filename": "emoji_0195.png",
+    "sourceFilename": "E6D9DB19-0A38-41C4-BC15-58CA0D60C1E8.PNG",
+    "label": "plate",
+    "aliases": [
+      "bird",
+      "standing"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 176,
+      "y": 82,
+      "w": 672,
+      "h": 860
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0196",
+    "filename": "emoji_0196.png",
+    "sourceFilename": "E88E3150-63A5-4672-B531-69F3A944A747.PNG",
+    "label": "plate",
+    "aliases": [
+      "yellow",
+      "kite"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 83,
+      "y": 249,
+      "w": 859,
+      "h": 526
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0197",
+    "filename": "emoji_0197.png",
+    "sourceFilename": "E94C2095-174A-452C-9220-265FD4EB5484.PNG",
+    "label": "blue",
+    "aliases": [
+      "bird",
+      "shaped",
+      "object",
+      "middle",
+      "sky"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 177,
+      "y": 82,
+      "w": 671,
+      "h": 860
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0198",
+    "filename": "emoji_0198.png",
+    "sourceFilename": "EA4FDDDE-18D6-44E8-943C-E9C2C829D6CD.PNG",
+    "label": "fruit",
+    "aliases": [
+      "cart",
+      "filled",
+      "vegetables"
+    ],
+    "category": "fruits",
+    "bbox": {
+      "x": 168,
+      "y": 82,
+      "w": 689,
+      "h": 860
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0199",
+    "filename": "emoji_0199.png",
+    "sourceFilename": "EACE8DDA-3160-467F-BC89-11CE0CC3FD1A.PNG",
+    "label": "red",
+    "aliases": [
+      "object",
+      "air"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 82,
+      "y": 112,
+      "w": 860,
+      "h": 801
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0200",
+    "filename": "emoji_0200.png",
+    "sourceFilename": "EB2AA83E-44D8-4169-A72B-C83F5C8E7072.PNG",
+    "label": "food",
+    "aliases": [
+      "pile",
+      "table"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 83,
+      "y": 253,
+      "w": 859,
+      "h": 518
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0201",
+    "filename": "emoji_0201.png",
+    "sourceFilename": "ED142413-2E51-4BD1-BFE3-E44E3899C5AD.PNG",
+    "label": "cake",
+    "aliases": [
+      "frosting"
+    ],
+    "category": "desserts",
+    "bbox": {
+      "x": 82,
+      "y": 264,
+      "w": 860,
+      "h": 497
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0202",
+    "filename": "emoji_0202.png",
+    "sourceFilename": "ED7BF654-1124-4571-8939-5CF7C4A2A518.PNG",
+    "label": "green",
+    "aliases": [
+      "plant",
+      "flower"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 83,
+      "y": 162,
+      "w": 859,
+      "h": 700
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0203",
+    "filename": "emoji_0203.png",
+    "sourceFilename": "ED869C60-DE36-4623-8106-A58C72742DD9.PNG",
+    "label": "surfboard",
+    "aliases": [
+      "beach"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 142,
+      "y": 82,
+      "w": 741,
+      "h": 860
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0204",
+    "filename": "emoji_0204.png",
+    "sourceFilename": "ED8D0B9B-4FB1-4447-923E-BFC3839200DD.PNG",
+    "label": "coffee",
+    "aliases": [
+      "cup",
+      "spoon",
+      "top"
+    ],
+    "category": "drinks",
+    "bbox": {
+      "x": 82,
+      "y": 117,
+      "w": 860,
+      "h": 791
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0205",
+    "filename": "emoji_0205.png",
+    "sourceFilename": "EDD8899E-50ED-4CAE-941E-E485DF17B072.PNG",
+    "label": "cracker",
+    "aliases": [
+      "jar",
+      "food",
+      "top"
+    ],
+    "category": "grains",
+    "bbox": {
+      "x": 97,
+      "y": 82,
+      "w": 830,
+      "h": 860
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0206",
+    "filename": "emoji_0206.png",
+    "sourceFilename": "F016A3F9-F4C5-49F4-8482-E06233DF867C.PNG",
+    "label": "pot",
+    "aliases": [
+      "green",
+      "plant",
+      "flower"
+    ],
+    "category": "kitchen_icons",
+    "bbox": {
+      "x": 186,
+      "y": 82,
+      "w": 652,
+      "h": 860
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0207",
+    "filename": "emoji_0207.png",
+    "sourceFilename": "F0789F64-6611-4962-98DA-B682BCA8EA84.PNG",
+    "label": "cake",
+    "aliases": [
+      "table"
+    ],
+    "category": "desserts",
+    "bbox": {
+      "x": 83,
+      "y": 267,
+      "w": 859,
+      "h": 491
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0208",
+    "filename": "emoji_0208.png",
+    "sourceFilename": "F1944FDF-633C-4435-A45C-5A3C7A8D2B28.PNG",
+    "label": "strawberry",
+    "aliases": [
+      "cake",
+      "frosting",
+      "top"
+    ],
+    "category": "fruits",
+    "bbox": {
+      "x": 82,
+      "y": 93,
+      "w": 860,
+      "h": 839
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0209",
+    "filename": "emoji_0209.png",
+    "sourceFilename": "F320C674-A816-4AD0-944C-CFE20CF2FA2B.PNG",
+    "label": "pizza",
+    "aliases": [
+      "toppings",
+      "table"
+    ],
+    "category": "fast_food",
+    "bbox": {
+      "x": 82,
+      "y": 123,
+      "w": 860,
+      "h": 779
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0210",
+    "filename": "emoji_0210.png",
+    "sourceFilename": "F340410C-248A-4729-961B-F26BF179056F.PNG",
+    "label": "plate",
+    "aliases": [],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 194,
+      "y": 83,
+      "w": 637,
+      "h": 859
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0211",
+    "filename": "emoji_0211.png",
+    "sourceFilename": "F3E063B4-7C33-4055-A0D5-E1CF5025A896.PNG",
+    "label": "dessert",
+    "aliases": [
+      "cake",
+      "top"
+    ],
+    "category": "desserts",
+    "bbox": {
+      "x": 166,
+      "y": 82,
+      "w": 692,
+      "h": 860
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0212",
+    "filename": "emoji_0212.png",
+    "sourceFilename": "F41FC143-D897-42CF-A84E-D096E89A7CDA.PNG",
+    "label": "doughnut",
+    "aliases": [
+      "sprinkles",
+      "sitting",
+      "table"
+    ],
+    "category": "desserts",
+    "bbox": {
+      "x": 82,
+      "y": 95,
+      "w": 860,
+      "h": 834
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0213",
+    "filename": "emoji_0213.png",
+    "sourceFilename": "F43B99AE-F484-4899-BE57-32A1A6413448.PNG",
+    "label": "green",
+    "aliases": [
+      "plant",
+      "yellow",
+      "flower"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 277,
+      "y": 82,
+      "w": 470,
+      "h": 860
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0214",
+    "filename": "emoji_0214.png",
+    "sourceFilename": "F4E274AC-6183-46AE-9322-484FD9052638.PNG",
+    "label": "orange",
+    "aliases": [
+      "sitting",
+      "green",
+      "plant"
+    ],
+    "category": "fruits",
+    "bbox": {
+      "x": 118,
+      "y": 83,
+      "w": 789,
+      "h": 859
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0215",
+    "filename": "emoji_0215.png",
+    "sourceFilename": "F73B485E-E292-4E93-A0CD-7D5104620A09.PNG",
+    "label": "sandwich",
+    "aliases": [
+      "side",
+      "vegetables"
+    ],
+    "category": "fast_food",
+    "bbox": {
+      "x": 82,
+      "y": 229,
+      "w": 860,
+      "h": 567
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0216",
+    "filename": "emoji_0216.png",
+    "sourceFilename": "F8DE703A-B621-46FA-9836-0F5CB25FEFD9.PNG",
+    "label": "fish",
+    "aliases": [
+      "bowl",
+      "filled",
+      "shaped",
+      "like",
+      "bird"
+    ],
+    "category": "fish",
+    "bbox": {
+      "x": 82,
+      "y": 187,
+      "w": 860,
+      "h": 651
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0217",
+    "filename": "emoji_0217.png",
+    "sourceFilename": "FA3E90FF-8FFE-45FC-A1AC-CE315E397075.PNG",
+    "label": "plate",
+    "aliases": [
+      "fork"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 193,
+      "y": 82,
+      "w": 638,
+      "h": 860
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0218",
+    "filename": "emoji_0218.png",
+    "sourceFilename": "FAE6925E-993F-4327-ABE0-3E3969957331.PNG",
+    "label": "french fries",
+    "aliases": [
+      "hamburger",
+      "side",
+      "french",
+      "fries"
+    ],
+    "category": "fast_food",
+    "bbox": {
+      "x": 82,
+      "y": 197,
+      "w": 860,
+      "h": 630
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0219",
+    "filename": "emoji_0219.png",
+    "sourceFilename": "FBC83B8B-2EDA-455A-8865-ADF0034CA5AB.PNG",
+    "label": "bowl",
+    "aliases": [
+      "food",
+      "top"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 82,
+      "y": 243,
+      "w": 860,
+      "h": 538
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0220",
+    "filename": "emoji_0220.png",
+    "sourceFilename": "FC803D06-333F-426D-B6E8-8B26CA200C27.PNG",
+    "label": "cake",
+    "aliases": [
+      "paper"
+    ],
+    "category": "desserts",
+    "bbox": {
+      "x": 82,
+      "y": 161,
+      "w": 860,
+      "h": 703
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0221",
+    "filename": "emoji_0221.png",
+    "sourceFilename": "FCE256FE-36D7-49EA-85DC-100F54D4739E.PNG",
+    "label": "plate",
+    "aliases": [
+      "bunch",
+      "food"
+    ],
+    "category": "prepared_food",
+    "bbox": {
+      "x": 83,
+      "y": 128,
+      "w": 859,
+      "h": 768
+    },
+    "flags": [
+      "PASS"
+    ]
+  },
+  {
+    "id": "emoji_0222",
+    "filename": "emoji_0222.png",
+    "sourceFilename": "FE038789-C7E2-4469-9A15-0D5B4F75B1E1.PNG",
+    "label": "object",
+    "aliases": [
+      "air",
+      "middle"
+    ],
+    "category": "other",
+    "bbox": {
+      "x": 173,
+      "y": 82,
+      "w": 679,
+      "h": 860
+    },
+    "flags": [
+      "PASS",
+      "LOW_CONFIDENCE"
+    ]
+  },
+  {
+    "id": "emoji_0223",
+    "filename": "emoji_0223.png",
+    "sourceFilename": "FE181D66-43C8-4814-9061-C97BC45C6344.PNG",
+    "label": "cake",
+    "aliases": [
+      "cup"
+    ],
+    "category": "desserts",
+    "bbox": {
+      "x": 182,
+      "y": 82,
+      "w": 660,
+      "h": 860
+    },
+    "flags": [
+      "PASS"
+    ]
+  }
+]

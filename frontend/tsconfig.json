@@ -1,0 +1,32 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "moduleResolution": "Bundler",
+    "target": "ES2020",
+    "lib": ["ES2020", "DOM"],
+    "strict": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    // Temporary: Strict TypeScript API is default on RN 0.88. Revert to legacy
+    // types for this SDK 58 bump; migrate refs to *Instance types in a follow-up.
+    // Keep "react-native" (already set by expo/tsconfig.base).
+    "customConditions": ["react-native", "react-native-legacy-deep-imports"],
+    "paths": {
+      "@/*": ["./src/*"],
+      "@/screens/*": ["./src/screens/*"],
+      "@/components/*": ["./src/components/*"],
+      "@/store/*": ["./src/store/*"],
+      "@/services/*": ["./src/services/*"],
+      "@/utils/*": ["./src/utils/*"],
+      "@/theme/*": ["./src/theme/*"],
+      "@/hooks/*": ["./src/hooks/*"],
+      "@/config/*": ["./src/config/*"],
+      "@/i18n/*": ["./src/i18n/*"]
+    },
+    "types": [],
+  },
+  "include": ["**/*.ts", "**/*.tsx", "app.config.*", "index.js"],
+  "exclude": ["node_modules", "dist", "build", "**/__tests__/**"]
+}

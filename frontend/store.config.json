@@ -1,0 +1,422 @@
+{
+  "configVersion": 0,
+  "apple": {
+    "version": "1.3.0",
+    "copyright": "2026 BML BIG, MB",
+    "release": {
+      "automaticRelease": true
+    },
+    "info": {
+      "en-US": {
+        "description": "NOT JUST a fridge app. Holo is one calm system for your kitchen: what you have, what you cook, what you buy — and, if you train, your coach's plan.\n\nWorking with a trainer? If your coach uses LEGRAM Coach, enter their trainer code in Holo. Their meal plan becomes recipes from your fridge, your shopping list fills itself, and Holo Fridge Standard is free for as long as they coach you. You choose what they see.\n\nWhat you buy. What you eat. What you waste. What you save.\n\nHolo turns those everyday choices into a simple rhythm: know what you have, use it well, shop with intention, and understand what you're eating.\n\nSmall actions become better habits — without turning your life into another thing to manage.\n\nScan your fridge, and Holo knows what you have, what's expiring, and what to cook tonight. No chaos. Just clarity.\n\n\nWHAT HOLO DOES\n\nSCAN & KNOW\n\nPoint your camera at your fridge, a barcode, or supported food items. Holo helps recognize your food and build your inventory faster.\n\nWASTE LESS, QUIETLY\n\nKeep track of expiry dates and see what should be used first — before it becomes waste.\n\nCOOK WITH WHAT YOU HAVE\n\nDiscover recipes around the food you already have, your preferences, and your time.\n\nPLAN YOUR WEEK\n\nHolo suggests a week of meals from its recipe library. Keep the ones you like in your cooking plan.\n\nSHOP SMARTER\n\nKeep your shopping organized around what you actually need instead of buying blindly.\n\nKNOW WHAT YOU'RE EATING\n\nSee nutrition information and make more intentional everyday food choices.\n\nONE RHYTHM FOR THE FAMILY\n\nShare inventory and shopping with your household so everyone can stay on the same page.\n\n\nTHIS SEASON\n\nFESTIVE COLLECTIONS\n\nChristmas, New Year, Valentine's, Easter, birthdays and friends, plus air fryer, steamer and waffle collections. Each recipe is shown step by step, with a real photo for every step.\n\nANY RECIPE, ONE LINK\n\nFound a recipe on a website? Paste the link and Holo Fridge turns it into a clean recipe with ingredients and steps, ready to save.\n\nYOUR USUALS\n\nHolo Fridge remembers the products your home buys and uses most. Add them back to the fridge in one tap, and see your fridge history at a glance.\n\nHOLO ACADEMY\n\nShort lessons on shopping, storage, seasonal food and waste, so small choices turn into a calm routine.\n\n\nWHY HOLO\n\nBecause a fridge is not just a fridge. It's the center of your home's rhythm.\n\nBetter food.\nLess waste.\nSmarter spending.\nA little more order, every day.\n\nDesigned to feel premium. Built to disappear into your routine.\n\n\nWHAT'S FREE, WHAT'S PAID\n\nFree includes core inventory, recipe discovery and limited Holo chat.\n\nStandard unlocks additional features including expiry tracking, nutrition, custom recipes, favourites, a weekly cooking plan, and expanded shopping tools.\n\nPremium adds advanced features including AI-powered functionality, a personal meal plan, scanning, voice input, smart suggestions, savings insights, and family features.\n\nCertain features have usage allowances shown inside the app.\n\n\nA NOTE ON AI\n\nHolo Fridge uses AI to generate recipes, chat responses, and scan results. AI output may be inaccurate — always verify food safety and allergens before cooking.\n\nHolo does not provide medical or dietary advice.\n\n\nSUBSCRIPTIONS\n\nHolo offers Standard and Premium auto-renewable subscriptions with monthly plans.\n\nThe exact price applicable to your App Store storefront is displayed before purchase.\n\nPayment is charged to your Apple ID account at confirmation of purchase.\n\nSubscriptions renew automatically unless cancelled at least 24 hours before the end of the current subscription period.\n\nYou can manage or cancel your subscription at any time in your App Store account settings.\n\nTerms of Use:\nhttps://holofridge.com/terms\n\nPrivacy Policy:\nhttps://holofridge.com/privacy\n\n\nNOT JUST food.\n\nControl. Calm. Intelligence.\n\nWelcome to Holo.",
+        "keywords": [
+          "fridge",
+          "pantry",
+          "grocery",
+          "expiry",
+          "leftovers",
+          "recipe",
+          "meal planner",
+          "coach",
+          "shopping list",
+          "barcode",
+          "ai"
+        ],
+        "releaseNotes": "Dinner, decided.\n• What do I cook now? One dish from your fridge, made for your household.\n• Tonight widget on your Home and Lock Screen.\n• Barcode scanning is now free for everyone.\n• A 30-second weekly fridge check, with undo.\n• “Did you make it?” in the evening keeps your fridge true.\n• Buy less of what you throw away, and see it next to what you saved.\n• One dinner for the family: see what was already chosen.",
+        "promoText": "Christmas is in Holo Fridge. Festive menus with a photo for every step, import any recipe from a link, and a kitchen that remembers your usuals. NOT JUST a fridge app.",
+        "supportUrl": "https://holofridge.com/support",
+        "title": "Holo Fridge: Meal Planner",
+        "subtitle": "Fridge, meals & coach in sync",
+        "privacyPolicyUrl": "https://holofridge.com/privacy",
+        "screenshots": {
+          "APP_IPHONE_67": [
+            "store/apple/screenshot/en-US/dec-2026/iphone/iphone-01-home.png",
+            "store/apple/screenshot/en-US/dec-2026/iphone/iphone-02-recipe.png",
+            "store/apple/screenshot/en-US/dec-2026/iphone/iphone-03-winter.png",
+            "store/apple/screenshot/en-US/dec-2026/iphone/iphone-04-step.png",
+            "store/apple/screenshot/en-US/dec-2026/iphone/iphone-05-academy.png",
+            "store/apple/screenshot/en-US/dec-2026/iphone/iphone-06-challenge.png",
+            "store/apple/screenshot/en-US/dec-2026/iphone/iphone-07-fridge.png",
+            "store/apple/screenshot/en-US/dec-2026/iphone/iphone-08-chat.png",
+            "store/apple/screenshot/en-US/dec-2026/iphone/iphone-09-shopping.png"
+          ],
+          "APP_IPAD_PRO_3GEN_129": [
+            "store/apple/screenshot/en-US/dec-2026/ipad/ipad-academy.png",
+            "store/apple/screenshot/en-US/dec-2026/ipad/ipad-recipe.png",
+            "store/apple/screenshot/en-US/dec-2026/ipad/ipad-winter.png"
+          ],
+          "APP_IPHONE_65": [
+            "store/apple/screenshot/en-US/dec-2026/iphone65/iphone-01-home.png",
+            "store/apple/screenshot/en-US/dec-2026/iphone65/iphone-02-recipe.png",
+            "store/apple/screenshot/en-US/dec-2026/iphone65/iphone-03-winter.png",
+            "store/apple/screenshot/en-US/dec-2026/iphone65/iphone-04-step.png",
+            "store/apple/screenshot/en-US/dec-2026/iphone65/iphone-05-academy.png",
+            "store/apple/screenshot/en-US/dec-2026/iphone65/iphone-06-challenge.png",
+            "store/apple/screenshot/en-US/dec-2026/iphone65/iphone-07-fridge.png",
+            "store/apple/screenshot/en-US/dec-2026/iphone65/iphone-08-chat.png",
+            "store/apple/screenshot/en-US/dec-2026/iphone65/iphone-09-shopping.png"
+          ],
+          "APP_IPHONE_55": [
+            "store/apple/screenshot/en-US/dec-2026/iphone55/iphone-01-home.png",
+            "store/apple/screenshot/en-US/dec-2026/iphone55/iphone-02-recipe.png",
+            "store/apple/screenshot/en-US/dec-2026/iphone55/iphone-03-winter.png",
+            "store/apple/screenshot/en-US/dec-2026/iphone55/iphone-04-step.png",
+            "store/apple/screenshot/en-US/dec-2026/iphone55/iphone-05-academy.png",
+            "store/apple/screenshot/en-US/dec-2026/iphone55/iphone-06-challenge.png",
+            "store/apple/screenshot/en-US/dec-2026/iphone55/iphone-07-fridge.png",
+            "store/apple/screenshot/en-US/dec-2026/iphone55/iphone-08-chat.png",
+            "store/apple/screenshot/en-US/dec-2026/iphone55/iphone-09-shopping.png"
+          ],
+          "APP_IPAD_PRO_3GEN_11": [
+            "store/apple/screenshot/en-US/dec-2026/ipad11/ipad-academy.png",
+            "store/apple/screenshot/en-US/dec-2026/ipad11/ipad-recipe.png",
+            "store/apple/screenshot/en-US/dec-2026/ipad11/ipad-winter.png"
+          ]
+        },
+        "previews": {
+          "IPHONE_67": {
+            "path": "store/apple/preview/en-US/holo-app-preview.mp4",
+            "previewFrameTimeCode": "00:00:05:00"
+          },
+          "IPHONE_65": {
+            "path": "store/apple/preview/en-US/holo-app-preview.mp4",
+            "previewFrameTimeCode": "00:00:05:00"
+          }
+        }
+      },
+      "en-GB": {
+        "description": "NOT JUST a fridge app. Holo is one calm system for your kitchen: what you have, what you cook, what you buy — and, if you train, your coach's plan.\n\nWorking with a trainer? If your coach uses LEGRAM Coach, enter their trainer code in Holo. Their meal plan becomes recipes from your fridge, your shopping list fills itself, and Holo Fridge Standard is free for as long as they coach you. You choose what they see.\n\nWhat you buy. What you eat. What you waste. What you save.\n\nHolo turns those everyday choices into a simple rhythm: know what you have, use it well, shop with intention, and understand what you're eating.\n\nSmall actions become better habits — without turning your life into another thing to manage.\n\nScan your fridge, and Holo knows what you have, what's expiring, and what to cook tonight. No chaos. Just clarity.\n\n\nWHAT HOLO DOES\n\nSCAN & KNOW\n\nPoint your camera at your fridge, a barcode, or supported food items. Holo helps recognise your food and build your inventory faster.\n\nWASTE LESS, QUIETLY\n\nKeep track of expiry dates and see what should be used first — before it becomes waste.\n\nCOOK WITH WHAT YOU HAVE\n\nDiscover recipes around the food you already have, your preferences, and your time.\n\nPLAN YOUR WEEK\n\nHolo suggests a week of meals from its recipe library. Keep the ones you like in your cooking plan.\n\nSHOP SMARTER\n\nKeep your shopping organised around what you actually need instead of buying blindly.\n\nKNOW WHAT YOU'RE EATING\n\nSee nutrition information and make more intentional everyday food choices.\n\nONE RHYTHM FOR THE FAMILY\n\nShare inventory and shopping with your household so everyone can stay on the same page.\n\n\nTHIS SEASON\n\nFESTIVE COLLECTIONS\n\nChristmas, New Year, Valentine's, Easter, birthdays and friends, plus air fryer, steamer and waffle collections. Each recipe is shown step by step, with a real photo for every step.\n\nANY RECIPE, ONE LINK\n\nFound a recipe on a website? Paste the link and Holo Fridge turns it into a clean recipe with ingredients and steps, ready to save.\n\nYOUR USUALS\n\nHolo Fridge remembers the products your home buys and uses most. Add them back to the fridge in one tap, and see your fridge history at a glance.\n\nHOLO ACADEMY\n\nShort lessons on shopping, storage, seasonal food and waste, so small choices turn into a calm routine.\n\n\nWHY HOLO\n\nBecause a fridge is not just a fridge. It's the centre of your home's rhythm.\n\nBetter food.\nLess waste.\nSmarter spending.\nA little more order, every day.\n\nDesigned to feel premium. Built to disappear into your routine.\n\n\nWHAT'S FREE, WHAT'S PAID\n\nFree includes core inventory, recipe discovery and limited Holo chat.\n\nStandard unlocks additional features including expiry tracking, nutrition, custom recipes, favourites, a weekly cooking plan, and expanded shopping tools.\n\nPremium adds advanced features including AI-powered functionality, a personal meal plan, scanning, voice input, smart suggestions, savings insights, and family features.\n\nCertain features have usage allowances shown inside the app.\n\n\nA NOTE ON AI\n\nHolo Fridge uses AI to generate recipes, chat responses, and scan results. AI output may be inaccurate — always verify food safety and allergens before cooking.\n\nHolo does not provide medical or dietary advice.\n\n\nSUBSCRIPTIONS\n\nHolo offers Standard and Premium auto-renewable subscriptions with monthly plans.\n\nThe exact price applicable to your App Store storefront is displayed before purchase.\n\nPayment is charged to your Apple ID account at confirmation of purchase.\n\nSubscriptions renew automatically unless cancelled at least 24 hours before the end of the current subscription period.\n\nYou can manage or cancel your subscription at any time in your App Store account settings.\n\nTerms of Use:\nhttps://holofridge.com/terms\n\nPrivacy Policy:\nhttps://holofridge.com/privacy\n\n\nNOT JUST food.\n\nControl. Calm. Intelligence.\n\nWelcome to Holo.",
+        "keywords": [
+          "fridge",
+          "pantry",
+          "grocery",
+          "expiry",
+          "leftovers",
+          "recipe",
+          "meal planner",
+          "coach",
+          "shopping list",
+          "barcode",
+          "ai"
+        ],
+        "releaseNotes": "Dinner, decided.\n• What do I cook now? One dish from your fridge, made for your household.\n• Tonight widget on your Home and Lock Screen.\n• Barcode scanning is now free for everyone.\n• A 30-second weekly fridge check, with undo.\n• “Did you make it?” in the evening keeps your fridge true.\n• Buy less of what you throw away, and see it next to what you saved.\n• One dinner for the family: see what was already chosen.",
+        "promoText": "Christmas is in Holo Fridge. Festive menus with a photo for every step, import any recipe from a link, and a kitchen that remembers your usuals. NOT JUST a fridge app.",
+        "supportUrl": "https://holofridge.com/support",
+        "title": "Holo Fridge: Meal Planner",
+        "subtitle": "Fridge, meals & coach in sync",
+        "privacyPolicyUrl": "https://holofridge.com/privacy"
+      },
+      "uk": {
+        "title": "Holo Fridge: план харчування",
+        "subtitle": "Холодильник, меню й тренер",
+        "promoText": "Різдво вже в Holo Fridge. Святкові меню з фото кожного кроку, імпорт будь-якого рецепта за посиланням і кухня, що пам'ятає ваші звичні продукти. NOT JUST a fridge app.",
+        "description": "NOT JUST a fridge app. Holo — це одна спокійна система для вашої кухні: що у вас є, що ви готуєте, що купуєте — і, якщо ви тренуєтеся, план вашого тренера.\n\nПрацюєте з тренером? Якщо ваш тренер користується LEGRAM Coach, введіть його код у Holo. Його план харчування стане рецептами з вашого холодильника, список покупок складеться сам, а Holo Fridge Standard буде безкоштовним, поки тренер вас веде. Що він бачить — вирішуєте ви.\n\nЩо ви купуєте. Що їсте. Що викидаєте. Що заощаджуєте.\n\nHolo перетворює щоденні рішення на простий ритм: знати, що у вас є, використовувати це з розумом, купувати свідомо й розуміти, що ви їсте.\n\nМаленькі дії стають кращими звичками — і життя не перетворюється на ще один список справ.\n\nВідскануйте холодильник, і Holo знатиме, що у вас є, у чого спливає термін і що приготувати сьогодні ввечері. Без хаосу. Лише ясність.\n\n\nЩО РОБИТЬ HOLO\n\nСКАНУЙТЕ Й ЗНАЙТЕ\n\nНаведіть камеру на холодильник, штрихкод або підтримувані продукти. Holo допоможе розпізнати їжу та швидше зібрати ваші запаси.\n\nМЕНШЕ ВІДХОДІВ, БЕЗ ЗАЙВОГО ШУМУ\n\nСтежте за термінами придатності й бачте, що варто використати першим, поки продукт не зіпсувався.\n\nГОТУЙТЕ З ТОГО, ЩО Є\n\nЗнаходьте рецепти з продуктів, які вже маєте, з урахуванням ваших смаків і вашого часу.\n\nПЛАНУЙТЕ ТИЖДЕНЬ\n\nHolo пропонує меню на тиждень зі своєї бібліотеки рецептів. Залиште те, що вам до вподоби, у своєму плані готування.\n\nРОЗУМНІШІ ПОКУПКИ\n\nТримайте покупки в порядку й купуйте те, що справді потрібно, а не навмання.\n\nЗНАЙТЕ, ЩО ВИ ЇСТЕ\n\nПереглядайте харчову цінність страв і робіть щоденний вибір їжі свідомішим.\n\nОДИН РИТМ ДЛЯ ВСІЄЇ РОДИНИ\n\nДіліться запасами та покупками з домашніми, щоб усі бачили одне й те саме.\n\n\nЦЬОГО СЕЗОНУ\n\nСВЯТКОВІ КОЛЕКЦІЇ\n\nРіздво, Новий рік, День закоханих, Великдень, дні народження і друзі, а також колекції для аерогрилю, пароварки та вафельниці. Кожен рецепт крок за кроком, з реальним фото кожного кроку.\n\nБУДЬ-ЯКИЙ РЕЦЕПТ ЗА ПОСИЛАННЯМ\n\nЗнайшли рецепт на сайті? Вставте посилання, і Holo Fridge перетворить його на чистий рецепт з інгредієнтами та кроками.\n\nЗВИЧНІ ПРОДУКТИ\n\nHolo Fridge пам'ятає, що ваш дім купує найчастіше. Додавайте це назад одним дотиком і бачте історію холодильника.\n\nHOLO ACADEMY\n\nКороткі уроки про покупки, зберігання, сезонні продукти й відходи, щоб маленькі рішення стали спокійною звичкою.\n\n\nЧОМУ HOLO\n\nБо холодильник — це не просто холодильник. Це центр ритму вашого дому.\n\nКраща їжа.\nМенше відходів.\nРозумніші витрати.\nТрохи більше порядку щодня.\n\nСтворений, щоб відчуватися преміально. І непомітно стати частиною вашого дня.\n\n\nЩО БЕЗКОШТОВНО, А ЩО ПЛАТНО\n\nБезкоштовно: основний облік продуктів, пошук рецептів і базовий чат з Holo.\n\nStandard відкриває більше: облік термінів придатності, харчову цінність, власні рецепти, улюблене, план готування на тиждень і розширені інструменти для покупок.\n\nPremium додає функції на основі ШІ, персональний план харчування, сканування, голосове введення, розумні підказки, аналітику заощаджень і сімейний доступ.\n\nДля деяких функцій діють ліміти використання, які показано в застосунку.\n\n\nПРО ШІ\n\nHolo Fridge використовує ШІ для створення рецептів, відповідей у чаті та результатів сканування. Результати ШІ можуть бути неточними — завжди перевіряйте безпечність їжі та алергени перед приготуванням.\n\nHolo не надає медичних чи дієтологічних порад.\n\n\nПІДПИСКИ\n\nHolo пропонує автоматично поновлювані підписки Standard і Premium, щомісячні.\n\nТочна ціна для вашої країни відображається в App Store перед покупкою.\n\nОплата списується з вашого облікового запису Apple ID після підтвердження покупки.\n\nПідписка поновлюється автоматично, якщо її не скасувати щонайменше за 24 години до кінця поточного періоду.\n\nКерувати підпискою або скасувати її можна будь-коли в налаштуваннях облікового запису App Store.\n\nУмови використання:\nhttps://holofridge.com/terms\n\nПолітика конфіденційності:\nhttps://holofridge.com/privacy\n\n\nNOT JUST їжа.\n\nКонтроль. Спокій. Інтелект.\n\nЛаскаво просимо до Holo.",
+        "keywords": [
+          "холодильник",
+          "продукти",
+          "рецепти",
+          "термін придатності",
+          "список покупок",
+          "меню",
+          "різдво",
+          "залишки",
+          "сканер",
+          "ai"
+        ],
+        "releaseNotes": "Вечеря вирішена.\n• Що приготувати зараз? Одна страва з твого холодильника, на всю родину.\n• Віджет «Сьогодні ввечері» на головному екрані та екрані блокування.\n• Сканування штрихкодів тепер безкоштовне для всіх.\n• Щотижнева перевірка холодильника за 30 секунд, зі скасуванням.\n• «Вдалося приготувати?» увечері — і холодильник завжди точний.\n• Купуй менше того, що викидаєш, і дивись поруч із заощадженим.\n• Одна вечеря на родину: видно, що вже обрали.",
+        "supportUrl": "https://holofridge.com/support",
+        "privacyPolicyUrl": "https://holofridge.com/privacy"
+      },
+      "ro": {
+        "title": "Holo Fridge",
+        "subtitle": "Frigider, mese și antrenor",
+        "promoText": "Crăciunul a ajuns în Holo Fridge. Meniuri de sărbătoare cu foto la fiecare pas, rețete din orice link și produsele tale obișnuite. NOT JUST o aplicație de frigider.",
+        "description": "NOT JUST a fridge app. Holo este un singur sistem calm pentru bucătăria ta: ce ai, ce gătești, ce cumperi — și, dacă te antrenezi, planul antrenorului tău.\n\nCe cumperi. Ce mănânci. Ce arunci. Ce economisești.\n\nHolo transformă aceste alegeri de zi cu zi într-un ritm simplu: știi ce ai, folosești bine, cumperi cu intenție și înțelegi ce mănânci.\n\nGesturile mici devin obiceiuri mai bune — fără ca viața ta să devină încă un lucru de gestionat.\n\nScanează frigiderul, iar Holo știe ce ai, ce expiră și ce poți găti diseară. Fără haos. Doar claritate.\n\n\nCE FACE HOLO\n\nSCANEZI ȘI ȘTII\n\nÎndreaptă camera spre frigider, spre un cod de bare sau spre alimentele acceptate. Holo te ajută să recunoști alimentele și să-ți construiești mai repede inventarul.\n\nRISIPĂ MAI MICĂ, ÎN LINIȘTE\n\nUrmărește datele de expirare și vezi ce ar trebui folosit mai întâi, înainte să ajungă la gunoi.\n\nGĂTEȘTI CU CE AI\n\nDescoperă rețete pe baza alimentelor pe care le ai deja, a preferințelor și a timpului tău.\n\nÎȚI PLANIFICI SĂPTĂMÂNA\n\nHolo îți propune o săptămână de mese din biblioteca sa de rețete. Păstrează-le pe cele care îți plac în planul tău de gătit.\n\nCUMPERI MAI INTELIGENT\n\nOrganizează-ți cumpărăturile în jurul a ceea ce îți trebuie cu adevărat, nu la întâmplare.\n\nȘTII CE MĂNÂNCI\n\nVezi informațiile nutriționale și fă alegeri alimentare mai conștiente în fiecare zi.\n\nUN RITM PENTRU TOATĂ FAMILIA\n\nÎmparte inventarul și cumpărăturile cu cei de acasă, ca toată lumea să vadă aceleași lucruri.\n\n\nÎN ACEST SEZON\n\nCOLECȚII DE SĂRBĂTOARE\n\nCrăciun, Anul Nou, Ziua Îndrăgostiților, Paște, zile de naștere și prieteni, plus colecții pentru air fryer, gătit la abur și vafe. Fiecare rețetă pas cu pas, cu o fotografie reală la fiecare pas.\n\nORICE REȚETĂ, UN SINGUR LINK\n\nAi găsit o rețetă pe un site? Lipește linkul, iar Holo Fridge o transformă într-o rețetă clară, cu ingrediente și pași, gata de salvat.\n\nPRODUSELE OBIȘNUITE\n\nHolo Fridge ține minte ce cumpără și folosește cel mai des casa ta. Le pui înapoi în frigider dintr-o atingere și vezi istoricul frigiderului dintr-o privire.\n\nCONECTARE CU ANTRENORUL\n\nDacă lucrezi cu un antrenor în LEGRAM Coach, conectează-l în Holo Fridge ca să împărțiți planul și progresul. Tu alegi ce se vede și te poți deconecta oricând.\n\n\nDE CE HOLO\n\nPentru că un frigider nu e doar un frigider. E centrul ritmului casei tale.\n\nMâncare mai bună.\nRisipă mai mică.\nCheltuieli mai inteligente.\nPuțin mai multă ordine, în fiecare zi.\n\nGândit să se simtă premium. Făcut să dispară în rutina ta.\n\n\nCE E GRATUIT, CE E CU PLATĂ\n\nGratuit: inventarul de bază, descoperirea rețetelor și chatul de bază cu Holo.\n\nStandard deblochează mai mult: urmărirea datelor de expirare, informații nutriționale, rețete proprii, favorite, un plan de gătit săptămânal și instrumente extinse pentru cumpărături.\n\nPremium adaugă funcții bazate pe AI, un plan de mese personal, scanare, introducere vocală, sugestii inteligente, analiza economiilor și funcții pentru familie.\n\nUnele funcții au limite de utilizare afișate în aplicație.\n\n\nDESPRE AI\n\nHolo Fridge folosește AI pentru a genera rețete, răspunsuri în chat și rezultate de scanare. Rezultatele AI pot fi inexacte — verifică întotdeauna siguranța alimentelor și alergenii înainte de a găti.\n\nHolo nu oferă sfaturi medicale sau dietetice.\n\n\nABONAMENTE\n\nHolo oferă abonamente Standard și Premium cu reînnoire automată, lunare.\n\nPrețul exact pentru țara ta din App Store este afișat înainte de cumpărare.\n\nPlata se încasează din contul tău Apple ID la confirmarea cumpărării.\n\nAbonamentele se reînnoiesc automat, dacă nu sunt anulate cu cel puțin 24 de ore înainte de sfârșitul perioadei curente.\n\nPoți gestiona sau anula abonamentul oricând din setările contului App Store.\n\nTermeni de utilizare:\nhttps://holofridge.com/terms\n\nPolitica de confidențialitate:\nhttps://holofridge.com/privacy\n\n\nNOT JUST mâncare.\n\nControl. Calm. Inteligență.\n\nBun venit la Holo.",
+        "keywords": [
+          "frigider",
+          "cămară",
+          "cumpărături",
+          "expirare",
+          "resturi",
+          "rețete",
+          "meniu",
+          "crăciun",
+          "listă",
+          "cod de bare",
+          "ai"
+        ],
+        "releaseNotes": "Cina, hotărâtă.\n• Ce gătesc acum? Un singur fel din frigiderul tău, pentru toată casa.\n• Widgetul „În seara asta” pe ecranul principal și de blocare.\n• Scanarea codurilor de bare e acum gratuită pentru toți.\n• Verificarea săptămânală a frigiderului în 30 de secunde, cu anulare.\n• „Ai gătit?” seara îți păstrează frigiderul corect.\n• Cumpără mai puțin din ce arunci și vezi asta lângă ce ai economisit.\n• O singură cină pentru familie: vezi ce s-a ales deja.",
+        "supportUrl": "https://holofridge.com/support",
+        "privacyPolicyUrl": "https://holofridge.com/privacy"
+      },
+      "pl": {
+        "title": "Holo Fridge: planer posiłków",
+        "subtitle": "Lodówka, posiłki i trener",
+        "promoText": "Święta są już w Holo Fridge. Świąteczne menu ze zdjęciem każdego kroku, przepisy z dowolnego linku i Twoje stałe produkty. NOT JUST aplikacja do lodówki.",
+        "description": "NOT JUST a fridge app. Holo to jeden spokojny system dla Twojej kuchni: co masz, co gotujesz, co kupujesz — a jeśli trenujesz, także plan Twojego trenera.\n\nPracujesz z trenerem? Jeśli twój trener korzysta z LEGRAM Coach, wpisz jego kod w Holo. Jego plan żywienia zamieni się w przepisy z twojej lodówki, lista zakupów uzupełni się sama, a Holo Fridge Standard będzie za darmo, dopóki trener cię prowadzi. Ty decydujesz, co widzi.\n\nCo kupujesz. Co jesz. Co wyrzucasz. Co oszczędzasz.\n\nHolo zamienia codzienne wybory w prosty rytm: wiesz, co masz, dobrze to wykorzystujesz, kupujesz świadomie i rozumiesz, co jesz.\n\nZeskanuj lodówkę, a Holo wie, co masz, czemu kończy się termin i co ugotować dziś wieczorem. Bez chaosu. Tylko jasność.\n\n\nCO ROBI HOLO\n\nSKANUJ I WIEDZ\n\nSkieruj aparat na lodówkę, kod kreskowy lub obsługiwane produkty. Holo pomaga rozpoznać jedzenie i szybciej zbudować Twoje zapasy.\n\nMNIEJ MARNOWANIA, BEZ HAŁASU\n\nŚledź daty ważności i zobacz, co warto zużyć najpierw, zanim się zmarnuje.\n\nGOTUJ Z TEGO, CO MASZ\n\nOdkrywaj przepisy oparte na produktach, które już masz, na Twoich upodobaniach i Twoim czasie.\n\nZAPLANUJ TYDZIEŃ\n\nHolo proponuje tydzień posiłków ze swojej biblioteki przepisów. Zatrzymaj te, które Ci odpowiadają, w swoim planie gotowania.\n\nMĄDRZEJSZE ZAKUPY\n\nPlanuj zakupy wokół tego, czego naprawdę potrzebujesz, zamiast kupować na ślepo.\n\nWIEDZ, CO JESZ\n\nSprawdzaj wartości odżywcze i podejmuj świadomsze codzienne wybory.\n\nJEDEN RYTM DLA CAŁEJ RODZINY\n\nDziel się zapasami i zakupami z domownikami, żeby wszyscy wiedzieli to samo.\n\n\nW TYM SEZONIE\n\nKOLEKCJE ŚWIĄTECZNE\n\nBoże Narodzenie, Nowy Rok, Walentynki, Wielkanoc, urodziny i spotkania ze znajomymi, a także kolekcje na air fryer, parowar i gofrownicę. Każdy przepis krok po kroku, z prawdziwym zdjęciem każdego kroku.\n\nDOWOLNY PRZEPIS, JEDEN LINK\n\nZnalazłeś przepis w sieci? Wklej link, a Holo Fridge zamieni go w czytelny przepis ze składnikami i krokami, gotowy do zapisania.\n\nTWOJE STAŁE PRODUKTY\n\nHolo Fridge pamięta, co Twój dom kupuje i zużywa najczęściej. Dodaj to z powrotem do lodówki jednym dotknięciem i zobacz historię lodówki w jednym miejscu.\n\nHOLO ACADEMY\n\nKrótkie lekcje o zakupach, przechowywaniu, produktach sezonowych i marnowaniu, by małe wybory stały się spokojną rutyną.\n\n\nDLACZEGO HOLO\n\nBo lodówka to nie tylko lodówka. To centrum rytmu Twojego domu.\n\nLepsze jedzenie.\nMniej marnowania.\nMądrzejsze wydatki.\nTrochę więcej porządku każdego dnia.\n\nZaprojektowane, by czuć się premium. Stworzone, by zniknąć w Twojej codzienności.\n\n\nCO ZA DARMO, CO PŁATNE\n\nZa darmo: podstawowe zapasy, odkrywanie przepisów i podstawowy czat z Holo.\n\nStandard odblokowuje więcej: śledzenie dat ważności, wartości odżywcze, własne przepisy, ulubione, tygodniowy plan gotowania i rozszerzone narzędzia zakupowe.\n\nPremium dodaje funkcje oparte na AI, osobisty jadłospis, skanowanie, wprowadzanie głosowe, inteligentne podpowiedzi, analizę oszczędności i funkcje rodzinne.\n\nNiektóre funkcje mają limity użycia widoczne w aplikacji.\n\n\nO AI\n\nHolo Fridge korzysta z AI do tworzenia przepisów, odpowiedzi na czacie i wyników skanowania. Wyniki AI mogą być niedokładne — przed gotowaniem zawsze sprawdzaj bezpieczeństwo żywności i alergeny.\n\nHolo nie udziela porad medycznych ani dietetycznych.\n\n\nSUBSKRYPCJE\n\nHolo oferuje automatycznie odnawiane subskrypcje Standard i Premium, miesięczne.\n\nDokładna cena dla Twojego kraju w App Store jest wyświetlana przed zakupem.\n\nPłatność zostaje pobrana z konta Apple ID po potwierdzeniu zakupu.\n\nSubskrypcja odnawia się automatycznie, jeśli nie zostanie anulowana co najmniej 24 godziny przed końcem bieżącego okresu.\n\nSubskrypcją możesz zarządzać lub ją anulować w dowolnym momencie w ustawieniach konta App Store.\n\nWarunki korzystania:\nhttps://holofridge.com/terms\n\nPolityka prywatności:\nhttps://holofridge.com/privacy\n\n\nNOT JUST jedzenie.\n\nKontrola. Spokój. Inteligencja.\n\nWitaj w Holo.",
+        "keywords": [
+          "lodówka",
+          "spiżarnia",
+          "zakupy",
+          "data ważności",
+          "resztki",
+          "przepisy",
+          "jadłospis",
+          "święta",
+          "lista zakupów",
+          "kod",
+          "ai"
+        ],
+        "releaseNotes": "Kolacja ustalona.\n• Co ugotować teraz? Jedno danie z twojej lodówki, dla całego domu.\n• Widżet „Dziś wieczorem” na ekranie głównym i blokady.\n• Skanowanie kodów kreskowych jest teraz darmowe dla wszystkich.\n• Cotygodniowy przegląd lodówki w 30 sekund, z cofaniem.\n• Wieczorne „Udało się zrobić?” trzyma lodówkę w zgodzie z prawdą.\n• Kupuj mniej tego, co wyrzucasz, i zobacz to obok oszczędności.\n• Jedna kolacja dla rodziny: widać, co już wybrano.",
+        "supportUrl": "https://holofridge.com/support",
+        "privacyPolicyUrl": "https://holofridge.com/privacy"
+      },
+      "de-DE": {
+        "title": "Holo Fridge: Essensplaner",
+        "subtitle": "Kühlschrank, Essen & Coach",
+        "promoText": "Weihnachten ist in Holo Fridge. Festmenüs mit Foto zu jedem Schritt, Rezepte aus jedem Link und eine Küche, die deine Klassiker kennt. NOT JUST eine Kühlschrank-App.",
+        "description": "NOT JUST a fridge app. Holo ist ein ruhiges System für deine Küche: was du hast, was du kochst, was du kaufst — und, wenn du trainierst, der Plan deines Coaches.\n\nDu trainierst mit einem Coach? Wenn dein Coach LEGRAM Coach nutzt, gib seinen Trainer-Code in Holo ein. Sein Ernährungsplan wird zu Rezepten aus deinem Kühlschrank, die Einkaufsliste füllt sich selbst, und Holo Fridge Standard ist kostenlos, solange er dich betreut. Was er sieht, entscheidest du.\n\nWas du kaufst. Was du isst. Was du wegwirfst. Was du sparst.\n\nHolo macht aus diesen alltäglichen Entscheidungen einen einfachen Rhythmus: wissen, was da ist, es gut nutzen, bewusst einkaufen und verstehen, was du isst.\n\nAus kleinen Handgriffen werden bessere Gewohnheiten — ohne dass dein Leben zu noch einer Sache wird, die du managen musst.\n\nScanne deinen Kühlschrank, und Holo weiß, was da ist, was bald abläuft und was du heute Abend kochen kannst. Kein Chaos. Nur Klarheit.\n\n\nWAS HOLO MACHT\n\nSCANNEN UND WISSEN\n\nRichte die Kamera auf deinen Kühlschrank, einen Barcode oder unterstützte Lebensmittel. Holo hilft, deine Lebensmittel zu erkennen, und baut deinen Vorrat schneller auf.\n\nWENIGER VERSCHWENDUNG, GANZ LEISE\n\nBehalte Haltbarkeitsdaten im Blick und sieh, was zuerst verbraucht werden sollte, bevor es im Müll landet.\n\nKOCHEN MIT DEM, WAS DA IST\n\nEntdecke Rezepte rund um die Lebensmittel, die du schon hast, deine Vorlieben und deine Zeit.\n\nDEINE WOCHE PLANEN\n\nHolo schlägt dir eine Woche voller Gerichte aus seiner Rezeptbibliothek vor. Behalte die, die dir gefallen, in deinem Kochplan.\n\nKLÜGER EINKAUFEN\n\nRichte deinen Einkauf danach aus, was du wirklich brauchst, statt blind zu kaufen.\n\nWISSEN, WAS DU ISST\n\nSieh dir Nährwerte an und triff im Alltag bewusstere Entscheidungen beim Essen.\n\nEIN RHYTHMUS FÜR DIE GANZE FAMILIE\n\nTeile Vorrat und Einkauf mit deinem Haushalt, damit alle auf demselben Stand sind.\n\n\nDIESE SAISON\n\nFESTLICHE KOLLEKTIONEN\n\nWeihnachten, Silvester, Valentinstag, Ostern, Geburtstage und Freunde, dazu Kollektionen für Heißluftfritteuse, Dampfgarer und Waffeleisen. Jedes Rezept Schritt für Schritt, mit einem echten Foto zu jedem Schritt.\n\nJEDES REZEPT, EIN LINK\n\nEin Rezept im Netz gefunden? Füge den Link ein, und Holo Fridge macht daraus ein klares Rezept mit Zutaten und Schritten, bereit zum Speichern.\n\nDEINE KLASSIKER\n\nHolo Fridge merkt sich, was dein Zuhause am häufigsten kauft und verbraucht. Leg es mit einem Tipp zurück in den Kühlschrank und sieh deinen Kühlschrank-Verlauf auf einen Blick.\n\n\nWAS KOSTENLOS IST, WAS KOSTET\n\nKostenlos: der Grundvorrat, Rezeptideen und ein einfacher Holo-Chat.\n\nStandard schaltet mehr frei: Haltbarkeits-Tracking, Nährwerte, eigene Rezepte, Favoriten, einen wöchentlichen Kochplan und erweiterte Einkaufsfunktionen.\n\nPremium ergänzt KI-Funktionen, einen persönlichen Essensplan, Scannen, Spracheingabe, smarte Vorschläge, Einblicke in deine Ersparnisse und Funktionen für die Familie.\n\nFür einige Funktionen gelten Nutzungskontingente, die in der App angezeigt werden.\n\n\nÜBER KI\n\nHolo Fridge nutzt KI, um Rezepte, Chat-Antworten und Scan-Ergebnisse zu erstellen. KI-Ergebnisse können ungenau sein — prüfe vor dem Kochen immer Lebensmittelsicherheit und Allergene.\n\nHolo bietet keine medizinische Beratung und keine Ernährungsberatung.\n\n\nABONNEMENTS\n\nHolo bietet automatisch verlängerte Abonnements Standard und Premium, monatlich.\n\nDer genaue Preis für deinen App Store wird vor dem Kauf angezeigt.\n\nDie Zahlung wird bei Bestätigung des Kaufs über deinen Apple-Account abgerechnet.\n\nAbonnements verlängern sich automatisch, sofern sie nicht mindestens 24 Stunden vor Ende des aktuellen Zeitraums gekündigt werden.\n\nDu kannst dein Abonnement jederzeit in den Einstellungen deines App Store-Accounts verwalten oder kündigen.\n\nNutzungsbedingungen:\nhttps://holofridge.com/terms\n\nDatenschutzerklärung:\nhttps://holofridge.com/privacy\n\n\nNOT JUST Essen.\n\nKontrolle. Ruhe. Intelligenz.\n\nWillkommen bei Holo.",
+        "keywords": [
+          "kühlschrank",
+          "vorrat",
+          "einkauf",
+          "haltbarkeit",
+          "reste",
+          "rezepte",
+          "wochenplan",
+          "weihnachten",
+          "einkaufsliste",
+          "ai"
+        ],
+        "releaseNotes": "Abendessen, entschieden.\n• Was koche ich jetzt? Ein Gericht aus deinem Kühlschrank, für deinen Haushalt.\n• „Heute Abend“-Widget auf Home- und Sperrbildschirm.\n• Barcode-Scannen ist jetzt für alle kostenlos.\n• Wöchentlicher Kühlschrankcheck in 30 Sekunden, mit Rückgängig.\n• „Hast du es gekocht?“ am Abend hält deinen Kühlschrank aktuell.\n• Kauf weniger von dem, was du wegwirfst, und sieh es neben dem Gesparten.\n• Ein Abendessen für die Familie: sieh, was schon gewählt wurde.",
+        "supportUrl": "https://holofridge.com/support",
+        "privacyPolicyUrl": "https://holofridge.com/privacy"
+      },
+      "es-ES": {
+        "title": "Holo Fridge",
+        "subtitle": "Nevera, menús y entrenador",
+        "promoText": "La Navidad ya está en Holo Fridge. Menús festivos con foto en cada paso, recetas desde cualquier enlace y lo de siempre a un toque. NOT JUST una app de nevera.",
+        "description": "NOT JUST a fridge app. Holo es un sistema tranquilo para tu cocina: lo que tienes, lo que cocinas, lo que compras — y, si entrenas, el plan de tu entrenador.\n\nLo que compras. Lo que comes. Lo que tiras. Lo que ahorras.\n\nHolo convierte esas decisiones diarias en un ritmo sencillo: saber lo que tienes, aprovecharlo bien, comprar con intención y entender lo que comes.\n\nLos pequeños gestos se convierten en mejores hábitos, sin que tu vida se vuelva otra cosa más que gestionar.\n\nEscanea tu nevera y Holo sabrá lo que tienes, lo que está a punto de caducar y qué puedes cenar esta noche. Sin caos. Solo claridad.\n\n\nQUÉ HACE HOLO\n\nESCANEA Y SABE\n\nApunta la cámara a tu nevera, a un código de barras o a alimentos compatibles. Holo te ayuda a reconocer tus alimentos y a crear tu inventario más rápido.\n\nMENOS DESPERDICIO, SIN RUIDO\n\nControla las fechas de caducidad y ve qué conviene usar primero, antes de que acabe en la basura.\n\nCOCINA CON LO QUE TIENES\n\nDescubre recetas pensadas para los alimentos que ya tienes, tus gustos y tu tiempo.\n\nPLANIFICA TU SEMANA\n\nHolo te propone una semana de comidas de su biblioteca de recetas. Guarda las que te gusten en tu plan de cocina.\n\nCOMPRA CON CABEZA\n\nOrganiza la compra en torno a lo que de verdad necesitas, en lugar de comprar a ciegas.\n\nSABE LO QUE COMES\n\nConsulta la información nutricional y elige con más intención lo que comes cada día.\n\nUN RITMO PARA TODA LA FAMILIA\n\nComparte el inventario y la compra con tu casa para que todos estén al día.\n\n\nESTA TEMPORADA\n\nCOLECCIONES DE FIESTA\n\nNavidad, Nochevieja, San Valentín, Pascua, cumpleaños y amigos, además de colecciones para freidora de aire, vapor y gofrera. Cada receta paso a paso, con una foto real en cada paso.\n\nCUALQUIER RECETA, UN ENLACE\n\n¿Has encontrado una receta en una web? Pega el enlace y Holo Fridge la convierte en una receta limpia, con ingredientes y pasos, lista para guardar.\n\nLO DE SIEMPRE\n\nHolo Fridge recuerda los productos que más compra y usa tu casa. Vuelve a añadirlos a la nevera con un toque y consulta el historial de tu nevera de un vistazo.\n\nCONEXIÓN CON TU ENTRENADOR\n\nSi trabajas con un entrenador en LEGRAM Coach, conéctalo en Holo Fridge para compartir tu plan y tu progreso. Tú eliges qué se comparte y puedes desconectarte cuando quieras.\n\n\nPOR QUÉ HOLO\n\nPorque una nevera no es solo una nevera. Es el centro del ritmo de tu casa.\n\nMejor comida.\nMenos desperdicio.\nGasto más inteligente.\nUn poco más de orden, cada día.\n\nDiseñado para sentirse premium. Hecho para desaparecer en tu rutina.\n\n\nQUÉ ES GRATIS, QUÉ ES DE PAGO\n\nGratis: inventario básico, descubrimiento de recetas y chat básico con Holo.\n\nStandard desbloquea más: control de caducidad, información nutricional, recetas propias, favoritos, un plan de cocina semanal y herramientas de compra ampliadas.\n\nPremium añade funciones con IA, un plan de comidas personal, escaneo, entrada por voz, sugerencias inteligentes, informes de ahorro y funciones para la familia.\n\nAlgunas funciones tienen límites de uso que se muestran en la app.\n\n\nSOBRE LA IA\n\nHolo Fridge usa IA para generar recetas, respuestas en el chat y resultados de escaneo. La IA puede equivocarse: comprueba siempre la seguridad de los alimentos y los alérgenos antes de cocinar.\n\nHolo no ofrece consejos médicos ni dietéticos.\n\n\nSUSCRIPCIONES\n\nHolo ofrece suscripciones Standard y Premium de renovación automática, mensuales.\n\nEl precio exacto para tu país en el App Store se muestra antes de la compra.\n\nEl pago se carga en tu cuenta de Apple al confirmar la compra.\n\nLas suscripciones se renuevan automáticamente salvo que se cancelen al menos 24 horas antes del final del periodo actual.\n\nPuedes gestionar o cancelar tu suscripción en cualquier momento desde los ajustes de tu cuenta del App Store.\n\nCondiciones de uso:\nhttps://holofridge.com/terms\n\nPolítica de privacidad:\nhttps://holofridge.com/privacy\n\n\nNOT JUST comida.\n\nControl. Calma. Inteligencia.\n\nBienvenido a Holo.",
+        "keywords": [
+          "nevera",
+          "despensa",
+          "compra",
+          "caducidad",
+          "sobras",
+          "recetas",
+          "menú semanal",
+          "navidad",
+          "lista de la compra",
+          "ai"
+        ],
+        "releaseNotes": "La cena, decidida.\n• ¿Qué cocino ahora? Un plato con tu nevera, para toda tu casa.\n• Widget «Esta noche» en la pantalla de inicio y de bloqueo.\n• Escanear códigos de barras ahora es gratis para todos.\n• Revisión semanal de la nevera en 30 segundos, con deshacer.\n• «¿Has hecho la cena?» por la noche mantiene tu nevera al día.\n• Compra menos de lo que tiras y míralo junto a lo que ahorras.\n• Una sola cena para la familia: mira lo que ya se eligió.",
+        "supportUrl": "https://holofridge.com/support",
+        "privacyPolicyUrl": "https://holofridge.com/privacy"
+      },
+      "it": {
+        "title": "Holo Fridge",
+        "subtitle": "Frigo, pasti e coach insieme",
+        "promoText": "Il Natale è in Holo Fridge. Menu delle feste con una foto per ogni passaggio, ricette da qualsiasi link e i tuoi soliti a un tocco. NOT JUST un'app per il frigo.",
+        "description": "NOT JUST a fridge app. Holo è un unico sistema calmo per la tua cucina: cosa hai, cosa cucini, cosa compri — e, se ti alleni, il piano del tuo coach.\n\nCosa compri. Cosa mangi. Cosa butti. Cosa risparmi.\n\nHolo trasforma queste scelte quotidiane in un ritmo semplice: sapere cosa hai, usarlo bene, comprare con intenzione e capire cosa mangi.\n\nI piccoli gesti diventano abitudini migliori — senza trasformare la tua vita nell'ennesima cosa da gestire.\n\nScansiona il frigo e Holo sa cosa hai, cosa sta per scadere e cosa puoi cucinare stasera. Niente caos. Solo chiarezza.\n\n\nCOSA FA HOLO\n\nSCANSIONA E SAPPI\n\nInquadra il frigo, un codice a barre o gli alimenti supportati. Holo ti aiuta a riconoscere il cibo e a creare più in fretta il tuo inventario.\n\nMENO SPRECHI, IN SILENZIO\n\nTieni d'occhio le scadenze e scopri cosa usare per primo, prima che finisca nella spazzatura.\n\nCUCINA CON QUELLO CHE HAI\n\nScopri ricette costruite sugli alimenti che hai già, sui tuoi gusti e sul tuo tempo.\n\nPIANIFICA LA SETTIMANA\n\nHolo ti propone una settimana di pasti dalla sua raccolta di ricette. Tieni quelli che ti piacciono nel tuo piano di cucina.\n\nSPESA PIÙ INTELLIGENTE\n\nOrganizza la spesa intorno a ciò che ti serve davvero, invece di comprare alla cieca.\n\nSAPPI COSA MANGI\n\nConsulta i valori nutrizionali e fai scelte quotidiane più consapevoli.\n\nUN RITMO PER TUTTA LA FAMIGLIA\n\nCondividi inventario e spesa con chi vive con te, così tutti sono aggiornati.\n\n\nQUESTA STAGIONE\n\nCOLLEZIONI DELLE FESTE\n\nNatale, Capodanno, San Valentino, Pasqua, compleanni e amici, più collezioni per friggitrice ad aria, cottura a vapore e piastra per waffle. Ogni ricetta passo dopo passo, con una foto reale per ogni passaggio.\n\nQUALSIASI RICETTA, UN LINK\n\nHai trovato una ricetta su un sito? Incolla il link e Holo Fridge la trasforma in una ricetta chiara, con ingredienti e passaggi, pronta da salvare.\n\nI TUOI SOLITI\n\nHolo Fridge ricorda i prodotti che la tua casa compra e usa di più. Riaggiungili al frigo con un tocco e guarda lo storico del frigo a colpo d'occhio.\n\nCOLLEGAMENTO CON IL COACH\n\nSe lavori con un coach su LEGRAM Coach, collegalo in Holo Fridge per condividere piano e progressi. Scegli tu cosa condividere e puoi scollegarti in qualsiasi momento.\n\n\nPERCHÉ HOLO\n\nPerché un frigo non è solo un frigo. È il centro del ritmo della tua casa.\n\nCibo migliore.\nMeno sprechi.\nSpese più intelligenti.\nUn po' più di ordine, ogni giorno.\n\nPensato per essere premium. Fatto per sparire nella tua routine.\n\n\nCOSA È GRATIS, COSA È A PAGAMENTO\n\nGratis: inventario di base, scoperta delle ricette e chat di base con Holo.\n\nStandard sblocca di più: monitoraggio delle scadenze, valori nutrizionali, ricette personali, preferiti, un piano di cucina settimanale e strumenti per la spesa più completi.\n\nPremium aggiunge funzioni basate sull'IA, un piano pasti personale, scansione, inserimento vocale, suggerimenti intelligenti, analisi dei risparmi e funzioni per la famiglia.\n\nAlcune funzioni hanno limiti di utilizzo indicati nell'app.\n\n\nSULL'IA\n\nHolo Fridge usa l'IA per generare ricette, risposte in chat e risultati delle scansioni. I risultati dell'IA possono essere imprecisi — verifica sempre la sicurezza degli alimenti e gli allergeni prima di cucinare.\n\nHolo non fornisce consigli medici o dietetici.\n\n\nABBONAMENTI\n\nHolo offre abbonamenti Standard e Premium a rinnovo automatico, mensili.\n\nIl prezzo esatto per il tuo paese nell'App Store viene mostrato prima dell'acquisto.\n\nIl pagamento viene addebitato sul tuo account Apple alla conferma dell'acquisto.\n\nGli abbonamenti si rinnovano automaticamente, a meno che non vengano annullati almeno 24 ore prima della fine del periodo in corso.\n\nPuoi gestire o annullare l'abbonamento in qualsiasi momento dalle impostazioni del tuo account App Store.\n\nCondizioni d'uso:\nhttps://holofridge.com/terms\n\nInformativa sulla privacy:\nhttps://holofridge.com/privacy\n\n\nNOT JUST cibo.\n\nControllo. Calma. Intelligenza.\n\nBenvenuto in Holo.",
+        "keywords": [
+          "frigo",
+          "dispensa",
+          "spesa",
+          "scadenza",
+          "avanzi",
+          "ricette",
+          "menu settimanale",
+          "natale",
+          "lista della spesa",
+          "ai"
+        ],
+        "releaseNotes": "La cena, decisa.\n• Cosa cucino adesso? Un piatto dal tuo frigo, per tutta la casa.\n• Widget «Stasera» nella schermata Home e di blocco.\n• La scansione dei codici a barre ora è gratis per tutti.\n• Controllo settimanale del frigo in 30 secondi, con annulla.\n• «Hai preparato la cena?» la sera tiene il frigo aggiornato.\n• Compra meno di ciò che butti e vedilo accanto a ciò che risparmi.\n• Una sola cena per la famiglia: vedi cosa è già stato scelto.",
+        "supportUrl": "https://holofridge.com/support",
+        "privacyPolicyUrl": "https://holofridge.com/privacy"
+      },
+      "fr-FR": {
+        "title": "Holo Fridge",
+        "subtitle": "Frigo, repas et coach réunis",
+        "promoText": "Noël arrive dans Holo Fridge. Menus de fête avec une photo à chaque étape, recettes depuis n'importe quel lien et vos habituels en un geste. NOT JUST une app frigo.",
+        "description": "NOT JUST a fridge app. Holo est un système calme pour votre cuisine : ce que vous avez, ce que vous cuisinez, ce que vous achetez — et, si vous vous entraînez, le plan de votre coach.\n\nCe que vous achetez. Ce que vous mangez. Ce que vous jetez. Ce que vous économisez.\n\nHolo transforme ces choix du quotidien en un rythme simple : savoir ce que vous avez, bien l'utiliser, acheter avec intention et comprendre ce que vous mangez.\n\nLes petits gestes deviennent de meilleures habitudes — sans faire de votre vie une chose de plus à gérer.\n\nScannez votre frigo, et Holo sait ce que vous avez, ce qui arrive à date et ce que vous pouvez cuisiner ce soir. Pas de chaos. Juste de la clarté.\n\n\nCE QUE FAIT HOLO\n\nSCANNER ET SAVOIR\n\nPointez l'appareil photo vers votre frigo, un code-barres ou des aliments compatibles. Holo vous aide à reconnaître vos aliments et à constituer votre inventaire plus vite.\n\nMOINS DE GASPILLAGE, EN DOUCEUR\n\nSuivez les dates de péremption et voyez ce qu'il faut utiliser en premier, avant que cela ne finisse à la poubelle.\n\nCUISINER AVEC CE QUE VOUS AVEZ\n\nDécouvrez des recettes pensées autour des aliments que vous avez déjà, de vos goûts et de votre temps.\n\nPLANIFIER LA SEMAINE\n\nHolo vous propose une semaine de repas tirés de sa bibliothèque de recettes. Gardez ceux qui vous plaisent dans votre plan de cuisine.\n\nDES COURSES PLUS JUSTES\n\nOrganisez vos courses autour de ce dont vous avez vraiment besoin, au lieu d'acheter à l'aveugle.\n\nSAVOIR CE QUE VOUS MANGEZ\n\nConsultez les informations nutritionnelles et faites des choix plus conscients au quotidien.\n\nUN RYTHME POUR TOUTE LA FAMILLE\n\nPartagez l'inventaire et les courses avec votre foyer pour que chacun soit au même niveau d'information.\n\n\nCETTE SAISON\n\nCOLLECTIONS DE FÊTE\n\nNoël, Nouvel An, Saint-Valentin, Pâques, anniversaires et amis, ainsi que des collections pour friteuse à air, cuisson vapeur et gaufrier. Chaque recette pas à pas, avec une vraie photo à chaque étape.\n\nUNE RECETTE, UN LIEN\n\nVous avez trouvé une recette sur un site ? Collez le lien, et Holo Fridge en fait une recette claire, avec ingrédients et étapes, prête à garder.\n\nVOS HABITUELS\n\nHolo Fridge retient les produits que votre foyer achète et utilise le plus. Remettez-les dans le frigo en un geste et voyez l'historique de votre frigo d'un coup d'œil.\n\n\nCE QUI EST GRATUIT, CE QUI EST PAYANT\n\nGratuit : l'inventaire de base, la découverte de recettes et un chat Holo de base.\n\nStandard débloque davantage : le suivi des dates de péremption, les informations nutritionnelles, les recettes personnelles, les favoris, un plan de cuisine hebdomadaire et des outils de courses étendus.\n\nPremium ajoute des fonctions basées sur l'IA, un plan de repas personnel, le scan, la saisie vocale, des suggestions intelligentes, le suivi des économies et des fonctions pour la famille.\n\nCertaines fonctions ont des limites d'utilisation indiquées dans l'app.\n\n\nÀ PROPOS DE L'IA\n\nHolo Fridge utilise l'IA pour générer des recettes, des réponses dans le chat et des résultats de scan. Les résultats de l'IA peuvent être inexacts — vérifiez toujours la sécurité des aliments et les allergènes avant de cuisiner.\n\nHolo ne fournit pas de conseils médicaux ou diététiques.\n\n\nABONNEMENTS\n\nHolo propose des abonnements Standard et Premium à renouvellement automatique, mensuels.\n\nLe prix exact applicable à votre App Store est affiché avant l'achat.\n\nLe paiement est débité de votre compte Apple à la confirmation de l'achat.\n\nLes abonnements se renouvellent automatiquement, sauf résiliation au moins 24 heures avant la fin de la période en cours.\n\nVous pouvez gérer ou résilier votre abonnement à tout moment dans les réglages de votre compte App Store.\n\nConditions d'utilisation :\nhttps://holofridge.com/terms\n\nPolitique de confidentialité :\nhttps://holofridge.com/privacy\n\n\nNOT JUST de la nourriture.\n\nContrôle. Calme. Intelligence.\n\nBienvenue dans Holo.",
+        "keywords": [
+          "frigo",
+          "placard",
+          "courses",
+          "péremption",
+          "restes",
+          "recettes",
+          "menu semaine",
+          "noël",
+          "liste de courses",
+          "ai"
+        ],
+        "releaseNotes": "Le dîner, décidé.\n• Que cuisiner maintenant ? Un plat avec votre frigo, pour tout le foyer.\n• Widget « Ce soir » sur l’écran d’accueil et de verrouillage.\n• Le scan des codes-barres est désormais gratuit pour tous.\n• Contrôle hebdomadaire du frigo en 30 secondes, avec annulation.\n• « Avez-vous préparé le dîner ? » le soir garde votre frigo à jour.\n• Achetez moins de ce que vous jetez, à côté de ce que vous économisez.\n• Un seul dîner pour la famille : voyez ce qui est déjà choisi.",
+        "supportUrl": "https://holofridge.com/support",
+        "privacyPolicyUrl": "https://holofridge.com/privacy"
+      },
+      "ru": {
+        "title": "Holo Fridge",
+        "subtitle": "Холодильник, меню и тренер",
+        "promoText": "Рождество уже в Holo Fridge. Праздничные меню с фото каждого шага, рецепты по любой ссылке и привычные продукты в одно касание. NOT JUST приложение для холодильника.",
+        "description": "NOT JUST a fridge app. Holo — это одна спокойная система для вашей кухни: что у вас есть, что вы готовите, что покупаете — и, если вы тренируетесь, план вашего тренера.\n\nЧто вы покупаете. Что едите. Что выбрасываете. Что экономите.\n\nHolo превращает ежедневные решения в простой ритм: знать, что у вас есть, использовать это с умом, покупать осознанно и понимать, что вы едите.\n\nМаленькие действия становятся полезными привычками — и жизнь не превращается в ещё один список дел.\n\nОтсканируйте холодильник, и Holo будет знать, что у вас есть, у чего истекает срок и что приготовить сегодня вечером. Без хаоса. Только ясность.\n\n\nЧТО ДЕЛАЕТ HOLO\n\nСКАНИРУЙТЕ И ЗНАЙТЕ\n\nНаведите камеру на холодильник, штрихкод или поддерживаемые продукты. Holo поможет распознать еду и быстрее собрать ваши запасы.\n\nМЕНЬШЕ ОТХОДОВ, БЕЗ ЛИШНЕГО ШУМА\n\nСледите за сроками годности и смотрите, что стоит использовать в первую очередь, пока продукт не испортился.\n\nГОТОВЬТЕ ИЗ ТОГО, ЧТО ЕСТЬ\n\nНаходите рецепты из продуктов, которые у вас уже есть, с учётом ваших вкусов и вашего времени.\n\nПЛАНИРУЙТЕ НЕДЕЛЮ\n\nHolo предлагает меню на неделю из своей библиотеки рецептов. Оставьте то, что вам нравится, в своём плане готовки.\n\nРАЗУМНЫЕ ПОКУПКИ\n\nДержите покупки в порядке и берите то, что действительно нужно, а не наугад.\n\nЗНАЙТЕ, ЧТО ВЫ ЕДИТЕ\n\nСмотрите пищевую ценность блюд и делайте ежедневный выбор еды осознаннее.\n\nОДИН РИТМ ДЛЯ ВСЕЙ СЕМЬИ\n\nДелитесь запасами и покупками с домашними, чтобы все видели одно и то же.\n\n\nВ ЭТОМ СЕЗОНЕ\n\nПРАЗДНИЧНЫЕ КОЛЛЕКЦИИ\n\nРождество, Новый год, День влюблённых, Пасха, дни рождения и друзья, а также коллекции для аэрогриля, пароварки и вафельницы. Каждый рецепт шаг за шагом, с настоящим фото каждого шага.\n\nЛЮБОЙ РЕЦЕПТ ПО ССЫЛКЕ\n\nНашли рецепт на сайте? Вставьте ссылку, и Holo Fridge превратит его в аккуратный рецепт с ингредиентами и шагами, готовый к сохранению.\n\nПРИВЫЧНЫЕ ПРОДУКТЫ\n\nHolo Fridge помнит, что ваш дом покупает и использует чаще всего. Возвращайте это в холодильник одним касанием и смотрите историю холодильника с одного взгляда.\n\nСВЯЗЬ С ТРЕНЕРОМ\n\nЕсли вы работаете с тренером в LEGRAM Coach, подключите его в Holo Fridge, чтобы делиться планом и прогрессом. Вы решаете, что видит тренер, и можете отключиться в любой момент.\n\n\nПОЧЕМУ HOLO\n\nПотому что холодильник — это не просто холодильник. Это центр ритма вашего дома.\n\nЛучшая еда.\nМеньше отходов.\nРазумные траты.\nЧуть больше порядка каждый день.\n\nСоздан, чтобы ощущаться премиально. И незаметно стать частью вашего дня.\n\n\nЧТО БЕСПЛАТНО, А ЧТО ПЛАТНО\n\nБесплатно: основной учёт продуктов, поиск рецептов и базовый чат с Holo.\n\nStandard открывает больше: учёт сроков годности, пищевую ценность, собственные рецепты, избранное, план готовки на неделю и расширенные инструменты для покупок.\n\nPremium добавляет функции на основе ИИ, персональный план питания, сканирование, голосовой ввод, умные подсказки, аналитику экономии и семейный доступ.\n\nДля некоторых функций действуют лимиты использования, которые показаны в приложении.\n\n\nОБ ИИ\n\nHolo Fridge использует ИИ для создания рецептов, ответов в чате и результатов сканирования. Результаты ИИ могут быть неточными — всегда проверяйте безопасность продуктов и аллергены перед приготовлением.\n\nHolo не даёт медицинских или диетологических советов.\n\n\nПОДПИСКИ\n\nHolo предлагает автоматически продлеваемые подписки Standard и Premium, ежемесячные.\n\nТочная цена для вашей страны отображается в App Store перед покупкой.\n\nОплата списывается с вашей учётной записи Apple ID после подтверждения покупки.\n\nПодписка продлевается автоматически, если её не отменить как минимум за 24 часа до окончания текущего периода.\n\nУправлять подпиской или отменить её можно в любой момент в настройках учётной записи App Store.\n\nУсловия использования:\nhttps://holofridge.com/terms\n\nПолитика конфиденциальности:\nhttps://holofridge.com/privacy\n\n\nNOT JUST еда.\n\nКонтроль. Спокойствие. Интеллект.\n\nДобро пожаловать в Holo.",
+        "keywords": [
+          "холодильник",
+          "продукты",
+          "рецепты",
+          "срок годности",
+          "остатки",
+          "меню",
+          "рождество",
+          "список покупок",
+          "сканер",
+          "ai"
+        ],
+        "releaseNotes": "Ужин решён.\n• Что приготовить сейчас? Одно блюдо из твоего холодильника, на всю семью.\n• Виджет «Сегодня вечером» на главном экране и экране блокировки.\n• Сканирование штрихкодов теперь бесплатно для всех.\n• Еженедельная проверка холодильника за 30 секунд, с отменой.\n• «Получилось приготовить?» вечером — и холодильник всегда точный.\n• Покупай меньше того, что выбрасываешь, и смотри рядом с сэкономленным.\n• Один ужин на семью: видно, что уже выбрали.",
+        "supportUrl": "https://holofridge.com/support",
+        "privacyPolicyUrl": "https://holofridge.com/privacy"
+      },
+      "nl-NL": {
+        "title": "Holo Fridge",
+        "subtitle": "Koelkast, maaltijden & coach",
+        "promoText": "Kerst is er in Holo Fridge. Feestmenu's met een foto bij elke stap, recepten via elke link en een keuken die je vaste producten kent. NOT JUST een koelkast-app.",
+        "description": "NOT JUST a fridge app. Holo is één rustig systeem voor je keuken: wat je hebt, wat je kookt, wat je koopt — en als je traint, het plan van je coach.\n\nWat je koopt. Wat je eet. Wat je weggooit. Wat je bespaart.\n\nHolo maakt van die dagelijkse keuzes een eenvoudig ritme: weten wat je hebt, het goed gebruiken, bewust boodschappen doen en begrijpen wat je eet.\n\nKleine handelingen worden betere gewoontes — zonder dat je leven nog iets wordt om te managen.\n\nScan je koelkast en Holo weet wat je hebt, wat bijna over datum is en wat je vanavond kunt koken. Geen chaos. Alleen overzicht.\n\n\nWAT HOLO DOET\n\nSCANNEN EN WETEN\n\nRicht je camera op je koelkast, een barcode of ondersteunde producten. Holo helpt je eten te herkennen en bouwt je voorraad sneller op.\n\nMINDER VERSPILLING, IN ALLE RUST\n\nHoud houdbaarheidsdata bij en zie wat je het eerst moet gebruiken, voordat het in de prullenbak belandt.\n\nKOKEN MET WAT JE HEBT\n\nOntdek recepten rond het eten dat je al hebt, je voorkeuren en je tijd.\n\nPLAN JE WEEK\n\nHolo stelt een week aan maaltijden voor uit zijn receptenbibliotheek. Bewaar de gerechten die je aanspreken in je kookplan.\n\nSLIMMER BOODSCHAPPEN DOEN\n\nStem je boodschappen af op wat je echt nodig hebt, in plaats van blind te kopen.\n\nWETEN WAT JE EET\n\nBekijk voedingswaarden en maak elke dag bewustere keuzes.\n\nEEN RITME VOOR HET HELE GEZIN\n\nDeel je voorraad en boodschappen met je huisgenoten, zodat iedereen hetzelfde weet.\n\n\nDIT SEIZOEN\n\nFEESTCOLLECTIES\n\nKerst, oud en nieuw, Valentijnsdag, Pasen, verjaardagen en vrienden, plus collecties voor airfryer, stomen en wafelijzer. Elk recept stap voor stap, met een echte foto bij elke stap.\n\nELK RECEPT, ÉÉN LINK\n\nEen recept gevonden op een website? Plak de link en Holo Fridge maakt er een helder recept van, met ingrediënten en stappen, klaar om te bewaren.\n\nJE VASTE PRODUCTEN\n\nHolo Fridge onthoudt wat jouw huishouden het vaakst koopt en gebruikt. Zet het met één tik terug in de koelkast en zie je koelkastgeschiedenis in één oogopslag.\n\nHOLO ACADEMY\n\nKorte lessen over boodschappen, bewaren, seizoensproducten en verspilling, zodat kleine keuzes een rustige routine worden.\n\nKOPPELING MET JE COACH\n\nWerk je met een coach in LEGRAM Coach? Koppel die in Holo Fridge om je plan en voortgang te delen. Jij kiest wat je deelt en je kunt op elk moment ontkoppelen.\n\n\nWAAROM HOLO\n\nOmdat een koelkast niet zomaar een koelkast is. Het is het middelpunt van het ritme in je huis.\n\nBeter eten.\nMinder verspilling.\nSlimmer uitgeven.\nElke dag een beetje meer orde.\n\nOntworpen om premium te voelen. Gemaakt om op te gaan in je routine.\n\n\nWAT GRATIS IS, WAT BETAALD IS\n\nGratis: basisvoorraad, recepten ontdekken en een eenvoudige chat met Holo.\n\nStandard ontgrendelt meer: houdbaarheid bijhouden, voedingswaarden, eigen recepten, favorieten, een wekelijks kookplan en uitgebreidere boodschappenfuncties.\n\nPremium voegt AI-functies toe, een persoonlijk maaltijdplan, scannen, spraakinvoer, slimme suggesties, inzicht in je besparingen en functies voor het gezin.\n\nVoor sommige functies gelden gebruikslimieten die in de app worden getoond.\n\n\nOVER AI\n\nHolo Fridge gebruikt AI om recepten, chatantwoorden en scanresultaten te maken. AI-uitkomsten kunnen onjuist zijn — controleer voor het koken altijd zelf de voedselveiligheid en allergenen.\n\nHolo geeft geen medisch of dieetadvies.\n\n\nABONNEMENTEN\n\nHolo biedt automatisch verlengende abonnementen Standard en Premium, per maand.\n\nDe exacte prijs voor jouw App Store wordt vóór aankoop getoond.\n\nDe betaling wordt bij bevestiging van de aankoop afgeschreven van je Apple-account.\n\nAbonnementen worden automatisch verlengd, tenzij ze ten minste 24 uur voor het einde van de huidige periode worden opgezegd.\n\nJe kunt je abonnement op elk moment beheren of opzeggen in de instellingen van je App Store-account.\n\nGebruiksvoorwaarden:\nhttps://holofridge.com/terms\n\nPrivacybeleid:\nhttps://holofridge.com/privacy\n\n\nNOT JUST eten.\n\nControle. Rust. Intelligentie.\n\nWelkom bij Holo.",
+        "keywords": [
+          "koelkast",
+          "voorraad",
+          "boodschappen",
+          "houdbaarheid",
+          "restjes",
+          "recepten",
+          "weekmenu",
+          "kerst",
+          "boodschappenlijst",
+          "ai"
+        ],
+        "releaseNotes": "Avondeten, beslist.\n• Wat kook ik nu? Eén gerecht uit je koelkast, voor je hele huishouden.\n• Widget ‘Vanavond’ op je beginscherm en toegangsscherm.\n• Barcodes scannen is nu gratis voor iedereen.\n• Wekelijkse koelkastcheck in 30 seconden, met ongedaan maken.\n• ‘Heb je het gemaakt?’ in de avond houdt je koelkast kloppend.\n• Koop minder van wat je weggooit, en zie het naast wat je bespaarde.\n• Eén avondeten voor het gezin: zie wat al gekozen is.",
+        "supportUrl": "https://holofridge.com/support",
+        "privacyPolicyUrl": "https://holofridge.com/privacy"
+      },
+      "sv": {
+        "title": "Holo Fridge",
+        "subtitle": "Kylskåp, måltider & coach",
+        "promoText": "Julen är här i Holo Fridge. Julmenyer med foto för varje steg, recept från vilken länk som helst och dina vanliga varor med ett tryck. NOT JUST en kylskåpsapp.",
+        "description": "NOT JUST a fridge app. Holo är ett lugnt system för ditt kök: det du har, det du lagar, det du köper — och, om du tränar, din coachs plan.\n\nVad du köper. Vad du äter. Vad du slänger. Vad du sparar.\n\nHolo gör vardagens val till en enkel rytm: veta vad du har, använda det väl, handla med avsikt och förstå vad du äter.\n\nSmå handlingar blir bättre vanor — utan att livet blir ännu en sak att hålla koll på.\n\nSkanna ditt kylskåp, så vet Holo vad du har, vad som snart går ut och vad du kan laga i kväll. Inget kaos. Bara klarhet.\n\n\nDET HÄR GÖR HOLO\n\nSKANNA OCH VET\n\nRikta kameran mot kylskåpet, en streckkod eller matvaror som stöds. Holo hjälper dig att känna igen maten och bygga upp ditt lager snabbare.\n\nMINDRE SVINN, I LUGN OCH RO\n\nHåll koll på bäst före-datum och se vad som bör användas först, innan det hamnar i soporna.\n\nLAGA MED DET DU HAR\n\nUpptäck recept utifrån maten du redan har, din smak och din tid.\n\nPLANERA VECKAN\n\nHolo föreslår en vecka med måltider ur sitt receptbibliotek. Spara dem du gillar i din matplan.\n\nHANDLA SMARTARE\n\nPlanera inköpen efter vad du faktiskt behöver i stället för att handla i blindo.\n\nVET VAD DU ÄTER\n\nSe näringsinformation och gör mer medvetna val i vardagen.\n\nEN RYTM FÖR HELA FAMILJEN\n\nDela lager och inköp med hushållet, så att alla vet samma sak.\n\n\nDEN HÄR SÄSONGEN\n\nFESTKOLLEKTIONER\n\nJul, nyår, alla hjärtans dag, påsk, födelsedagar och vänner, plus kollektioner för airfryer, ångkokning och våffeljärn. Varje recept steg för steg, med ett riktigt foto för varje steg.\n\nVILKET RECEPT SOM HELST, EN LÄNK\n\nHittat ett recept på en webbplats? Klistra in länken så gör Holo Fridge det till ett tydligt recept med ingredienser och steg, redo att sparas.\n\nDINA VANLIGA VAROR\n\nHolo Fridge minns vad ditt hushåll köper och använder mest. Lägg tillbaka det i kylskåpet med ett tryck och se kylskåpets historik i en blick.\n\nHOLO ACADEMY\n\nKorta lektioner om inköp, förvaring, säsongsmat och svinn, så att små val blir en lugn rutin.\n\nKOPPLING TILL DIN COACH\n\nOm du tränar med en coach i LEGRAM Coach kan du koppla den i Holo Fridge och dela din plan och dina framsteg. Du väljer vad som delas och kan koppla bort när du vill.\n\n\nVARFÖR HOLO\n\nFör att ett kylskåp inte bara är ett kylskåp. Det är centrum för rytmen i ditt hem.\n\nBättre mat.\nMindre svinn.\nSmartare utgifter.\nLite mer ordning, varje dag.\n\nUtformad för att kännas premium. Gjord för att smälta in i din vardag.\n\n\nVAD SOM ÄR GRATIS, VAD SOM KOSTAR\n\nGratis: grundläggande lager, receptförslag och enkel chatt med Holo.\n\nStandard låser upp mer: koll på bäst före-datum, näringsinformation, egna recept, favoriter, en veckovis matplan och utökade verktyg för inköp.\n\nPremium lägger till AI-funktioner, en personlig måltidsplan, skanning, röstinmatning, smarta förslag, insikter om dina besparingar och funktioner för familjen.\n\nVissa funktioner har användningsgränser som visas i appen.\n\n\nOM AI\n\nHolo Fridge använder AI för att skapa recept, chattsvar och skanningsresultat. AI kan ha fel — kontrollera alltid livsmedelssäkerhet och allergener innan du lagar mat.\n\nHolo ger inga medicinska råd eller kostråd.\n\n\nPRENUMERATIONER\n\nHolo erbjuder automatiskt förnyade prenumerationer Standard och Premium, per månad.\n\nDet exakta priset för din App Store visas före köpet.\n\nBetalningen dras från ditt Apple-konto när du bekräftar köpet.\n\nPrenumerationer förnyas automatiskt om de inte sägs upp minst 24 timmar innan den aktuella perioden tar slut.\n\nDu kan hantera eller säga upp din prenumeration när som helst i inställningarna för ditt App Store-konto.\n\nAnvändarvillkor:\nhttps://holofridge.com/terms\n\nIntegritetspolicy:\nhttps://holofridge.com/privacy\n\n\nNOT JUST mat.\n\nKontroll. Lugn. Intelligens.\n\nVälkommen till Holo.",
+        "keywords": [
+          "kylskåp",
+          "skafferi",
+          "matinköp",
+          "bäst före",
+          "rester",
+          "recept",
+          "veckomeny",
+          "jul",
+          "inköpslista",
+          "streckkod",
+          "ai"
+        ],
+        "releaseNotes": "Middagen, bestämd.\n• Vad lagar jag nu? En rätt från din kyl, för hela hushållet.\n• Widgeten ”I kväll” på hem- och låsskärmen.\n• Streckkodsskanning är nu gratis för alla.\n• Veckans kylskåpskoll på 30 sekunder, med ångra.\n• ”Lagade du den?” på kvällen håller kylen rätt.\n• Köp mindre av det du slänger, och se det bredvid det du sparat.\n• En middag för familjen: se vad som redan är valt.",
+        "supportUrl": "https://holofridge.com/support",
+        "privacyPolicyUrl": "https://holofridge.com/privacy"
+      },
+      "da": {
+        "title": "Holo Fridge",
+        "subtitle": "Køleskab, måltider og coach",
+        "promoText": "Julen er kommet til Holo Fridge. Julemenuer med foto til hvert trin, opskrifter fra ethvert link og dine faste varer med ét tryk. NOT JUST en køleskabsapp.",
+        "description": "NOT JUST a fridge app. Holo er ét roligt system til dit køkken: det, du har, det, du laver, det, du køber — og, hvis du træner, din coachs plan.\n\nHvad du køber. Hvad du spiser. Hvad du smider ud. Hvad du sparer.\n\nHolo gør hverdagens valg til en enkel rytme: vid, hvad du har, brug det godt, handl med omtanke, og forstå, hvad du spiser.\n\nSmå handlinger bliver til bedre vaner — uden at livet bliver endnu en ting, du skal holde styr på.\n\nScan dit køleskab, så ved Holo, hvad du har, hvad der snart udløber, og hvad du kan lave i aften. Intet kaos. Kun overblik.\n\n\nDET GØR HOLO\n\nSCAN OG VID\n\nRet kameraet mod dit køleskab, en stregkode eller understøttede madvarer. Holo hjælper dig med at genkende maden og opbygge dit lager hurtigere.\n\nMINDRE MADSPILD, I RO OG MAG\n\nHold øje med holdbarhedsdatoer, og se, hvad der bør bruges først, før det ender i skraldespanden.\n\nLAV MAD MED DET, DU HAR\n\nFind opskrifter ud fra den mad, du allerede har, din smag og din tid.\n\nPLANLÆG UGEN\n\nHolo foreslår en uge med måltider fra sit opskriftsbibliotek. Gem dem, du kan lide, i din madplan.\n\nHANDL KLOGERE\n\nTilrettelæg indkøbene efter det, du faktisk har brug for, i stedet for at købe i blinde.\n\nVID, HVAD DU SPISER\n\nSe næringsindhold, og træf mere bevidste valg i hverdagen.\n\nEN RYTME FOR HELE FAMILIEN\n\nDel lager og indkøb med husstanden, så alle ved det samme.\n\n\nDENNE SÆSON\n\nFESTLIGE KOLLEKTIONER\n\nJul, nytår, valentinsdag, påske, fødselsdage og venner, plus kollektioner til airfryer, dampkogning og vaffeljern. Hver opskrift trin for trin, med et rigtigt foto til hvert trin.\n\nENHVER OPSKRIFT, ÉT LINK\n\nFundet en opskrift på en hjemmeside? Indsæt linket, så gør Holo Fridge den til en overskuelig opskrift med ingredienser og trin, klar til at gemme.\n\nDINE FASTE VARER\n\nHolo Fridge husker, hvad din husstand køber og bruger mest. Læg det tilbage i køleskabet med ét tryk, og se køleskabets historik med ét blik.\n\nHOLO ACADEMY\n\nKorte lektioner om indkøb, opbevaring, sæsonens råvarer og madspild, så små valg bliver til en rolig rutine.\n\nFORBINDELSE TIL DIN COACH\n\nTræner du med en coach i LEGRAM Coach, kan du forbinde den i Holo Fridge og dele din plan og dine fremskridt. Du vælger, hvad der deles, og kan afbryde når som helst.\n\n\nHVORFOR HOLO\n\nFordi et køleskab ikke bare er et køleskab. Det er centrum for rytmen i dit hjem.\n\nBedre mad.\nMindre spild.\nKlogere forbrug.\nLidt mere orden, hver dag.\n\nDesignet til at føles premium. Skabt til at forsvinde ind i din hverdag.\n\n\nHVAD ER GRATIS, HVAD KOSTER\n\nGratis: grundlæggende lager, opskriftsforslag og enkel chat med Holo.\n\nStandard låser op for mere: styr på holdbarhed, næringsindhold, egne opskrifter, favoritter, en ugentlig madplan og udvidede indkøbsværktøjer.\n\nPremium tilføjer AI-funktioner, en personlig madplan, scanning, stemmeinput, smarte forslag, indsigt i dine besparelser og funktioner til familien.\n\nNogle funktioner har forbrugsgrænser, som vises i appen.\n\n\nOM AI\n\nHolo Fridge bruger AI til at lave opskrifter, chatsvar og scanningsresultater. AI kan tage fejl — tjek altid fødevaresikkerhed og allergener, før du laver mad.\n\nHolo giver ikke medicinsk rådgivning eller kostrådgivning.\n\n\nABONNEMENTER\n\nHolo tilbyder automatisk fornyede abonnementer, Standard og Premium, månedligt.\n\nDen nøjagtige pris i din App Store vises før købet.\n\nBetalingen trækkes fra din Apple-konto, når du bekræfter købet.\n\nAbonnementer fornyes automatisk, medmindre de opsiges mindst 24 timer før udløbet af den aktuelle periode.\n\nDu kan til enhver tid administrere eller opsige dit abonnement i indstillingerne for din App Store-konto.\n\nVilkår for brug:\nhttps://holofridge.com/terms\n\nPrivatlivspolitik:\nhttps://holofridge.com/privacy\n\n\nNOT JUST mad.\n\nKontrol. Ro. Intelligens.\n\nVelkommen til Holo.",
+        "keywords": [
+          "køleskab",
+          "spisekammer",
+          "indkøb",
+          "holdbarhed",
+          "rester",
+          "opskrifter",
+          "madplan",
+          "jul",
+          "indkøbsliste",
+          "stregkode",
+          "ai"
+        ],
+        "releaseNotes": "Aftensmaden, besluttet.\n• Hvad laver jeg nu? Én ret fra dit køleskab, til hele husstanden.\n• Widgetten “I aften” på hjem- og låseskærmen.\n• Stregkodescanning er nu gratis for alle.\n• Ugentligt køleskabstjek på 30 sekunder, med fortryd.\n• “Lavede du den?” om aftenen holder køleskabet korrekt.\n• Køb mindre af det, du smider ud, og se det ved siden af det sparede.\n• Én aftensmad til familien: se, hvad der allerede er valgt.",
+        "supportUrl": "https://holofridge.com/support",
+        "privacyPolicyUrl": "https://holofridge.com/privacy"
+      },
+      "fi": {
+        "title": "Holo Fridge",
+        "subtitle": "Jääkaappi, ateriat, valmentaja",
+        "promoText": "Joulu on saapunut Holo Fridgeen. Juhlamenut kuvin joka vaiheesta, reseptit mistä tahansa linkistä ja vakiotuotteesi yhdellä napautuksella. NOT JUST jääkaappisovellus.",
+        "description": "NOT JUST a fridge app. Holo on yksi rauhallinen järjestelmä keittiöösi: mitä sinulla on, mitä kokkaat, mitä ostat — ja jos treenaat, valmentajasi suunnitelma.\n\nMitä ostat. Mitä syöt. Mitä heität pois. Mitä säästät.\n\nHolo tekee arjen valinnoista yksinkertaisen rytmin: tiedä, mitä sinulla on, käytä se hyvin, osta harkiten ja ymmärrä, mitä syöt.\n\nPienistä teoista tulee parempia tapoja — ilman että elämästä tulee taas yksi asia hallittavaksi.\n\nSkannaa jääkaappisi, niin Holo tietää, mitä sinulla on, mikä vanhenee pian ja mitä voit kokata tänä iltana. Ei kaaosta. Vain selkeyttä.\n\n\nMITÄ HOLO TEKEE\n\nSKANNAA JA TIEDÄ\n\nOsoita kameralla jääkaappia, viivakoodia tai tuettuja elintarvikkeita. Holo auttaa tunnistamaan ruoat ja kokoamaan varastosi nopeammin.\n\nVÄHEMMÄN HÄVIKKIÄ, HUOMAAMATTA\n\nPidä päiväykset silmällä ja näe, mitä kannattaa käyttää ensin, ennen kuin se päätyy roskiin.\n\nKOKKAA SIITÄ, MITÄ ON\n\nLöydä reseptejä niistä ruoista, jotka sinulla jo on, makusi ja aikasi mukaan.\n\nSUUNNITTELE VIIKKO\n\nHolo ehdottaa viikon aterioita reseptikirjastostaan. Pidä mieluisat omassa ruokalistassasi.\n\nFIKSUMPIA OSTOKSIA\n\nSuunnittele ostokset sen mukaan, mitä oikeasti tarvitset, äläkä osta sokkona.\n\nTIEDÄ, MITÄ SYÖT\n\nKatso ravintosisältö ja tee arjessa tietoisempia ruokavalintoja.\n\nYKSI RYTMI KOKO PERHEELLE\n\nJaa varasto ja ostokset kotiväen kanssa, niin kaikki tietävät saman.\n\n\nTÄLLÄ KAUDELLA\n\nJUHLAKOKOELMAT\n\nJoulu, uusivuosi, ystävänpäivä, pääsiäinen, syntymäpäivät ja ystävät sekä kokoelmat airfryerille, höyrykypsennykseen ja vohvelirautaan. Jokainen resepti vaihe vaiheelta, ja jokaisesta vaiheesta oikea kuva.\n\nMIKÄ TAHANSA RESEPTI, YKSI LINKKI\n\nLöysitkö reseptin verkosta? Liitä linkki, niin Holo Fridge tekee siitä selkeän reseptin aineksineen ja vaiheineen, valmiina tallennettavaksi.\n\nVAKIOTUOTTEESI\n\nHolo Fridge muistaa, mitä kotisi ostaa ja käyttää eniten. Lisää ne takaisin jääkaappiin yhdellä napautuksella ja näe jääkaapin historia yhdellä silmäyksellä.\n\nHOLO ACADEMY\n\nLyhyitä oppitunteja ostoksista, säilytyksestä, sesonkiruoasta ja hävikistä, jotta pienistä valinnoista tulee rauhallinen rutiini.\n\nYHTEYS VALMENTAJAAN\n\nJos treenaat valmentajan kanssa LEGRAM Coachissa, yhdistä se Holo Fridgeen ja jaa suunnitelmasi ja edistymisesi. Sinä päätät, mitä jaetaan, ja voit katkaista yhteyden milloin tahansa.\n\n\nMIKSI HOLO\n\nKoska jääkaappi ei ole vain jääkaappi. Se on kotisi rytmin keskus.\n\nParempaa ruokaa.\nVähemmän hävikkiä.\nFiksumpaa kulutusta.\nVähän enemmän järjestystä joka päivä.\n\nSuunniteltu tuntumaan premiumilta. Tehty sulautumaan arkeesi.\n\n\nMIKÄ ON ILMAISTA, MIKÄ MAKSULLISTA\n\nIlmainen: perusvarasto, reseptien löytäminen ja perustason keskustelu Holon kanssa.\n\nStandard avaa lisää: päiväysten seurannan, ravintosisällön, omat reseptit, suosikit, viikoittaisen ruokalistan ja laajemmat ostostyökalut.\n\nPremium tuo tekoälyominaisuudet, henkilökohtaisen ateriasuunnitelman, skannauksen, puhesyötteen, älykkäät ehdotukset, säästöjen seurannan ja perheominaisuudet.\n\nJoillakin ominaisuuksilla on käyttörajat, jotka näkyvät sovelluksessa.\n\n\nTEKOÄLYSTÄ\n\nHolo Fridge käyttää tekoälyä reseptien, keskusteluvastausten ja skannaustulosten luomiseen. Tekoälyn tulokset voivat olla epätarkkoja — tarkista aina ruokaturvallisuus ja allergeenit ennen kokkaamista.\n\nHolo ei anna lääketieteellisiä eikä ravitsemuksellisia neuvoja.\n\n\nTILAUKSET\n\nHolo tarjoaa automaattisesti uusiutuvat Standard- ja Premium-tilaukset kuukausittain.\n\nTarkka hinta App Storessasi näytetään ennen ostoa.\n\nMaksu veloitetaan Apple-tililtäsi, kun vahvistat oston.\n\nTilaukset uusiutuvat automaattisesti, ellei niitä peruta vähintään 24 tuntia ennen kuluvan jakson päättymistä.\n\nVoit hallita tai perua tilauksesi milloin tahansa App Store -tilisi asetuksissa.\n\nKäyttöehdot:\nhttps://holofridge.com/terms\n\nTietosuojakäytäntö:\nhttps://holofridge.com/privacy\n\n\nNOT JUST ruokaa.\n\nHallintaa. Rauhaa. Älyä.\n\nTervetuloa Holoon.",
+        "keywords": [
+          "jääkaappi",
+          "ruokavarasto",
+          "ostokset",
+          "päiväys",
+          "tähteet",
+          "reseptit",
+          "ruokalista",
+          "joulu",
+          "ostoslista",
+          "viivakoodi",
+          "ai"
+        ],
+        "releaseNotes": "Illallinen päätetty.\n• Mitä teen nyt ruoaksi? Yksi ruoka jääkaapistasi, koko taloudelle.\n• ”Tänä iltana” -widget koti- ja lukitusnäytölle.\n• Viivakoodien skannaus on nyt ilmaista kaikille.\n• Viikoittainen jääkaappitarkistus 30 sekunnissa, kumoamisella.\n• Illan ”Teitkö sen?” pitää jääkaapin ajan tasalla.\n• Osta vähemmän sitä, mitä heität pois, ja näe se säästöjen vieressä.\n• Yksi illallinen perheelle: näe, mitä on jo valittu.",
+        "supportUrl": "https://holofridge.com/support",
+        "privacyPolicyUrl": "https://holofridge.com/privacy"
+      },
+      "pt-PT": {
+        "title": "Holo Fridge",
+        "subtitle": "Frigorífico, refeições e coach",
+        "promoText": "O Natal chegou ao Holo Fridge. Menus de festa com foto em cada passo, receitas de qualquer link e o habitual a um toque. NOT JUST uma app de frigorífico.",
+        "description": "NOT JUST a fridge app. O Holo é um sistema calmo para a sua cozinha: o que tem, o que cozinha, o que compra — e, se treina, o plano do seu treinador.\n\nO que compra. O que come. O que deita fora. O que poupa.\n\nO Holo transforma essas escolhas diárias num ritmo simples: saber o que tem, aproveitá-lo bem, comprar com intenção e perceber o que come.\n\nPequenos gestos tornam-se melhores hábitos — sem que a sua vida passe a ser mais uma coisa para gerir.\n\nDigitalize o seu frigorífico e o Holo fica a saber o que tem, o que está a acabar o prazo e o que pode cozinhar esta noite. Sem caos. Só clareza.\n\n\nO QUE O HOLO FAZ\n\nDIGITALIZE E SAIBA\n\nAponte a câmara para o frigorífico, um código de barras ou alimentos suportados. O Holo ajuda a reconhecer os seus alimentos e a criar o seu inventário mais depressa.\n\nMENOS DESPERDÍCIO, COM CALMA\n\nAcompanhe os prazos de validade e veja o que deve usar primeiro, antes que vá para o lixo.\n\nCOZINHE COM O QUE TEM\n\nDescubra receitas pensadas para os alimentos que já tem, os seus gostos e o seu tempo.\n\nPLANEIE A SEMANA\n\nO Holo sugere uma semana de refeições a partir da sua biblioteca de receitas. Guarde as que gostar no seu plano de cozinha.\n\nCOMPRAS MAIS INTELIGENTES\n\nOrganize as compras à volta do que precisa realmente, em vez de comprar às cegas.\n\nSAIBA O QUE COME\n\nConsulte a informação nutricional e faça escolhas mais conscientes no dia a dia.\n\nUM RITMO PARA TODA A FAMÍLIA\n\nPartilhe o inventário e as compras com a sua casa, para que todos saibam o mesmo.\n\n\nESTA ESTAÇÃO\n\nCOLEÇÕES DE FESTA\n\nNatal, Ano Novo, Dia dos Namorados, Páscoa, aniversários e amigos, além de coleções para air fryer, cozinha a vapor e máquina de waffles. Cada receita passo a passo, com uma foto real em cada passo.\n\nQUALQUER RECEITA, UM LINK\n\nEncontrou uma receita num site? Cole o link e o Holo Fridge transforma-a numa receita clara, com ingredientes e passos, pronta a guardar.\n\nO HABITUAL\n\nO Holo Fridge lembra-se dos produtos que a sua casa mais compra e usa. Volte a pô-los no frigorífico com um toque e veja o histórico do frigorífico num relance.\n\nLIGAÇÃO AO TREINADOR\n\nSe trabalha com um treinador no LEGRAM Coach, ligue-o no Holo Fridge para partilhar o seu plano e progresso. Escolhe o que é partilhado e pode desligar a qualquer momento.\n\n\nPORQUÊ O HOLO\n\nPorque um frigorífico não é só um frigorífico. É o centro do ritmo da sua casa.\n\nMelhor comida.\nMenos desperdício.\nGastos mais inteligentes.\nUm pouco mais de ordem, todos os dias.\n\nPensado para ser premium. Feito para desaparecer na sua rotina.\n\n\nO QUE É GRÁTIS, O QUE É PAGO\n\nGrátis: inventário básico, descoberta de receitas e chat básico com o Holo.\n\nO Standard desbloqueia mais: acompanhamento de prazos de validade, informação nutricional, receitas próprias, favoritos, um plano de cozinha semanal e ferramentas de compras alargadas.\n\nO Premium acrescenta funções com IA, um plano de refeições pessoal, leitura com a câmara, introdução por voz, sugestões inteligentes, análise de poupanças e funções para a família.\n\nAlgumas funções têm limites de utilização indicados na app.\n\n\nSOBRE A IA\n\nO Holo Fridge usa IA para gerar receitas, respostas no chat e resultados de leitura. Os resultados da IA podem ser imprecisos — confirme sempre a segurança dos alimentos e os alergénios antes de cozinhar.\n\nO Holo não presta aconselhamento médico nem dietético.\n\n\nSUBSCRIÇÕES\n\nO Holo oferece subscrições Standard e Premium com renovação automática, mensais.\n\nO preço exato para o seu país na App Store é apresentado antes da compra.\n\nO pagamento é cobrado na sua conta Apple quando confirma a compra.\n\nAs subscrições renovam-se automaticamente, exceto se forem canceladas pelo menos 24 horas antes do fim do período em curso.\n\nPode gerir ou cancelar a sua subscrição a qualquer momento nas definições da sua conta da App Store.\n\nTermos de utilização:\nhttps://holofridge.com/terms\n\nPolítica de privacidade:\nhttps://holofridge.com/privacy\n\n\nNOT JUST comida.\n\nControlo. Calma. Inteligência.\n\nBem-vindo ao Holo.",
+        "keywords": [
+          "frigorífico",
+          "despensa",
+          "compras",
+          "validade",
+          "sobras",
+          "receitas",
+          "menu semanal",
+          "natal",
+          "lista de compras",
+          "ai"
+        ],
+        "releaseNotes": "O jantar, decidido.\n• O que cozinho agora? Um prato do seu frigorífico, para toda a casa.\n• Widget «Esta noite» no ecrã principal e de bloqueio.\n• Ler códigos de barras é agora gratuito para todos.\n• Revisão semanal do frigorífico em 30 segundos, com desfazer.\n• «Fez o jantar?» à noite mantém o frigorífico certo.\n• Compre menos do que deita fora e veja isso ao lado do que poupou.\n• Um só jantar para a família: veja o que já foi escolhido.",
+        "supportUrl": "https://holofridge.com/support",
+        "privacyPolicyUrl": "https://holofridge.com/privacy"
+      }
+    },
+    "categories": [
+      "FOOD_AND_DRINK",
+      "LIFESTYLE"
+    ],
+    "advisory": {
+      "ageRatingOverride": "NONE",
+      "alcoholTobaccoOrDrugUseOrReferences": "NONE",
+      "contests": "NONE",
+      "gambling": false,
+      "gamblingSimulated": "NONE",
+      "horrorOrFearThemes": "NONE",
+      "kidsAgeBand": null,
+      "koreaAgeRatingOverride": "NONE",
+      "lootBox": false,
+      "matureOrSuggestiveThemes": "NONE",
+      "medicalOrTreatmentInformation": "NONE",
+      "profanityOrCrudeHumor": "NONE",
+      "sexualContentGraphicAndNudity": "NONE",
+      "sexualContentOrNudity": "NONE",
+      "unrestrictedWebAccess": false,
+      "violenceCartoonOrFantasy": "NONE",
+      "violenceRealistic": "NONE",
+      "violenceRealisticProlongedGraphicOrSadistic": "NONE",
+      "advertising": false,
+      "ageAssurance": false,
+      "ageRatingOverrideV2": "NONE",
+      "developerAgeRatingInfoUrl": null,
+      "gunsOrOtherWeapons": "NONE",
+      "healthOrWellnessTopics": true,
+      "messagingAndChat": false,
+      "parentalControls": false,
+      "userGeneratedContent": false
+    }
+  }
+}

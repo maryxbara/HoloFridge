@@ -1,0 +1,342 @@
+{
+  "captured_at": "2026-10-20T11:08:55.281Z",
+  "note": "Per-100 values of every streak recipe source as read by seedStreakRecipes.ts (USDA rows in public.products, Open Food Facts labels; the Alpro and Koko labels are per 100 ml).",
+  "sources": {
+    "off:4335619113480": {
+      "name": "Vitasia Rice Paper",
+      "kcal_100g": 347,
+      "protein_100g": 0.2,
+      "carbs_100g": 86.3,
+      "fat_100g": 0.1
+    },
+    "off:4600605029312": {
+      "name": "Простоквашино Творог 5%",
+      "kcal_100g": 117,
+      "protein_100g": 15,
+      "carbs_100g": 3,
+      "fat_100g": 5
+    },
+    "off:5055534302682": {
+      "name": "MYPROTEIN Impact Whey Protein (Chocolate Smooth Flavour)",
+      "kcal_100g": 376,
+      "protein_100g": 73,
+      "carbs_100g": 6.5,
+      "fat_100g": 6.2
+    },
+    "off:5055534302903": {
+      "name": "MYPROTEIN Impact Whey Unflavoured",
+      "kcal_100g": 381,
+      "protein_100g": 75,
+      "carbs_100g": 5.9,
+      "fat_100g": 6.3
+    },
+    "off:5060100601885": {
+      "name": "Koko Unsweetened Coconut",
+      "kcal_100g": 19,
+      "protein_100g": 0.7,
+      "carbs_100g": 0.4,
+      "fat_100g": 1.3
+    },
+    "off:5060142012267": {
+      "name": "Pulsin Pea Protein Powder",
+      "kcal_100g": 386,
+      "protein_100g": 69.7,
+      "carbs_100g": 8.1,
+      "fat_100g": 7.4
+    },
+    "off:5060298880024": {
+      "name": "Coyo Coyo Coconut Milk Yoghurt Alternative Natural",
+      "kcal_100g": 183,
+      "protein_100g": 3,
+      "carbs_100g": 3,
+      "fat_100g": 19
+    },
+    "off:5453007100948": {
+      "name": "alpro alpro coconut no sugars",
+      "kcal_100g": 14,
+      "protein_100g": 0.1,
+      "carbs_100g": 0,
+      "fat_100g": 1.2
+    },
+    "off:5600961114195": {
+      "name": "Prozis Zero Chocolate Flavoured Syrup",
+      "kcal_100g": 41,
+      "protein_100g": 1.4,
+      "carbs_100g": 6.5,
+      "fat_100g": 0.6
+    },
+    "off:7090017542085": {
+      "name": "Sukrin sukrin syrup maple",
+      "kcal_100g": 149,
+      "protein_100g": 0,
+      "carbs_100g": 21,
+      "fat_100g": 0
+    },
+    "off:7622300719302": {
+      "name": "Mondelēz Philadelphia Light",
+      "kcal_100g": 146.666666666667,
+      "protein_100g": 7.3,
+      "carbs_100g": 5,
+      "fat_100g": 10.7
+    },
+    "off:9342985000585": {
+      "name": "Natvia Natvia",
+      "kcal_100g": 0,
+      "protein_100g": 0,
+      "carbs_100g": 99.4,
+      "fat_100g": 0
+    },
+    "usda:1364464f-c4e2-4cf1-a0d9-c2f2bb50eaa2": {
+      "name": "Tomatoes, red, ripe, raw, year round average",
+      "kcal_100g": 18,
+      "protein_100g": 0.88,
+      "carbs_100g": 3.89,
+      "fat_100g": 0.2
+    },
+    "usda:1d2b28bb-2840-4d0d-97b5-e0de16645e16": {
+      "name": "Beans, white, mature seeds, cooked, boiled, without salt",
+      "kcal_100g": 139,
+      "protein_100g": 9.73,
+      "carbs_100g": 25.1,
+      "fat_100g": 0.35
+    },
+    "usda:1ed08177-3684-4943-b30b-0156fa392453": {
+      "name": "Raisins, dark, seedless (Includes foods for USDA's Food Distribution Program)",
+      "kcal_100g": 299,
+      "protein_100g": 3.3,
+      "carbs_100g": 79.3,
+      "fat_100g": 0.25
+    },
+    "usda:1ef6f2c9-dd47-4c87-8f56-e36eec17125b": {
+      "name": "Yogurt, Greek, plain, lowfat",
+      "kcal_100g": 73,
+      "protein_100g": 9.95,
+      "carbs_100g": 3.94,
+      "fat_100g": 1.92
+    },
+    "usda:2732e3ab-185d-4bc6-8a74-08af9427f960": {
+      "name": "Carrots, raw",
+      "kcal_100g": 41,
+      "protein_100g": 0.93,
+      "carbs_100g": 9.58,
+      "fat_100g": 0.24
+    },
+    "usda:3a9ee85a-4641-4acb-96fd-d8add969f243": {
+      "name": "Lettuce, green leaf, raw",
+      "kcal_100g": 15,
+      "protein_100g": 1.36,
+      "carbs_100g": 2.87,
+      "fat_100g": 0.15
+    },
+    "usda:4909bc51-24c3-497d-9ce1-93f47b3fd64c": {
+      "name": "Spices, cinnamon, ground",
+      "kcal_100g": 247,
+      "protein_100g": 3.99,
+      "carbs_100g": 80.6,
+      "fat_100g": 1.24
+    },
+    "usda:49a61931-dcb8-4738-ba64-7f3c6b3ac404": {
+      "name": "Oil, olive, salad or cooking",
+      "kcal_100g": 884,
+      "protein_100g": 0,
+      "carbs_100g": 0,
+      "fat_100g": 100
+    },
+    "usda:4d51f7b9-fbfd-400f-9fb3-b79538bb305d": {
+      "name": "Cheese, mozzarella, part skim milk",
+      "kcal_100g": 254,
+      "protein_100g": 24.3,
+      "carbs_100g": 2.77,
+      "fat_100g": 15.9
+    },
+    "usda:55548910-163a-4362-b735-21c48d5781e1": {
+      "name": "Orange juice, raw (Includes foods for USDA's Food Distribution Program)",
+      "kcal_100g": 45,
+      "protein_100g": 0.7,
+      "carbs_100g": 10.4,
+      "fat_100g": 0.2
+    },
+    "usda:57d188c4-0dfa-4d92-bfc1-19b9e3a0de9b": {
+      "name": "Cereals, oats, regular and quick, not fortified, dry",
+      "kcal_100g": 379,
+      "protein_100g": 13.2,
+      "carbs_100g": 67.7,
+      "fat_100g": 6.52
+    },
+    "usda:6471167c-5753-4fc8-ae68-d14d38666842": {
+      "name": "Egg, whole, raw, fresh",
+      "kcal_100g": 143,
+      "protein_100g": 12.6,
+      "carbs_100g": 0.72,
+      "fat_100g": 9.51
+    },
+    "usda:6f3e1e53-f978-49a2-acaf-117225cb04ac": {
+      "name": "Lemon juice, raw",
+      "kcal_100g": 22,
+      "protein_100g": 0.35,
+      "carbs_100g": 6.9,
+      "fat_100g": 0.24
+    },
+    "usda:6fb78d06-ed30-40a3-b618-e100d1611680": {
+      "name": "Lentils, mature seeds, cooked, boiled, without salt",
+      "kcal_100g": 116,
+      "protein_100g": 9.02,
+      "carbs_100g": 20.1,
+      "fat_100g": 0.38
+    },
+    "usda:7665ef5b-708b-4edd-9d19-8043b51ff8be": {
+      "name": "Crustaceans, shrimp, cooked",
+      "kcal_100g": 99,
+      "protein_100g": 24,
+      "carbs_100g": 0.2,
+      "fat_100g": 0.28
+    },
+    "usda:766f9f33-1e9b-43bf-9db4-24fcb859e94d": {
+      "name": "Blueberries, raw",
+      "kcal_100g": 57,
+      "protein_100g": 0.74,
+      "carbs_100g": 14.5,
+      "fat_100g": 0.33
+    },
+    "usda:7a1276d8-fc93-4b52-b829-99d0c93f779b": {
+      "name": "Seeds, flaxseed",
+      "kcal_100g": 534,
+      "protein_100g": 18.3,
+      "carbs_100g": 28.9,
+      "fat_100g": 42.2
+    },
+    "usda:7b8eab71-eda1-4ce0-b77a-3ae3430c85cb": {
+      "name": "Wheat flour, white, all-purpose, enriched, bleached",
+      "kcal_100g": 364,
+      "protein_100g": 10.3,
+      "carbs_100g": 76.3,
+      "fat_100g": 0.98
+    },
+    "usda:7f844b54-25c2-43ac-ab6c-8d5c3fe112c1": {
+      "name": "Tofu, firm, prepared with calcium sulfate and magnesium chloride (nigari)",
+      "kcal_100g": 78,
+      "protein_100g": 9.04,
+      "carbs_100g": 2.85,
+      "fat_100g": 4.17
+    },
+    "usda:7fee9d04-2d12-4bec-8689-07ddb4086f1b": {
+      "name": "Spinach, raw",
+      "kcal_100g": 23,
+      "protein_100g": 2.86,
+      "carbs_100g": 3.63,
+      "fat_100g": 0.39
+    },
+    "usda:81799366-ab13-42b0-ad60-53dd17a08edc": {
+      "name": "Mushrooms, white, raw",
+      "kcal_100g": 22,
+      "protein_100g": 3.09,
+      "carbs_100g": 3.26,
+      "fat_100g": 0.34
+    },
+    "usda:84fa4d54-585c-439f-991d-92695ac00015": {
+      "name": "Cheese, gouda",
+      "kcal_100g": 356,
+      "protein_100g": 24.9,
+      "carbs_100g": 2.22,
+      "fat_100g": 27.4
+    },
+    "usda:8aa071a3-7fb7-4746-a92c-8a29aaf9826d": {
+      "name": "Fish, salmon, Atlantic, farmed, raw",
+      "kcal_100g": 208,
+      "protein_100g": 20.4,
+      "carbs_100g": 0,
+      "fat_100g": 13.4
+    },
+    "usda:9783a9b8-4492-44f4-b844-ef902808d6ac": {
+      "name": "Seeds, sunflower seed butter, without salt",
+      "kcal_100g": 617,
+      "protein_100g": 17.3,
+      "carbs_100g": 23.3,
+      "fat_100g": 55.2
+    },
+    "usda:a1a52954-1acd-4431-8ff4-5293a695e90a": {
+      "name": "Avocados, raw, all commercial varieties",
+      "kcal_100g": 160,
+      "protein_100g": 2,
+      "carbs_100g": 8.53,
+      "fat_100g": 14.7
+    },
+    "usda:ac77fe94-f5ca-40ea-b7a8-f6024b049ba2": {
+      "name": "Seeds, chia seeds, dried",
+      "kcal_100g": 486,
+      "protein_100g": 16.5,
+      "carbs_100g": 42.1,
+      "fat_100g": 30.7
+    },
+    "usda:c05ac40d-2fcb-4b42-b75d-d87acbd94c1c": {
+      "name": "Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D",
+      "kcal_100g": 50,
+      "protein_100g": 3.3,
+      "carbs_100g": 4.8,
+      "fat_100g": 1.98
+    },
+    "usda:c4282c40-3290-4e76-95fc-ab9037aaeee1": {
+      "name": "Peanut butter, smooth style, with salt (Includes foods for USDA's Food Distribution Program)",
+      "kcal_100g": 598,
+      "protein_100g": 22.2,
+      "carbs_100g": 22.3,
+      "fat_100g": 51.4
+    },
+    "usda:cfb5cd77-0484-4321-a9a5-b068601ed3fb": {
+      "name": "Onions, raw",
+      "kcal_100g": 40,
+      "protein_100g": 1.1,
+      "carbs_100g": 9.34,
+      "fat_100g": 0.1
+    },
+    "usda:d003977b-6aee-4780-bc21-6b53a11cd078": {
+      "name": "Turkey, ground, 93% lean, 7% fat, raw",
+      "kcal_100g": 150,
+      "protein_100g": 18.7,
+      "carbs_100g": 0,
+      "fat_100g": 8.34
+    },
+    "usda:d58b6692-20a7-4774-b39b-97a544c2b196": {
+      "name": "Chickpea flour (besan)",
+      "kcal_100g": 387,
+      "protein_100g": 22.4,
+      "carbs_100g": 57.8,
+      "fat_100g": 6.69
+    },
+    "usda:d5c7b452-bf96-4aaf-a872-605496cd34df": {
+      "name": "Cocoa, dry powder, unsweetened",
+      "kcal_100g": 228,
+      "protein_100g": 19.6,
+      "carbs_100g": 57.9,
+      "fat_100g": 13.7
+    },
+    "usda:efa3a4dc-1ead-480e-bee9-bdcb7a15371d": {
+      "name": "Cheese, feta",
+      "kcal_100g": 265,
+      "protein_100g": 14.2,
+      "carbs_100g": 3.88,
+      "fat_100g": 21.5
+    },
+    "usda:f2a37a3d-3e54-4007-8138-9563a91072d4": {
+      "name": "Bread, whole-wheat, commercially prepared",
+      "kcal_100g": 252,
+      "protein_100g": 12.4,
+      "carbs_100g": 42.7,
+      "fat_100g": 3.5
+    },
+    "usda:ffe9fc14-62a8-4828-8828-3d3ecd626f03": {
+      "name": "Pumpkin, raw",
+      "kcal_100g": 26,
+      "protein_100g": 1,
+      "carbs_100g": 6.5,
+      "fat_100g": 0.1
+    },
+    "usda:64555f91-7556-4a86-ad2c-742b5146bb79": {
+      "name": "Parsley, fresh",
+      "kcal_100g": 36,
+      "protein_100g": 2.97,
+      "carbs_100g": 6.33,
+      "fat_100g": 0.79
+    }
+  }
+}

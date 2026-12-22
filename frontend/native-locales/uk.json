@@ -1,0 +1,15 @@
+{
+  "ios": {
+    "CFBundleDisplayName": "Holo Fridge",
+    "NSCameraUsageDescription": "Holo Fridge використовує камеру, щоб сканувати продукти, штрихкоди та чеки, і додає їх до вашого холодильника без набору тексту.",
+    "NSMicrophoneUsageDescription": "Holo Fridge використовує мікрофон, щоб ви могли говорити з Holo і готувати за рецептом, не торкаючись телефона.",
+    "NSHealthShareUsageDescription": "Holo зчитує активну енергію, кроки й тренування, щоб показати ваш день на головному екрані.",
+    "NSUserTrackingUsageDescription": "Ми використовуємо це, щоб розуміти, яка реклама приводить людей у HoloFridge. Це не змінює того, що ви бачите в застосунку.",
+    "NSPhotoLibraryUsageDescription": "Holo Fridge використовує вибрані вами фото, щоб додати продукти, чеки й страви або встановити фото профілю.",
+    "NSPhotoLibraryAddUsageDescription": "Holo Fridge зберігає у вашу медіатеку зображення, яким ви вирішили поділитися.",
+    "NSHealthUpdateUsageDescription": "Holo ніколи не записує дані в «Здоров'я». Цей текст потрібен фреймворку Health, з яким пов'язаний застосунок."
+  },
+  "android": {
+    "app_name": "Holo Fridge"
+  }
+}

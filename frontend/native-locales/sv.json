@@ -1,0 +1,15 @@
+{
+  "ios": {
+    "CFBundleDisplayName": "Holo Fridge",
+    "NSCameraUsageDescription": "Holo Fridge använder kameran för att skanna matvaror, streckkoder och kvitton, så att allt hamnar i kylen utan att du skriver in det.",
+    "NSMicrophoneUsageDescription": "Holo Fridge använder mikrofonen så att du kan prata med Holo och följa ett recept utan händerna medan du lagar mat.",
+    "NSHealthShareUsageDescription": "Holo läser aktiv energi, steg och träningspass för att visa din dag på hemskärmen.",
+    "NSUserTrackingUsageDescription": "Vi använder detta för att mäta vilka annonser som leder människor till HoloFridge. Det ändrar inte vad du ser i appen.",
+    "NSPhotoLibraryUsageDescription": "Holo Fridge använder bilderna du väljer för att lägga till matvaror, kvitton och måltider eller för att ange din profilbild.",
+    "NSPhotoLibraryAddUsageDescription": "Holo Fridge sparar bilden du valde att dela i ditt bildbibliotek.",
+    "NSHealthUpdateUsageDescription": "Holo skriver aldrig till Hälsa. Texten krävs av Hälsa-ramverket som appen använder."
+  },
+  "android": {
+    "app_name": "Holo Fridge"
+  }
+}

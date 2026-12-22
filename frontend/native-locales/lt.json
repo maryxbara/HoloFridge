@@ -1,0 +1,15 @@
+{
+  "ios": {
+    "CFBundleDisplayName": "Holo Fridge",
+    "NSCameraUsageDescription": "Holo Fridge naudoja kamerą, kad nuskaitytų produktus, brūkšninius kodus ir čekius, tad viskas į šaldytuvą patenka be rašymo.",
+    "NSMicrophoneUsageDescription": "Holo Fridge naudoja mikrofoną, kad galėtumėte kalbėtis su Holo ir gaminti pagal receptą neliesdami telefono.",
+    "NSHealthShareUsageDescription": "Holo nuskaito aktyvią energiją, žingsnius ir treniruotes, kad parodytų jūsų dieną pagrindiniame ekrane.",
+    "NSUserTrackingUsageDescription": "Tai naudojame, kad įvertintume, kurios reklamos atveda žmones į HoloFridge. Tai nekeičia to, ką matote programėlėje.",
+    "NSPhotoLibraryUsageDescription": "Holo Fridge naudoja jūsų pasirinktas nuotraukas, kad pridėtų produktus, čekius ir patiekalus arba nustatytų profilio nuotrauką.",
+    "NSPhotoLibraryAddUsageDescription": "Holo Fridge išsaugo jūsų nuotraukų bibliotekoje vaizdą, kuriuo nusprendėte pasidalyti.",
+    "NSHealthUpdateUsageDescription": "Holo niekada nerašo į Health. Šio teksto reikalauja Health sistema, su kuria susieta programėlė."
+  },
+  "android": {
+    "app_name": "Holo Fridge"
+  }
+}

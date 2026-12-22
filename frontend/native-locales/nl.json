@@ -1,0 +1,15 @@
+{
+  "ios": {
+    "CFBundleDisplayName": "Holo Fridge",
+    "NSCameraUsageDescription": "Holo Fridge gebruikt de camera om boodschappen, barcodes en kassabonnen te scannen, zodat alles zonder typen in je koelkast belandt.",
+    "NSMicrophoneUsageDescription": "Holo Fridge gebruikt de microfoon zodat je met Holo kunt praten en handsfree een recept kunt volgen terwijl je kookt.",
+    "NSHealthShareUsageDescription": "Holo leest actieve energie, stappen en work-outs om je dag op het beginscherm te tonen.",
+    "NSUserTrackingUsageDescription": "We gebruiken dit om te meten welke advertenties mensen naar HoloFridge brengen. Het verandert niets aan wat je in de app ziet.",
+    "NSPhotoLibraryUsageDescription": "Holo Fridge gebruikt de foto's die je kiest om boodschappen, kassabonnen en maaltijden toe te voegen of je profielfoto in te stellen.",
+    "NSPhotoLibraryAddUsageDescription": "Holo Fridge bewaart de afbeelding die je wilde delen in je fotobibliotheek.",
+    "NSHealthUpdateUsageDescription": "Holo schrijft nooit naar Gezondheid. Deze tekst is verplicht voor het Gezondheid-framework waarmee de app werkt."
+  },
+  "android": {
+    "app_name": "Holo Fridge"
+  }
+}

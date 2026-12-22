@@ -1,0 +1,1147 @@
+{
+ "_source": "Open Food Facts ProductOpener reference suite, tests/unit/nutriscore.t + tests/unit/expected_test_results/nutriscore/*.json (main branch, fetched 2026-10-20), nutriscore 2023 block. Inputs are the component values OFF scored; for the fats group sat_fat = energy_from_saturated_fat / 37. Cases OFF could not compute (missing nutrients) are left out; the not-applicable beer case is kept.",
+ "cases": [
+  {
+   "id": "beverage-with-80-percent-milk",
+   "category": "beverage",
+   "inputs": {
+    "energy_kj": 3378,
+    "sat_fat": 5,
+    "fat": 10,
+    "sugars": 20,
+    "salt": 0,
+    "protein": 5,
+    "fibre": 2,
+    "fvl_pct": 0,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "E",
+    "score": 17,
+    "N": 24,
+    "P": 7,
+    "protein_counted": true
+   }
+  },
+  {
+   "id": "breakfast-cereals",
+   "category": "general",
+   "inputs": {
+    "energy_kj": 2450,
+    "sat_fat": 1.03,
+    "fat": 100,
+    "sugars": 31,
+    "salt": 0.55,
+    "protein": 10.3,
+    "fibre": 6.9,
+    "fvl_pct": null,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "D",
+    "score": 14,
+    "N": 18,
+    "P": 4,
+    "protein_counted": false
+   }
+  },
+  {
+   "id": "cocoa-and-chocolate-powders",
+   "category": "general",
+   "inputs": {
+    "energy_kj": 287,
+    "sat_fat": 1.1,
+    "fat": 0,
+    "sugars": 6.3,
+    "salt": 0.11,
+    "protein": 3.8,
+    "fibre": 1.9,
+    "fvl_pct": null,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "B",
+    "score": 1,
+    "N": 2,
+    "P": 1,
+    "protein_counted": true
+   }
+  },
+  {
+   "id": "colza-oil",
+   "category": "fat",
+   "inputs": {
+    "sat_fat": 7.0,
+    "energy_kj": 3760,
+    "fat": 100,
+    "sugars": 0,
+    "salt": 0,
+    "protein": 0,
+    "fibre": 0,
+    "fvl_pct": null,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "B",
+    "score": 2,
+    "N": 2,
+    "P": 0,
+    "protein_counted": true,
+    "sat_fat_ratio": 7
+   }
+  },
+  {
+   "id": "cookies-with-only-prepared-nutrition-data",
+   "category": "general",
+   "inputs": {
+    "energy_kj": 3460,
+    "sat_fat": 15,
+    "fat": 90,
+    "sugars": 0,
+    "salt": 0,
+    "protein": 0,
+    "fibre": 0,
+    "fvl_pct": null,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "E",
+    "score": 20,
+    "N": 20,
+    "P": 0,
+    "protein_counted": false
+   }
+  },
+  {
+   "id": "cookies",
+   "category": "general",
+   "inputs": {
+    "energy_kj": 3460,
+    "sat_fat": 15,
+    "fat": 90,
+    "sugars": 0,
+    "salt": 0,
+    "protein": 0,
+    "fibre": 0,
+    "fvl_pct": null,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "E",
+    "score": 20,
+    "N": 20,
+    "P": 0,
+    "protein_counted": false
+   }
+  },
+  {
+   "id": "dairy-drink-with-80-percent-milk",
+   "category": "beverage",
+   "inputs": {
+    "energy_kj": 3378,
+    "sat_fat": 5,
+    "fat": 10,
+    "sugars": 10,
+    "salt": 0,
+    "protein": 5,
+    "fibre": 2,
+    "fvl_pct": 0,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "E",
+    "score": 15,
+    "N": 22,
+    "P": 7,
+    "protein_counted": true
+   }
+  },
+  {
+   "id": "dairy-drink-with-less-than-80-percent-milk",
+   "category": "beverage",
+   "inputs": {
+    "energy_kj": 3378,
+    "sat_fat": 5,
+    "fat": 10,
+    "sugars": 20,
+    "salt": 0,
+    "protein": 5,
+    "fibre": 2,
+    "fvl_pct": 0,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "E",
+    "score": 17,
+    "N": 24,
+    "P": 7,
+    "protein_counted": true
+   }
+  },
+  {
+   "id": "dairy-drinks-without-milk",
+   "category": "beverage",
+   "inputs": {
+    "energy_kj": 3378,
+    "sat_fat": 5,
+    "fat": 10,
+    "sugars": 10,
+    "salt": 0,
+    "protein": 5,
+    "fibre": 2,
+    "fvl_pct": 0,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "E",
+    "score": 15,
+    "N": 22,
+    "P": 7,
+    "protein_counted": true
+   }
+  },
+  {
+   "id": "en-apple-estimated-nutrients",
+   "category": "general",
+   "inputs": {
+    "energy_kj": 207,
+    "sat_fat": 0.02,
+    "fat": 0.13,
+    "sugars": 10.1,
+    "salt": 0,
+    "protein": 0.27,
+    "fibre": 1.3,
+    "fvl_pct": 100,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "A",
+    "score": -2,
+    "N": 3,
+    "P": 5,
+    "protein_counted": true
+   }
+  },
+  {
+   "id": "en-avocado-oil",
+   "category": "fat",
+   "inputs": {
+    "sat_fat": 16.4,
+    "energy_kj": 3448,
+    "fat": 91.6,
+    "sugars": 0,
+    "salt": 0,
+    "protein": 0,
+    "fibre": 0,
+    "fvl_pct": 100,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "B",
+    "score": 2,
+    "N": 7,
+    "P": 5,
+    "protein_counted": false,
+    "sat_fat_ratio": 17.9
+   }
+  },
+  {
+   "id": "en-beers-category",
+   "category": "not_applicable",
+   "inputs": {},
+   "expected": {
+    "grade": null,
+    "score": null
+   }
+  },
+  {
+   "id": "en-beverage-preparation-flavored-syrup",
+   "category": "beverage",
+   "inputs": {
+    "energy_kj": 82,
+    "sat_fat": 0,
+    "fat": 0,
+    "sugars": 4.5,
+    "salt": 0.03,
+    "protein": 0,
+    "fibre": null,
+    "fvl_pct": null,
+    "has_sweetener": true
+   },
+   "expected": {
+    "grade": "D",
+    "score": 8,
+    "N": 8,
+    "P": 0,
+    "protein_counted": true
+   }
+  },
+  {
+   "id": "en-cherry-tomatoes",
+   "category": "general",
+   "inputs": {
+    "energy_kj": 81,
+    "sat_fat": 0.06,
+    "fat": 0.26,
+    "sugars": 2.48,
+    "salt": 0,
+    "protein": 0.86,
+    "fibre": 1.2,
+    "fvl_pct": 100,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "A",
+    "score": -5,
+    "N": 0,
+    "P": 5,
+    "protein_counted": true
+   }
+  },
+  {
+   "id": "en-coconut-water",
+   "category": "beverage",
+   "inputs": {
+    "energy_kj": 82,
+    "sat_fat": 0,
+    "fat": 0,
+    "sugars": 3.5,
+    "salt": 0.03,
+    "protein": 0,
+    "fibre": 0.25,
+    "fvl_pct": 0,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "C",
+    "score": 3,
+    "N": 3,
+    "P": 0,
+    "protein_counted": true
+   }
+  },
+  {
+   "id": "en-dill",
+   "category": "general",
+   "inputs": {
+    "energy_kj": 202,
+    "sat_fat": 0.27,
+    "fat": 1.1,
+    "sugars": 1.2,
+    "salt": 0.15,
+    "protein": 3.93,
+    "fibre": 3.5,
+    "fvl_pct": 100,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "A",
+    "score": -7,
+    "N": 0,
+    "P": 7,
+    "protein_counted": true
+   }
+  },
+  {
+   "id": "en-milk",
+   "category": "beverage",
+   "inputs": {
+    "energy_kj": 195,
+    "sat_fat": 1,
+    "fat": 1.6,
+    "sugars": 4.8,
+    "salt": 0.1,
+    "protein": 3.3,
+    "fibre": null,
+    "fvl_pct": null,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "B",
+    "score": -1,
+    "N": 6,
+    "P": 7,
+    "protein_counted": true
+   }
+  },
+  {
+   "id": "en-olive-oil-no-ingredients",
+   "category": "fat",
+   "inputs": {
+    "sat_fat": 17.0,
+    "energy_kj": 3367,
+    "fat": 91,
+    "sugars": 0,
+    "salt": 0,
+    "protein": 0,
+    "fibre": 0,
+    "fvl_pct": 100,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "B",
+    "score": 2,
+    "N": 7,
+    "P": 5,
+    "protein_counted": false,
+    "sat_fat_ratio": 18.7
+   }
+  },
+  {
+   "id": "en-olive-oil-unrecognized-ingredients",
+   "category": "fat",
+   "inputs": {
+    "sat_fat": 17.0,
+    "energy_kj": 3367,
+    "fat": 91,
+    "sugars": 0,
+    "salt": 0,
+    "protein": 0,
+    "fibre": 0,
+    "fvl_pct": 100,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "B",
+    "score": 2,
+    "N": 7,
+    "P": 5,
+    "protein_counted": false,
+    "sat_fat_ratio": 18.7
+   }
+  },
+  {
+   "id": "en-olive-oil",
+   "category": "fat",
+   "inputs": {
+    "sat_fat": 17.0,
+    "energy_kj": 3367,
+    "fat": 91,
+    "sugars": 0,
+    "salt": 0,
+    "protein": 0,
+    "fibre": 0,
+    "fvl_pct": 100,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "B",
+    "score": 2,
+    "N": 7,
+    "P": 5,
+    "protein_counted": false,
+    "sat_fat_ratio": 18.7
+   }
+  },
+  {
+   "id": "en-orange-juice-category-and-ingredients",
+   "category": "beverage",
+   "inputs": {
+    "energy_kj": 182,
+    "sat_fat": 0,
+    "fat": 0,
+    "sugars": 8.9,
+    "salt": 0.5,
+    "protein": 0.2,
+    "fibre": 0.5,
+    "fvl_pct": 50,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "E",
+    "score": 10,
+    "N": 12,
+    "P": 2,
+    "protein_counted": true
+   }
+  },
+  {
+   "id": "en-orange-juice-category",
+   "category": "beverage",
+   "inputs": {
+    "energy_kj": 182,
+    "sat_fat": 0,
+    "fat": 0,
+    "sugars": 8.9,
+    "salt": 0.5,
+    "protein": 0.2,
+    "fibre": 0.5,
+    "fvl_pct": 100,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "C",
+    "score": 6,
+    "N": 12,
+    "P": 6,
+    "protein_counted": true
+   }
+  },
+  {
+   "id": "en-orange",
+   "category": "general",
+   "inputs": {
+    "energy_kj": 192,
+    "sat_fat": 0.01,
+    "fat": 0.25,
+    "sugars": 7.6,
+    "salt": 0.01,
+    "protein": 0.75,
+    "fibre": 2.7,
+    "fvl_pct": 100,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "A",
+    "score": -3,
+    "N": 2,
+    "P": 5,
+    "protein_counted": true
+   }
+  },
+  {
+   "id": "en-potatoes-category",
+   "category": "general",
+   "inputs": {
+    "energy_kj": 182,
+    "sat_fat": 0,
+    "fat": 0,
+    "sugars": 8.9,
+    "salt": 0.5,
+    "protein": 0.2,
+    "fibre": 0.5,
+    "fvl_pct": 0,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "C",
+    "score": 4,
+    "N": 4,
+    "P": 0,
+    "protein_counted": true
+   }
+  },
+  {
+   "id": "en-red-meat-ambiguous-category-ingredients-with-lots-of-meat",
+   "category": "red_meat",
+   "inputs": {
+    "energy_kj": 82,
+    "sat_fat": 10,
+    "fat": 20,
+    "sugars": 0,
+    "salt": 0,
+    "protein": 50,
+    "fibre": 0,
+    "fvl_pct": 0,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "C",
+    "score": 7,
+    "N": 9,
+    "P": 2,
+    "protein_counted": true
+   }
+  },
+  {
+   "id": "en-red-meat-ambiguous-category-ingredients-with-no-meat",
+   "category": "general",
+   "inputs": {
+    "energy_kj": 82,
+    "sat_fat": 10,
+    "fat": 20,
+    "sugars": 0,
+    "salt": 0,
+    "protein": 50,
+    "fibre": 1.02,
+    "fvl_pct": 0,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "B",
+    "score": 2,
+    "N": 9,
+    "P": 7,
+    "protein_counted": true
+   }
+  },
+  {
+   "id": "en-red-meat-ambiguous-category-ingredients-with-very-little-meat",
+   "category": "general",
+   "inputs": {
+    "energy_kj": 82,
+    "sat_fat": 10,
+    "fat": 20,
+    "sugars": 0,
+    "salt": 0,
+    "protein": 50,
+    "fibre": 1.84,
+    "fvl_pct": 0,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "B",
+    "score": 2,
+    "N": 9,
+    "P": 7,
+    "protein_counted": true
+   }
+  },
+  {
+   "id": "en-red-meat-ambiguous-category-no-ingredients",
+   "category": "general",
+   "inputs": {
+    "energy_kj": 82,
+    "sat_fat": 10,
+    "fat": 20,
+    "sugars": 0,
+    "salt": 0,
+    "protein": 50,
+    "fibre": null,
+    "fvl_pct": null,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "B",
+    "score": 2,
+    "N": 9,
+    "P": 7,
+    "protein_counted": true
+   }
+  },
+  {
+   "id": "en-red-meat-category-no-ingredients",
+   "category": "red_meat",
+   "inputs": {
+    "energy_kj": 82,
+    "sat_fat": 10,
+    "fat": 20,
+    "sugars": 0,
+    "salt": 0,
+    "protein": 50,
+    "fibre": null,
+    "fvl_pct": null,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "C",
+    "score": 7,
+    "N": 9,
+    "P": 2,
+    "protein_counted": true
+   }
+  },
+  {
+   "id": "en-soy-beans-processed-and-unprocessed",
+   "category": "general",
+   "inputs": {
+    "energy_kj": 82,
+    "sat_fat": 0,
+    "fat": 0,
+    "sugars": 1.5,
+    "salt": 0.03,
+    "protein": 20,
+    "fibre": 13,
+    "fvl_pct": 55,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "A",
+    "score": -13,
+    "N": 0,
+    "P": 13,
+    "protein_counted": true
+   }
+  },
+  {
+   "id": "en-sugar-estimated-nutrients",
+   "category": "general",
+   "inputs": {
+    "energy_kj": 1700,
+    "sat_fat": 0,
+    "fat": 0,
+    "sugars": 99.8,
+    "salt": 0.01,
+    "protein": 0,
+    "fibre": 0,
+    "fvl_pct": 0,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "E",
+    "score": 20,
+    "N": 20,
+    "P": 0,
+    "protein_counted": false
+   }
+  },
+  {
+   "id": "en-sweeteners-erythritol",
+   "category": "beverage",
+   "inputs": {
+    "energy_kj": 82,
+    "sat_fat": 0,
+    "fat": 0,
+    "sugars": 4.5,
+    "salt": 0.03,
+    "protein": 0,
+    "fibre": null,
+    "fvl_pct": 70.5,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "B",
+    "score": 0,
+    "N": 4,
+    "P": 4,
+    "protein_counted": true
+   }
+  },
+  {
+   "id": "en-sweeteners",
+   "category": "beverage",
+   "inputs": {
+    "energy_kj": 82,
+    "sat_fat": 0,
+    "fat": 0,
+    "sugars": 4.5,
+    "salt": 0.03,
+    "protein": 0,
+    "fibre": null,
+    "fvl_pct": 70.5,
+    "has_sweetener": true
+   },
+   "expected": {
+    "grade": "C",
+    "score": 4,
+    "N": 8,
+    "P": 4,
+    "protein_counted": true
+   }
+  },
+  {
+   "id": "en-tofu",
+   "category": "general",
+   "inputs": {
+    "energy_kj": 82,
+    "sat_fat": 0,
+    "fat": 0,
+    "sugars": 1.5,
+    "salt": 0.03,
+    "protein": 20,
+    "fibre": 11.7,
+    "fvl_pct": 0,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "A",
+    "score": -12,
+    "N": 0,
+    "P": 12,
+    "protein_counted": true
+   }
+  },
+  {
+   "id": "en-vegetable-crisps",
+   "category": "general",
+   "inputs": {
+    "energy_kj": 82,
+    "sat_fat": 0,
+    "fat": 0,
+    "sugars": 1.5,
+    "salt": 0.03,
+    "protein": 20,
+    "fibre": 4.05,
+    "fvl_pct": 0,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "A",
+    "score": -8,
+    "N": 0,
+    "P": 8,
+    "protein_counted": true
+   }
+  },
+  {
+   "id": "flavored-spring-with-nutrition",
+   "category": "beverage",
+   "inputs": {
+    "energy_kj": 378,
+    "sat_fat": 0,
+    "fat": 0,
+    "sugars": 3,
+    "salt": 0,
+    "protein": 0,
+    "fibre": 0,
+    "fvl_pct": null,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "E",
+    "score": 11,
+    "N": 11,
+    "P": 0,
+    "protein_counted": true
+   }
+  },
+  {
+   "id": "fr-canned-green-beans",
+   "category": "general",
+   "inputs": {
+    "energy_kj": 315,
+    "sat_fat": 0.1,
+    "fat": 0.9,
+    "sugars": 3.6,
+    "salt": 1.2,
+    "protein": 5,
+    "fibre": 5.3,
+    "fvl_pct": 50,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "A",
+    "score": 0,
+    "N": 6,
+    "P": 6,
+    "protein_counted": true
+   }
+  },
+  {
+   "id": "fr-canned-pineapple",
+   "category": "general",
+   "inputs": {
+    "energy_kj": 315,
+    "sat_fat": 0.1,
+    "fat": 0.9,
+    "sugars": 3.6,
+    "salt": 1.2,
+    "protein": 5,
+    "fibre": 5.3,
+    "fvl_pct": 10,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "B",
+    "score": 1,
+    "N": 6,
+    "P": 5,
+    "protein_counted": true
+   }
+  },
+  {
+   "id": "fr-coconut-milk",
+   "category": "beverage",
+   "inputs": {
+    "energy_kj": 178,
+    "sat_fat": 0.6,
+    "fat": 2.6,
+    "sugars": 0.5,
+    "salt": 0.03,
+    "protein": 3.9,
+    "fibre": 0.5,
+    "fvl_pct": 60,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "B",
+    "score": -6,
+    "N": 3,
+    "P": 9,
+    "protein_counted": true
+   }
+  },
+  {
+   "id": "fr-gaspacho",
+   "category": "general",
+   "inputs": {
+    "energy_kj": 148,
+    "sat_fat": 0.2,
+    "fat": 10,
+    "sugars": 3,
+    "salt": 0.5,
+    "protein": 0.9,
+    "fibre": 1.1,
+    "fvl_pct": 95,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "A",
+    "score": -3,
+    "N": 2,
+    "P": 5,
+    "protein_counted": true
+   }
+  },
+  {
+   "id": "fr-green-beans-beverage",
+   "category": "general",
+   "inputs": {
+    "energy_kj": 315,
+    "sat_fat": 0.1,
+    "fat": 0.9,
+    "sugars": 3.6,
+    "salt": 0.8,
+    "protein": 5,
+    "fibre": 5.3,
+    "fvl_pct": 10,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "A",
+    "score": -1,
+    "N": 4,
+    "P": 5,
+    "protein_counted": true
+   }
+  },
+  {
+   "id": "fr-ice-tea-with-sweetener",
+   "category": "beverage",
+   "inputs": {
+    "energy_kj": 82,
+    "sat_fat": 0,
+    "fat": 0,
+    "sugars": 4.5,
+    "salt": 0.03,
+    "protein": 0,
+    "fibre": null,
+    "fvl_pct": 0.1,
+    "has_sweetener": true
+   },
+   "expected": {
+    "grade": "D",
+    "score": 8,
+    "N": 8,
+    "P": 0,
+    "protein_counted": true
+   }
+  },
+  {
+   "id": "fr-mixed-oils-with-olive-oil",
+   "category": "fat",
+   "inputs": {
+    "sat_fat": 9.8,
+    "energy_kj": 3700,
+    "fat": 100,
+    "sugars": 0,
+    "salt": 0,
+    "protein": 0,
+    "fibre": 0,
+    "fvl_pct": 0,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "C",
+    "score": 3,
+    "N": 3,
+    "P": 0,
+    "protein_counted": true,
+    "sat_fat_ratio": 9.8
+   }
+  },
+  {
+   "id": "fr-plant-beverages-soy-milk",
+   "category": "beverage",
+   "inputs": {
+    "energy_kj": 178,
+    "sat_fat": 0.6,
+    "fat": 2.6,
+    "sugars": 0.5,
+    "salt": 0.03,
+    "protein": 3.9,
+    "fibre": 0.5,
+    "fvl_pct": 8,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "B",
+    "score": -4,
+    "N": 3,
+    "P": 7,
+    "protein_counted": true
+   }
+  },
+  {
+   "id": "fr-rapeseed-oil",
+   "category": "fat",
+   "inputs": {
+    "sat_fat": 7.3,
+    "energy_kj": 3400,
+    "fat": 92,
+    "sugars": 0,
+    "salt": 0,
+    "protein": 0,
+    "fibre": 0,
+    "fvl_pct": 0,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "B",
+    "score": 2,
+    "N": 2,
+    "P": 0,
+    "protein_counted": true,
+    "sat_fat_ratio": 7.9
+   }
+  },
+  {
+   "id": "milk",
+   "category": "beverage",
+   "inputs": {
+    "energy_kj": 3378,
+    "sat_fat": 5,
+    "fat": 10,
+    "sugars": 10,
+    "salt": 0,
+    "protein": 5,
+    "fibre": 2,
+    "fvl_pct": 0,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "E",
+    "score": 15,
+    "N": 22,
+    "P": 7,
+    "protein_counted": true
+   }
+  },
+  {
+   "id": "mushrooms",
+   "category": "general",
+   "inputs": {
+    "energy_kj": 667,
+    "sat_fat": 1.2,
+    "fat": 8.4,
+    "sugars": 1.1,
+    "salt": 1,
+    "protein": 2.4,
+    "fibre": 10.9,
+    "fvl_pct": 69,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "A",
+    "score": -1,
+    "N": 6,
+    "P": 7,
+    "protein_counted": true
+   }
+  },
+  {
+   "id": "olive-oil",
+   "category": "fat",
+   "inputs": {
+    "sat_fat": 14.0,
+    "energy_kj": 3460,
+    "fat": 92,
+    "sugars": 0,
+    "salt": 0,
+    "protein": 0,
+    "fibre": 0,
+    "fvl_pct": 100,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "B",
+    "score": 0,
+    "N": 5,
+    "P": 5,
+    "protein_counted": true,
+    "sat_fat_ratio": 15.2
+   }
+  },
+  {
+   "id": "pl-pickled-vegetables",
+   "category": "general",
+   "inputs": {
+    "energy_kj": 53,
+    "sat_fat": 0,
+    "fat": 0.1,
+    "sugars": 0,
+    "salt": 5,
+    "protein": 0.7,
+    "fibre": 1.68,
+    "fvl_pct": 69.8,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "D",
+    "score": 18,
+    "N": 20,
+    "P": 2,
+    "protein_counted": false
+   }
+  },
+  {
+   "id": "sunflower-oil-no-sugar",
+   "category": "fat",
+   "inputs": {
+    "sat_fat": 10.0,
+    "energy_kj": 3378,
+    "fat": 100,
+    "sugars": 0,
+    "salt": 0,
+    "protein": 0,
+    "fibre": 0,
+    "fvl_pct": null,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "C",
+    "score": 4,
+    "N": 4,
+    "P": 0,
+    "protein_counted": true,
+    "sat_fat_ratio": 10
+   }
+  },
+  {
+   "id": "sunflower-oil",
+   "category": "fat",
+   "inputs": {
+    "sat_fat": 10.0,
+    "energy_kj": 3378,
+    "fat": 100,
+    "sugars": 0,
+    "salt": 0,
+    "protein": 0,
+    "fibre": 0,
+    "fvl_pct": null,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "C",
+    "score": 4,
+    "N": 4,
+    "P": 0,
+    "protein_counted": true,
+    "sat_fat_ratio": 10
+   }
+  },
+  {
+   "id": "walnut-oil",
+   "category": "fat",
+   "inputs": {
+    "sat_fat": 10.0,
+    "energy_kj": 3378,
+    "fat": 100,
+    "sugars": 0,
+    "salt": 0,
+    "protein": 0,
+    "fibre": 0,
+    "fvl_pct": null,
+    "has_sweetener": false
+   },
+   "expected": {
+    "grade": "C",
+    "score": 4,
+    "N": 4,
+    "P": 0,
+    "protein_counted": true,
+    "sat_fat_ratio": 10
+   }
+  }
+ ]
+}

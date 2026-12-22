@@ -1,0 +1,13 @@
+{
+  "name": "holo-live-activity",
+  "version": "1.0.0",
+  "description": "Starts and updates the Holo cooking Live Activity from JavaScript.",
+  "main": "index.ts",
+  "license": "UNLICENSED",
+  "author": "Holo",
+  "homepage": "https://holofridge.app",
+  "peerDependencies": {
+    "expo": "*",
+    "react-native": "*"
+  }
+}

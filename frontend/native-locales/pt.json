@@ -1,0 +1,15 @@
+{
+  "ios": {
+    "CFBundleDisplayName": "Holo Fridge",
+    "NSCameraUsageDescription": "O Holo Fridge usa a câmara para ler compras, códigos de barras e talões, para que os produtos entrem no frigorífico sem os escrever.",
+    "NSMicrophoneUsageDescription": "O Holo Fridge usa o microfone para poder falar com o Holo e seguir uma receita sem as mãos enquanto cozinha.",
+    "NSHealthShareUsageDescription": "O Holo lê a energia ativa, os passos e os treinos para mostrar o seu dia no ecrã principal.",
+    "NSUserTrackingUsageDescription": "Usamos isto para medir que anúncios trazem pessoas ao HoloFridge. Não altera o que vê na app.",
+    "NSPhotoLibraryUsageDescription": "O Holo Fridge usa as fotografias que escolhe para adicionar compras, talões e refeições, ou para definir a sua fotografia de perfil.",
+    "NSPhotoLibraryAddUsageDescription": "O Holo Fridge guarda na sua fototeca a imagem que escolheu partilhar.",
+    "NSHealthUpdateUsageDescription": "O Holo nunca escreve na app Saúde. Este texto é exigido pela framework Saúde à qual a app está ligada."
+  },
+  "android": {
+    "app_name": "Holo Fridge"
+  }
+}

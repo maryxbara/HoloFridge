@@ -1,0 +1,14 @@
+[
+  { "id": "omelette", "dishKey": "academy.dish.omelette", "whyKey": "academy.order.omelette.why", "holoKey": "academy.holo.order", "steps": ["academy.order.omelette.s1", "academy.order.omelette.s2", "academy.order.omelette.s3", "academy.order.omelette.s4"] },
+  { "id": "rice", "dishKey": "academy.dish.rice", "whyKey": "academy.order.rice.why", "holoKey": "academy.holo.order", "steps": ["academy.order.rice.s1", "academy.order.rice.s2", "academy.order.rice.s3", "academy.order.rice.s4"] },
+  { "id": "onion_base", "dishKey": "academy.dish.onion_base", "whyKey": "academy.order.onion_base.why", "holoKey": "academy.holo.order", "steps": ["academy.order.onion_base.s1", "academy.order.onion_base.s2", "academy.order.onion_base.s3", "academy.order.onion_base.s4"] },
+  { "id": "vinaigrette", "dishKey": "academy.dish.vinaigrette", "whyKey": "academy.order.vinaigrette.why", "holoKey": "academy.holo.order", "steps": ["academy.order.vinaigrette.s1", "academy.order.vinaigrette.s2", "academy.order.vinaigrette.s3"] },
+  { "id": "pancakes", "dishKey": "academy.dish.pancakes", "whyKey": "academy.order.pancakes.why", "holoKey": "academy.holo.order", "steps": ["academy.order.pancakes.s1", "academy.order.pancakes.s2", "academy.order.pancakes.s3", "academy.order.pancakes.s4"] },
+  { "id": "sauce", "dishKey": "academy.dish.sauce", "whyKey": "academy.order.sauce.why", "holoKey": "academy.holo.order", "steps": ["academy.order.sauce.s1", "academy.order.sauce.s2", "academy.order.sauce.s3", "academy.order.sauce.s4"] },
+  { "id": "pasta", "dishKey": "academy.dish.pasta", "whyKey": "academy.order.pasta.why", "holoKey": "academy.holo.order", "steps": ["academy.order.pasta.s1", "academy.order.pasta.s2", "academy.order.pasta.s3", "academy.order.pasta.s4"] },
+  { "id": "roast_veg", "dishKey": "academy.dish.roast_veg", "whyKey": "academy.order.roast_veg.why", "holoKey": "academy.holo.order", "steps": ["academy.order.roast_veg.s1", "academy.order.roast_veg.s2", "academy.order.roast_veg.s3", "academy.order.roast_veg.s4"] },
+  { "id": "salad", "dishKey": "academy.dish.salad", "whyKey": "academy.order.salad.why", "holoKey": "academy.holo.order", "steps": ["academy.order.salad.s1", "academy.order.salad.s2", "academy.order.salad.s3"] },
+  { "id": "poached_egg", "dishKey": "academy.dish.poached_egg", "whyKey": "academy.order.poached_egg.why", "holoKey": "academy.holo.order", "steps": ["academy.order.poached_egg.s1", "academy.order.poached_egg.s2", "academy.order.poached_egg.s3", "academy.order.poached_egg.s4"] },
+  { "id": "oats", "dishKey": "academy.dish.oats", "whyKey": "academy.order.oats.why", "holoKey": "academy.holo.order", "steps": ["academy.order.oats.s1", "academy.order.oats.s2", "academy.order.oats.s3"] },
+  { "id": "dough", "dishKey": "academy.dish.dough", "whyKey": "academy.order.dough.why", "holoKey": "academy.holo.order", "steps": ["academy.order.dough.s1", "academy.order.dough.s2", "academy.order.dough.s3", "academy.order.dough.s4"] }
+]

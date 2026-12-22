@@ -1,0 +1,194 @@
+{
+  "aiConsent": {
+    "point2": "We send only what each feature needs — a photo, a voice recording or text — to our AI partners: OpenAI, with Google Cloud Vision for reading text and recognising items in photos. We never send your name or email, and your content is never used to train their models."
+  },
+  "scan": {
+    "productHint": "Centre the product in the frame",
+    "loading": {
+      "analyzing": "Holo analysing your products"
+    },
+    "hints": {
+      "nutritionLabel": "Centre the nutrition facts label"
+    }
+  },
+  "recipeDetail": {
+    "customize": "Customise"
+  },
+  "recipe": {
+    "loading": {
+      "cuisine": {
+        "italian": "Simmering Italian flavours...",
+        "international": "Exploring world flavours..."
+      }
+    }
+  },
+  "holoFreeChat": {
+    "actionButtons": {
+      "wantPersonalizedRecipes": "Want personalised recipes?"
+    },
+    "premium": {
+      "tip2": "Create personalised meal plans"
+    }
+  },
+  "profile": {
+    "myRecipesEmptyHint": "Customise any recipe by tapping Customise on the recipe page",
+    "dietTypes": {
+      "high_fiber": "High fibre",
+      "low_fiber": "Low fibre"
+    }
+  },
+  "social": {
+    "favorite": "Favourite",
+    "unfavorite": "Unfavourite",
+    "favorited": "Favourited",
+    "favoriteRecipes": "Favourite Recipes"
+  },
+  "customFridge": {
+    "introText": "Personalise your fridge interface with custom colours, styles, and layouts. Make it uniquely yours!",
+    "colorPreview": "Colour Preview",
+    "colorHint": "These colours will be applied to your fridge interface",
+    "customization": "Advanced Customisation",
+    "comingSoon": "More customisation options coming soon..."
+  },
+  "recipesScreen": {
+    "emptySubtitleNoSearch": "Discover personalised recipes crafted from your ingredients",
+    "tabs": {
+      "favorites": "Favourites ({{count}})"
+    },
+    "loading": {
+      "favorites": "Loading favourites..."
+    }
+  },
+  "recipeDetailScreen": {
+    "alerts": {
+      "favoriteFailedMessage": "Failed to update favourite status"
+    }
+  },
+  "shopping": {
+    "budget": {
+      "overHint": "Try optimising your list to fit your budget:"
+    },
+    "aiSuggestions": {
+      "generating": "Holo optimising your list",
+      "generatingSubtext": "Holo is analysing your shopping list",
+      "emptyMessage": "Add some items to your shopping list first, then use Holo to optimise it."
+    }
+  },
+  "mealPlan": {
+    "generator": {
+      "favorites": "Favourites",
+      "noPreferences": "No dietary preferences set. Update in Settings to personalise your meal plan."
+    }
+  },
+  "multiScan": {
+    "recognized": "recognised",
+    "actions": {
+      "confirmAll": "All items recognised. Confirm to add to inventory."
+    },
+    "status": {
+      "recognized": "Recognised"
+    }
+  },
+  "exampleRecipes": {
+    "example-1": {
+      "description": "The authentic Neapolitan pizza with San Marzano tomato sauce, fresh mozzarella, and fragrant basil. Simple ingredients, perfect flavour."
+    },
+    "example-3": {
+      "description": "A vibrant stir-fry with tender chicken, crisp broccoli, colourful bell peppers, and carrots in a savoury ginger-garlic sauce over steamed rice."
+    },
+    "example-5": {
+      "description": "Classic homemade cookies with crispy golden edges, soft chewy centres, and melty chocolate chips. The ultimate comfort treat."
+    }
+  },
+  "products": {
+    "aubergine": "Eggplant",
+    "courgette": "Zucchini",
+    "cilantro": "Coriander",
+    "groundbeef": "Beef mince",
+    "foodcoloring": "Food Colouring",
+    "aluminumfoil": "Aluminium Foil"
+  },
+  "holoCards": {
+    "nutrition": {
+      "fiber": "Fibre"
+    }
+  },
+  "quickReplies": {
+    "organizeByAisle": "Organise by aisle"
+  },
+  "pricing": {
+    "plans": {
+      "standard": {
+        "subtitle": "Everything you need for a calm, organised kitchen — nothing wasted.",
+        "bullet5": "Your favourites, always one tap away",
+        "bullet6": "A shopping list that organises itself"
+      }
+    }
+  },
+  "tour": {
+    "steps": {
+      "home": {
+        "favoriteSection": {
+          "title": "Keep favourites close"
+        }
+      },
+      "addItem": {
+        "voice": {
+          "text": "Just tell me what you bought, and I’ll recognise it and add everything for you."
+        },
+        "photo": {
+          "text": "Snap one photo of a product, and I recognise it and add it."
+        }
+      },
+      "recipes": {
+        "favorites": {
+          "title": "Your favourites"
+        }
+      },
+      "recipeDetail": {
+        "favorite": {
+          "text": "Tap the heart to keep this recipe in your favourites."
+        }
+      },
+      "shopping": {
+        "favoriteAisles": {
+          "title": "Favourite aisles"
+        }
+      },
+      "kcal": {
+        "photo": {
+          "text": "Snap your plate, and I recognise the dishes for your diary."
+        }
+      }
+    }
+  },
+  "consent": {
+    "processors_line": "Processors: OpenAI for AI, Google Cloud Vision for reading text and recognising items in photos, FatSecret, Open Food Facts and USDA FoodData Central for food data by name or barcode, never your name or email and never to train models."
+  },
+  "recipesV2": {
+    "diet": {
+      "goals": {
+        "high_fiber": "High fibre",
+        "low_fiber": "Low fibre"
+      }
+    }
+  },
+  "academy": {
+    "mission": {
+      "prep_two_days": {
+        "i2": "1 zucchini"
+      }
+    },
+    "note": {
+      "fk_306_pantry": "Until Ripe, then 7 days. Ripe is when this item is tender, fully developed and ready to eat. Refrigeration may affect flavour; USDA recommends pantry storage."
+    },
+    "task": {
+      "match": {
+        "raw_ground_meat": "Raw mince"
+      },
+      "match_fridge_times": {
+        "why": "Raw mince keeps the shortest, one or two days."
+      }
+    }
+  }
+}

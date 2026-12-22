@@ -1,0 +1,14 @@
+{
+  "holoOutfitPoses": {
+    "thinking": false,
+    "happy": false,
+    "proud": false,
+    "encouraging": false,
+    "surprised": false,
+    "waiting": false
+  },
+  "legramPoses": {
+    "surprised": true,
+    "waiting": true
+  }
+}

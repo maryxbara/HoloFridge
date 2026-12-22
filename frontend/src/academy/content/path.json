@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "days": 21,
+  "first_week": {
+    "fill": "u1.d1.fill",
+    "meet": "u1.d2.meet",
+    "list": "u1.d4.list",
+    "rescue": "u1.d5.rescue"
+  },
+  "units": [
+    {
+      "id": "u1",
+      "titleKey": "academy.unit.1",
+      "subtitleKey": "academy.unit.1_sub",
+      "days": [1, 7],
+      "nodes": [
+        { "id": "u1.d1.fill", "day": 1, "kind": "cook", "track": "fridge", "level": "easy", "minutes": 2, "titleKey": "academy.node.d1", "task": "fill" },
+        { "id": "u1.d2.meet", "day": 2, "kind": "lesson", "track": "fridge", "level": "easy", "minutes": 1, "titleKey": "academy.node.d2_meet", "templates": ["meet"], "task": "meet" },
+        { "id": "u1.d2.sort", "day": 2, "kind": "lesson", "track": "fridge", "level": "easy", "minutes": 2, "titleKey": "academy.node.d2", "templates": ["L1"], "questions": 6 },
+        { "id": "u1.d3.cook", "day": 3, "kind": "cook", "track": "kitchen", "level": "easy", "minutes": 5, "titleKey": "academy.node.d3", "recipe": { "kind": "streak", "day": 3 } },
+        { "id": "u1.d4.list", "day": 4, "kind": "lesson", "track": "market", "level": "easy", "minutes": 2, "titleKey": "academy.node.d4", "templates": ["L3"], "questions": 3, "task": "list" },
+        { "id": "u1.d5.rescue", "day": 5, "kind": "cook", "track": "save", "level": "easy", "minutes": 5, "titleKey": "academy.node.d5", "task": "rescue" },
+        { "id": "u1.d6.shelf", "day": 6, "kind": "lesson", "track": "fridge", "level": "easy", "minutes": 2, "titleKey": "academy.node.d6", "templates": ["L2"], "questions": 5 },
+        { "id": "u1.d7.egg", "day": 7, "kind": "cook", "track": "kitchen", "level": "easy", "minutes": 5, "titleKey": "academy.node.d7", "recipe": { "kind": "handwritten", "id": "perfect_egg" } },
+        { "id": "u1.d7.video", "day": 7, "kind": "video", "track": "kitchen", "level": "easy", "minutes": 1, "titleKey": "academy.node.d7_video", "video": "d7" },
+        { "id": "u1.test", "day": 7, "kind": "test", "track": "fridge", "level": "easy", "minutes": 2, "titleKey": "academy.node.u1_test", "templates": ["L1", "L2", "L3"], "questions": 8 }
+      ]
+    },
+    {
+      "id": "u2",
+      "titleKey": "academy.unit.2",
+      "subtitleKey": "academy.unit.2_sub",
+      "days": [8, 14],
+      "nodes": [
+        { "id": "u2.d8.oil", "day": 8, "kind": "lesson", "track": "kitchen", "level": "medium", "minutes": 2, "titleKey": "academy.node.d8", "templates": ["L7", "L3"], "questions": 5 },
+        { "id": "u2.d9.onion", "day": 9, "kind": "cook", "track": "kitchen", "level": "medium", "minutes": 5, "titleKey": "academy.node.d9", "recipe": { "kind": "handwritten", "id": "dice_onion" } },
+        { "id": "u2.d10.protein", "day": 10, "kind": "lesson", "track": "nutrition", "level": "medium", "minutes": 2, "titleKey": "academy.node.d10", "templates": ["L3"], "questions": 5, "nutrients": ["protein"] },
+        { "id": "u2.d11.waste", "day": 11, "kind": "lesson", "track": "save", "level": "medium", "minutes": 2, "titleKey": "academy.node.d11", "templates": ["L1", "L2"], "questions": 6 },
+        { "id": "u2.d11.video", "day": 11, "kind": "video", "track": "save", "level": "medium", "minutes": 1, "titleKey": "academy.node.d11_video", "video": "d11" },
+        { "id": "u2.d12.sauce", "day": 12, "kind": "cook", "track": "kitchen", "level": "medium", "minutes": 5, "titleKey": "academy.node.d12", "recipe": { "kind": "handwritten", "id": "sauce" } },
+        { "id": "u2.d13.plan", "day": 13, "kind": "lesson", "track": "plan", "level": "medium", "minutes": 2, "titleKey": "academy.node.d13", "templates": ["L7"], "questions": 4, "task": "plan3" },
+        { "id": "u2.d14.cook", "day": 14, "kind": "cook", "track": "kitchen", "level": "medium", "minutes": 5, "titleKey": "academy.node.d14", "recipe": { "kind": "streak", "day": 14 } },
+        { "id": "u2.d14.video", "day": 14, "kind": "video", "track": "kitchen", "level": "medium", "minutes": 1, "titleKey": "academy.node.d14_video", "video": "d14" },
+        { "id": "u2.test", "day": 14, "kind": "test", "track": "kitchen", "level": "medium", "minutes": 2, "titleKey": "academy.node.u2_test", "templates": ["L1", "L2", "L3", "L7"], "questions": 8 }
+      ]
+    },
+    {
+      "id": "u3",
+      "titleKey": "academy.unit.3",
+      "subtitleKey": "academy.unit.3_sub",
+      "days": [15, 21],
+      "nodes": [
+        { "id": "u3.d15.audit", "day": 15, "kind": "lesson", "track": "fridge", "level": "hard", "minutes": 2, "titleKey": "academy.node.d15", "templates": ["L2"], "questions": 5, "products": "own", "task": "audit" },
+        { "id": "u3.d16.three", "day": 16, "kind": "cook", "track": "save", "level": "hard", "minutes": 5, "titleKey": "academy.node.d16", "recipe": { "kind": "tag", "tag": "from_fridge" } },
+        { "id": "u3.d17.plate", "day": 17, "kind": "lesson", "track": "nutrition", "level": "hard", "minutes": 2, "titleKey": "academy.node.d17", "templates": ["L3"], "questions": 6, "nutrients": ["kcal", "protein", "fat", "fibre"] },
+        { "id": "u3.d18.dough", "day": 18, "kind": "cook", "track": "kitchen", "level": "hard", "minutes": 5, "titleKey": "academy.node.d18", "recipe": { "kind": "handwritten", "id": "dough" } },
+        { "id": "u3.d19.nobuy", "day": 19, "kind": "lesson", "track": "save", "level": "hard", "minutes": 2, "titleKey": "academy.node.d19", "templates": ["L1", "L2"], "questions": 6, "products": "own" },
+        { "id": "u3.d20.prep", "day": 20, "kind": "cook", "track": "plan", "level": "hard", "minutes": 5, "titleKey": "academy.node.d20", "recipe": { "kind": "handwritten", "id": "prep_two_days" } },
+        { "id": "u3.d21.dish", "day": 21, "kind": "cook", "track": "kitchen", "level": "hard", "minutes": 5, "titleKey": "academy.node.d21", "recipe": { "kind": "rank" } },
+        { "id": "u3.d21.video", "day": 21, "kind": "video", "track": "kitchen", "level": "hard", "minutes": 1, "titleKey": "academy.node.d21_video", "video": "d21" },
+        { "id": "u3.test", "day": 21, "kind": "test", "track": "kitchen", "level": "hard", "minutes": 2, "titleKey": "academy.node.u3_test", "templates": ["L1", "L2", "L3", "L7"], "questions": 8 }
+      ]
+    }
+  ],
+  "gifts": [
+    { "feature": "recipes.ai_generate_from_products", "titleKey": "academy.gift.feature.chef", "bodyKey": "academy.gift.feature.chef_body" },
+    { "feature": "mealplan.personal_request", "titleKey": "academy.gift.feature.plan", "bodyKey": "academy.gift.feature.plan_body" },
+    { "feature": "scan.barcode", "titleKey": "academy.gift.feature.scan", "bodyKey": "academy.gift.feature.scan_body" },
+    { "feature": "chat.premium_holo", "titleKey": "academy.gift.feature.chat", "bodyKey": "academy.gift.feature.chat_body" }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "ios": {
+    "CFBundleDisplayName": "Holo Fridge",
+    "NSCameraUsageDescription": "Holo Fridge folosește camera pentru a scana alimentele, codurile de bare și bonurile, astfel încât produsele ajung în frigider fără să le tastezi.",
+    "NSMicrophoneUsageDescription": "Holo Fridge folosește microfonul ca să poți vorbi cu Holo și să urmezi o rețetă fără mâini în timp ce gătești.",
+    "NSHealthShareUsageDescription": "Holo citește energia activă, pașii și antrenamentele pentru a-ți arăta ziua pe ecranul principal.",
+    "NSUserTrackingUsageDescription": "Folosim asta pentru a măsura ce reclame aduc oameni în HoloFridge. Nu schimbă ce vezi în aplicație.",
+    "NSPhotoLibraryUsageDescription": "Holo Fridge folosește pozele pe care le alegi pentru a adăuga alimente, bonuri și mese sau pentru a-ți seta poza de profil.",
+    "NSPhotoLibraryAddUsageDescription": "Holo Fridge salvează în biblioteca ta foto imaginea pe care ai ales să o distribui.",
+    "NSHealthUpdateUsageDescription": "Holo nu scrie niciodată în Sănătate. Acest text este cerut de frameworkul Sănătate pe care îl folosește aplicația."
+  },
+  "android": {
+    "app_name": "Holo Fridge"
+  }
+}
